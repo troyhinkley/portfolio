@@ -1,0 +1,1504 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Practical instructions for using the FDA 21 CFR 809.10, ISO 18113 (2022), and Dual-Compliant Combined Markdown specifications with AI coding/writing agents and inside a Material for MkDocs portfolio.">
+      
+      
+        <meta name="author" content="Troy Hinkley, PhD">
+      
+      
+        <link rel="canonical" href="https://troyhinkley.com/regulatory-ivd/ivd-labeling-agent-user-guide/">
+      
+      
+        <link rel="prev" href="../iso-18113-2022-ivd-labeling-agent-guide/">
+      
+      
+        <link rel="next" href="../ivd-quick-reference-guide-requirements/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/th.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>User Guide — Using the IVD Labeling Specifications & AI Agent Guides - Troy Hinkley, PhD</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Plus Jakarta Sans";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/portfolio.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IVD Labeling Agent User Guide · Troy Hinkley, PhD">
+<meta property="og:description" content="Practical instructions for using the FDA 21 CFR 809.10, ISO 18113 (2022), and Dual-Compliant Combined Markdown specifications with AI coding/writing agents and inside a Material for MkDocs portfolio.">
+<meta property="og:image" content="https://troyhinkley.com/assets/images/social.png">
+<meta property="og:image:alt" content="Troy Hinkley, PhD · Scientific and regulatory technical writer">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://troyhinkley.com/regulatory-ivd/ivd-labeling-agent-user-guide/">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#user-guide-using-the-ivd-labeling-specifications-ai-agent-guides" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Troy Hinkley, PhD" class="md-header__button md-logo" aria-label="Troy Hinkley, PhD" data-md-component="logo">
+      
+  <img src="../../assets/images/th.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Troy Hinkley, PhD
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              User Guide — Using the IVD Labeling Specifications & AI Agent Guides
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../guide/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  QRG (PDF)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../cdc-flu-sc2-modernization/cdc-flu-sc2-active-voice-rewrites/" class="md-tabs__link">
+          
+  
+  
+  Rewrites & Gap Analysis
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../fda-iso-18113-combined-ivd-labeling-agent-guide/" class="md-tabs__link">
+          
+  
+  
+  Regulatory Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../case-study/" class="md-tabs__link">
+          
+  
+  
+  Case Studies & Systems
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="/publications/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Publications
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  About & Contact
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Troy Hinkley, PhD" class="md-nav__button md-logo" aria-label="Troy Hinkley, PhD" data-md-component="logo">
+      
+  <img src="../../assets/images/th.svg" alt="logo">
+
+    </a>
+    Troy Hinkley, PhD
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QRG (PDF)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rewrites & Gap Analysis
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Rewrites & Gap Analysis
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cdc-flu-sc2-modernization/cdc-flu-sc2-active-voice-rewrites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Active-Voice Rewrite Audit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Regulatory Gap Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../editing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Editorial Concision Exercise
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Regulatory Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Regulatory Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fda-iso-18113-combined-ivd-labeling-agent-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FDA + ISO 18113 Combined Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fda-21-cfr-809-10-ivd-labeling-agent-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FDA 21 CFR 809.10 Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../iso-18113-2022-ivd-labeling-agent-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ISO 18113 (2022) Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IVD Labeling Agent User Guide
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IVD Labeling Agent User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-choosing-the-right-specification-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Choosing the Right Specification File
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-how-to-use-these-files-with-an-ai-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. How to Use These Files with an AI Agent
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. How to Use These Files with an AI Agent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-step-1-gather-your-verified-source-inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Step 1 — Gather Your Verified Source Inputs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-step-2-attach-the-specification-file-to-your-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Step 2 — Attach the Specification File to Your Agent
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-step-3-prompt-the-agent-for-drafting-or-auditing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Step 3 — Prompt the Agent for Drafting or Auditing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-step-4-human-sme-regulatory-review" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Step 4 — Human SME &amp; Regulatory Review
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-deploying-on-material-for-mkdocs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Deploying on Material for MkDocs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Deploying on Material for MkDocs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-required-mkdocsyml-extensions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Required mkdocs.yml Extensions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-recommended-navigation-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Recommended Navigation Structure
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-portfolio-presentation-tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Portfolio Presentation Tips
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ivd-quick-reference-guide-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Benchtop QRG Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Case Studies & Systems
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Case Studies & Systems
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../case-study/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Case Study Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Regulatory Review Matrix
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../publishing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Single-Source Publishing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../authoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI-Assisted Authoring
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/publications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About & Contact
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-choosing-the-right-specification-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Choosing the Right Specification File
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-how-to-use-these-files-with-an-ai-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. How to Use These Files with an AI Agent
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. How to Use These Files with an AI Agent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-step-1-gather-your-verified-source-inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Step 1 — Gather Your Verified Source Inputs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-step-2-attach-the-specification-file-to-your-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Step 2 — Attach the Specification File to Your Agent
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-step-3-prompt-the-agent-for-drafting-or-auditing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Step 3 — Prompt the Agent for Drafting or Auditing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-step-4-human-sme-regulatory-review" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Step 4 — Human SME &amp; Regulatory Review
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-deploying-on-material-for-mkdocs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Deploying on Material for MkDocs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Deploying on Material for MkDocs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-required-mkdocsyml-extensions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Required mkdocs.yml Extensions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-recommended-navigation-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Recommended Navigation Structure
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-portfolio-presentation-tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Portfolio Presentation Tips
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="user-guide-using-the-ivd-labeling-specifications-ai-agent-guides">User Guide — Using the IVD Labeling Specifications &amp; AI Agent Guides<a class="headerlink" href="#user-guide-using-the-ivd-labeling-specifications-ai-agent-guides" title="Permanent link">&para;</a></h1>
+<div class="admonition info">
+<p class="admonition-title">About This Guide</p>
+<p>This guide explains how to select, feed, and audit the three IVD regulatory specification files in this suite—whether you are using them as an <strong>AI agent instruction set</strong> (in Cline, Cursor, Claude, Gemini, or ChatGPT) or publishing them on a <strong>Material for MkDocs</strong> technical writing portfolio.</p>
+</div>
+<h2 id="1-choosing-the-right-specification-file">1. Choosing the Right Specification File<a class="headerlink" href="#1-choosing-the-right-specification-file" title="Permanent link">&para;</a></h2>
+<p>Select the specification that matches your target regulatory market and product status:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Target Market / Use Case</th>
+<th style="text-align: left;">Specification File to Load</th>
+<th style="text-align: left;">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>US-Only Commercial IVD</strong>, or <strong>RUO / IUO / GPR / ASR</strong></td>
+<td style="text-align: left;"><a href="../fda-21-cfr-809-10-ivd-labeling-agent-guide/">FDA 21 CFR 809.10 Guide</a></td>
+<td style="text-align: left;">Enforces FDA's mandatory 15-section <code>809.10(b)</code> order, exact statutory statements (<code>Rx only</code>, RUO, IUO, ASR), and <code>809.10(g)</code> symbols glossary</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>EU / IMDRF / International Only</strong> (Non-US)</td>
+<td style="text-align: left;"><a href="../iso-18113-2022-ivd-labeling-agent-guide/">ISO 18113 (2022) Guide</a></td>
+<td style="text-align: left;">Routes cleanly across Parts 1–5 (Professional vs. Self-Testing; Reagents vs. Instruments), UDI-DI/PI, IVDR alignment, and ISO 18113-1 terminology</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Global / Multi-Market Commercial IVD</strong> (US + EU / IMDRF)</td>
+<td style="text-align: left;"><a href="../fda-iso-18113-combined-ivd-labeling-agent-guide/">Combined FDA + ISO 18113 Guide</a></td>
+<td style="text-align: left;">Reconciles both standards into a single strict-superset document using FDA's mandatory section order while embedding all ISO 18113:2022 clauses</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Never Use the Combined Guide for RUO, IUO, GPR, or ASR Products</p>
+<p><strong>ISO 18113-1:2022 (Clause 1)</strong> explicitly excludes devices for performance evaluation (IUO), and US categories such as Research Use Only (<code>809.10(c)(2)(i)</code>), General Purpose Reagents (<code>809.10(d)</code>), and Analyte Specific Reagents (<code>809.10(e)</code>) strictly prohibit clinical diagnostic or performance claims. Always use the <strong>FDA-only guide</strong> for those categories.</p>
+</div>
+<h2 id="2-how-to-use-these-files-with-an-ai-agent">2. How to Use These Files with an AI Agent<a class="headerlink" href="#2-how-to-use-these-files-with-an-ai-agent" title="Permanent link">&para;</a></h2>
+<p>Each specification file is engineered to act as a <strong>deterministic system prompt / skill file</strong> that prevents AI agents from reordering statutory sections, paraphrasing legally mandated wording, or hallucinating analytical performance numbers.</p>
+<h3 id="21-step-1-gather-your-verified-source-inputs">2.1 Step 1 — Gather Your Verified Source Inputs<a class="headerlink" href="#21-step-1-gather-your-verified-source-inputs" title="Permanent link">&para;</a></h3>
+<p>AI agents must never invent regulatory or scientific data. Before prompting, assemble whatever verified inputs you have from your technical documentation:</p>
+<ul>
+<li><strong>Product identity:</strong> Proprietary name, established/generic name, catalogue number (<code>REF</code>), and UDI-DI (if assigned).</li>
+<li><strong>Regulatory profile:</strong> Commercial IVD vs. RUO/IUO/ASR, Prescription (<code>Rx only</code>) vs. OTC/self-testing, and target markets (US, EU, global).</li>
+<li><strong>Reagent / instrument specs:</strong> Component list, reactive ingredient concentrations/activities, nonreactive ingredients (buffers, preservatives), storage/stability limits (unopened and in-use), and software/firmware version (for instruments).</li>
+<li><strong>Assay workflow &amp; performance:</strong> Specimen types, step-by-step protocol, calibration/QC rules, worked calculation formula, biological reference intervals, analytical/clinical performance summaries, and risk-file residual risks (<code>ISO 14971</code>).</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Drafting Early in Product Development</p>
+<p>You do not need every final validation number to start. Because all three guides enforce a <strong>zero-hallucination guardrail</strong>, the agent will insert explicit <code>[PLACEHOLDER: &lt;exact source data required&gt;]</code> tags wherever verified inputs are missing—turning the draft into an actionable gap-analysis template for your R&amp;D and Regulatory Affairs teams.</p>
+</div>
+<h3 id="22-step-2-attach-the-specification-file-to-your-agent">2.2 Step 2 — Attach the Specification File to Your Agent<a class="headerlink" href="#22-step-2-attach-the-specification-file-to-your-agent" title="Permanent link">&para;</a></h3>
+<p>Load <strong>one</strong> specification file into the agent's context window using the method appropriate to your tool:</p>
+<ul>
+<li><strong>VS Code + Cline / Cursor:</strong> Reference the file directly in your prompt (e.g., <code>@fda-21-cfr-809-10-ivd-labeling-agent-guide.md</code>) or place it inside your project's <code>.clinerules/</code> or <code>.cursor/rules/</code> folder.</li>
+<li><strong>Claude Projects / Custom GPTs / Gemini Gems:</strong> Upload the chosen <code>.md</code> file as a permanent Knowledge / System Instruction file.</li>
+<li><strong>One-Off Chat Session:</strong> Attach the <code>.md</code> file alongside your source notes (e.g., assay SOP, verification report, or SDS) in the same message.</li>
+</ul>
+<h3 id="23-step-3-prompt-the-agent-for-drafting-or-auditing">2.3 Step 3 — Prompt the Agent for Drafting or Auditing<a class="headerlink" href="#23-step-3-prompt-the-agent-for-drafting-or-auditing" title="Permanent link">&para;</a></h3>
+<p>Use a scoped prompt that names the deliverable type (IFU, outer container label, immediate container label, or compliance audit) and points to your source material:</p>
+<div class="highlight"><pre><span></span><code>Using the attached specification (<span class="sb">`fda-iso-18113-combined-ivd-labeling-agent-guide.md`</span>),
+draft a dual-compliant (US FDA + EU/ISO 18113-2:2022) Instructions for Use (IFU)
+for a professional-use, prescription (Rx only) quantitative RT-qPCR assay kit.
+
+Source inputs:
+<span class="k">-</span><span class="w"> </span>[Attach or paste assay SOP, component table, and validation summary]
+
+Instructions:
+<span class="k">1.</span> Complete the Mandatory Pre-Drafting Intake first and list any missing inputs.
+<span class="k">2.</span> Follow the exact mandatory section sequence in the specification.
+<span class="k">3.</span> Insert <span class="sb">`[PLACEHOLDER: ...]`</span> for any unprovided data—do not estimate or invent values.
+<span class="k">4.</span> Run the Pre-Delivery Compliance Audit Checklist at the end and report pass/gap status.
+</code></pre></div>
+<h4 id="auditing-an-existing-draft">Auditing an Existing Draft<a class="headerlink" href="#auditing-an-existing-draft" title="Permanent link">&para;</a></h4>
+<div class="highlight"><pre><span></span><code>Audit the attached draft IFU against <span class="sb">`fda-21-cfr-809-10-ivd-labeling-agent-guide.md`</span>.
+Output a gap table listing: (1) CFR citation, (2) requirement, (3) current status
+(Pass / Partial / Missing / Non-Compliant), and (4) exact remediation wording.
+</code></pre></div>
+<h3 id="24-step-4-human-sme-regulatory-review">2.4 Step 4 — Human SME &amp; Regulatory Review<a class="headerlink" href="#24-step-4-human-sme-regulatory-review" title="Permanent link">&para;</a></h3>
+<p>Treat the agent's output as a <strong>structured first draft</strong>, never as a final regulatory release:</p>
+<ol>
+<li>Search the draft for <code>[PLACEHOLDER:</code> and replace every token with verified data from controlled Quality Management System (QMS) records.</li>
+<li>Verify all <strong>verbatim mandatory statements</strong> character-for-character against Section 2 of the FDA guide (or the Combined guide).</li>
+<li>Confirm that every reagent volume and test count on the outer label matches the IFU procedure mathematically.</li>
+<li>Route the finalized document through formal Design Control / Regulatory Affairs / Quality Assurance sign-off.</li>
+</ol>
+<h2 id="3-deploying-on-material-for-mkdocs">3. Deploying on Material for MkDocs<a class="headerlink" href="#3-deploying-on-material-for-mkdocs" title="Permanent link">&para;</a></h2>
+<p>All four files in this suite are pre-formatted for <strong>Material for MkDocs</strong> with standard YAML frontmatter (<code>title</code>, <code>description</code>, <code>tags</code>), <code>##</code> / <code>###</code> heading depth compatible with <code>toc_depth: 2</code>, native <code>admonition</code> callouts, <code>pymdownx.tasklist</code> checkboxes, and raw-HTML-free tables.</p>
+<h3 id="31-required-mkdocsyml-extensions">3.1 Required <code>mkdocs.yml</code> Extensions<a class="headerlink" href="#31-required-mkdocsyml-extensions" title="Permanent link">&para;</a></h3>
+<p>Ensure these built-in extensions are enabled in your <code>mkdocs.yml</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">markdown_extensions</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">admonition</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tables</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">toc</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">permalink</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">      </span><span class="nt">toc_depth</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.superfences</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.tasklist</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">custom_checkbox</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</code></pre></div>
+<h3 id="32-recommended-navigation-structure">3.2 Recommended Navigation Structure<a class="headerlink" href="#32-recommended-navigation-structure" title="Permanent link">&para;</a></h3>
+<p>Place all four <code>.md</code> files in a dedicated subfolder (for example, <code>docs/regulatory-ai-specs/</code>) and register them in <code>mkdocs.yml</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">nav</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">Regulatory AI Specs</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">User Guide</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">regulatory-ai-specs/ivd-labeling-agent-user-guide.md</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">FDA 21 CFR 809.10</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">regulatory-ai-specs/fda-21-cfr-809-10-ivd-labeling-agent-guide.md</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">ISO 18113 (2022)</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">regulatory-ai-specs/iso-18113-2022-ivd-labeling-agent-guide.md</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">Combined Global (FDA + ISO)</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">regulatory-ai-specs/fda-iso-18113-combined-ivd-labeling-agent-guide.md</span>
+</code></pre></div>
+<h2 id="4-portfolio-presentation-tips">4. Portfolio Presentation Tips<a class="headerlink" href="#4-portfolio-presentation-tips" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Lead with the User Guide:</strong> Setting this guide as the entry page gives hiring managers immediate context on <em>why</em> you built executable regulatory specifications rather than static summaries.</li>
+<li><strong>Pair with a Live Sample:</strong> Link a sample IFU generated using one of these specifications (such as an RT-qPCR assay IFU) to demonstrate end-to-end docs-as-code regulatory authoring.</li>
+<li><strong>Highlight the Conflict Resolution:</strong> Point reviewers to Section 2 of the <a href="../fda-iso-18113-combined-ivd-labeling-agent-guide/">Combined FDA + ISO 18113 Guide</a>—reconciling statutory US section ordering with ISO 18113:2022 terminology and UDI rules is a hallmark of senior IVD technical writing.</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+<footer class="signature"><div class="md-grid">
+<strong>Troy Hinkley, PhD</strong>
+<a href="../..">Portfolio</a>
+<a href="../../guide/">QRG v5 (PDF)</a>
+<a href="/publications/">Publications</a>
+<a href="../../assets/pdf/troy-hinkley-resume.pdf" download>Résumé (PDF)</a>
+<a href="../../about/">About</a>
+<a href="mailto:troyhinkleyphd@gmail.com">Email Troy</a>
+<small>Independent portfolio samples for editorial review only. These materials have no official regulatory or clinical status.</small>
+</div></footer>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

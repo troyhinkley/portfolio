@@ -36,36 +36,6 @@
   --radius-lg: 18px;
 }
 
-[data-theme="dark"] {
-  --bg-primary: #0B0F17;
-  --bg-elevated: #131B2E;
-  --bg-subtle: #192339;
-  --bg-muted: #24304B;
-  --text-primary: #F8FAFC;
-  --text-secondary: #CBD5E1;
-  --text-muted: #94A3B8;
-  --border-color: #1E293B;
-  --border-strong: #334155;
-
-  --accent-primary: #38BDF8;
-  --accent-primary-hover: #7DD3FC;
-  --accent-soft: rgba(56, 189, 248, 0.12);
-  --accent-emerald: #34D399;
-  --accent-emerald-soft: rgba(52, 211, 153, 0.13);
-  --accent-amber: #FBBF24;
-  --accent-amber-soft: rgba(251, 191, 36, 0.13);
-  --accent-purple: #A78BFA;
-  --accent-purple-soft: rgba(167, 139, 250, 0.13);
-
-  --author-highlight-bg: rgba(56, 189, 248, 0.16);
-  --author-highlight-text: #7DD3FC;
-  --author-highlight-border: rgba(56, 189, 248, 0.35);
-
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 20px 44px -12px rgba(0, 0, 0, 0.6);
-}
-
 *,
 *::before,
 *::after {
@@ -124,38 +94,86 @@ body {
   display: none !important;
 }
 
-/* Header & Navigation */
+/* Unified Header & Navigation (matches Technical Writing Portfolio) */
 .site-header {
-  position: fixed;
+  position: sticky;
   top: 0;
-  left: 0;
-  right: 0;
   z-index: 50;
-  background: color-mix(in srgb, var(--bg-primary) 92%, transparent);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--border-color);
-  transform: translateY(-100%);
-  opacity: 0;
-  pointer-events: none;
-  transition: transform 0.22s ease, opacity 0.22s ease;
+  background: var(--accent-primary);
+  color: #FFFFFF;
 }
 
-.site-header.is-visible {
-  transform: translateY(0);
-  opacity: 1;
-  pointer-events: auto;
+.site-header-top {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-.nav-container {
+.site-header-inner,
+.site-tabs-inner {
+  max-width: 1088px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-header-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  min-height: 52px;
-  padding-top: 8px;
-  padding-bottom: 8px;
-  gap: 16px;
+  min-height: 48px;
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: -0.01em;
+}
+
+.site-brand-logo {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+}
+
+.site-tabs {
+  background: var(--accent-primary);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.site-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.site-tabs-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 44px;
   white-space: nowrap;
+}
+
+.site-tab {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 11px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-tab:hover {
+  color: #FFFFFF;
+}
+
+.site-tab-active {
+  color: #FFFFFF;
+  font-weight: 600;
+  border-bottom-color: #FFFFFF;
 }
 
 .header-brand {
@@ -1684,4 +1702,56 @@ body {
   .pub-actions {
     align-items: flex-start;
   }
+}
+
+/* Primary CTA & Unified Footer (matches Technical Writing Portfolio) */
+.btn-portfolio-primary {
+  background: var(--accent-primary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--accent-primary) !important;
+}
+
+.btn-portfolio-primary:hover {
+  background: var(--accent-primary-hover) !important;
+  border-color: var(--accent-primary-hover) !important;
+  color: #FFFFFF !important;
+}
+
+.site-footer {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  margin-top: 3.5rem;
+  font-size: 0.8rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.site-footer-inner {
+  max-width: 1088px;
+  margin: 0 auto;
+  padding: 1.8rem 24px;
+  display: flex;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.site-footer-inner strong {
+  margin-right: auto;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.site-footer-inner a {
+  color: var(--accent-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.17rem;
+}
+
+.site-footer-inner a:hover {
+  color: var(--accent-primary-hover);
+}
+
+.site-footer-inner small {
+  width: 100%;
+  color: var(--text-muted);
 }

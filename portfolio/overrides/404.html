@@ -1,0 +1,8 @@
+{% extends "main.html" %}
+{% block content %}
+<p class="label">404 / Page unavailable</p>
+<h1>This page has moved or no longer exists.</h1>
+<p>Browse the portfolio or email me for a specific writing sample.</p>
+<a class="md-button md-button--primary" href="{{ config.site_url }}">View selected work</a>
+<a class="md-button" href="mailto:{{ config.extra.email }}">Email Troy</a>
+{% endblock %}

@@ -1,0 +1,75 @@
+site_name: Troy Hinkley, PhD
+site_description: Scientific and regulatory technical writing by Troy Hinkley, PhD. Explore diagnostic labeling, active-voice editing, regulatory gap analyses, and docs-as-code systems.
+site_author: Troy Hinkley, PhD
+site_url: https://troyhinkley.com/
+docs_dir: docs
+site_dir: site
+hooks: [scripts/routes.py]
+strict: true
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/images/th.svg
+  favicon: assets/images/th.svg
+  font:
+    text: Plus Jakarta Sans
+    code: JetBrains Mono
+  palette:
+    scheme: default
+    primary: custom
+    accent: custom
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+plugins:
+  - search
+extra_css:
+  - stylesheets/portfolio.css
+extra:
+  generator: false
+  email: troyhinkleyphd@gmail.com
+  research: /publications/
+  home: /
+nav:
+  - Home: index.md
+  - QRG (PDF): projects/guide.md
+  - Rewrites & Gap Analysis:
+      - Active-Voice Rewrite Audit: regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-active-voice-rewrites.md
+      - Regulatory Gap Analysis: regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis.md
+      - Editorial Concision Exercise: projects/editing.md
+  - Regulatory Reference:
+      - FDA + ISO 18113 Combined Guide: regulatory-ivd/fda-iso-18113-combined-ivd-labeling-agent-guide.md
+      - FDA 21 CFR 809.10 Guide: regulatory-ivd/fda-21-cfr-809-10-ivd-labeling-agent-guide.md
+      - ISO 18113 (2022) Guide: regulatory-ivd/iso-18113-2022-ivd-labeling-agent-guide.md
+      - IVD Labeling Agent User Guide: regulatory-ivd/ivd-labeling-agent-user-guide.md
+      - Benchtop QRG Requirements: regulatory-ivd/ivd-quick-reference-guide-requirements.md
+  - Case Studies & Systems:
+      - Case Study Overview: projects/case-study.md
+      - Regulatory Review Matrix: projects/review.md
+      - Single-Source Publishing: projects/publishing.md
+      - AI-Assisted Authoring: projects/authoring.md
+  - Publications: /publications/
+  - About & Contact: about.md
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      toc_depth: 3
+      permalink: true
+  - pymdownx.snippets:
+      base_path: [content/snippets]
+      check_paths: true

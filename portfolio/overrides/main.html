@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block extrahead %}
+{% set desc = page.meta.description if page and page.meta.description else config.site_description %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ (page.title ~ ' · ' ~ config.site_name if page else config.site_name) | e }}">
+<meta property="og:description" content="{{ desc | e }}">
+<meta property="og:image" content="{{ config.site_url }}assets/images/social.png">
+<meta property="og:image:alt" content="Troy Hinkley, PhD · Scientific and regulatory technical writer">
+<meta name="twitter:card" content="summary_large_image">
+{% if page %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+{% endblock %}
+{% block footer %}
+<footer class="signature"><div class="md-grid">
+<strong>Troy Hinkley, PhD</strong>
+<a href="{{ '' | url }}">Portfolio</a>
+<a href="{{ 'guide/' | url }}">QRG v5 (PDF)</a>
+<a href="{{ config.extra.research }}">Publications</a>
+<a href="{{ 'assets/pdf/troy-hinkley-resume.pdf' | url }}" download>Résumé (PDF)</a>
+<a href="{{ 'about/' | url }}">About</a>
+<a href="mailto:{{ config.extra.email }}">Email Troy</a>
+<small>Independent portfolio samples for editorial review only. These materials have no official regulatory or clinical status.</small>
+</div></footer>
+{% endblock %}

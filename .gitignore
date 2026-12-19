@@ -5,3 +5,8 @@ node_modules/
 dist/
 .env
 citations.csv
+portfolio/.venv/
+portfolio/build/
+portfolio/site/
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+{
+  "version": "0.2",
+  "dictionaryDefinitions": [
+    {
+      "name": "biology",
+      "path": "./dictionary.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": ["biology"],
+  "ignorePaths": ["dictionary.txt"]
+}
