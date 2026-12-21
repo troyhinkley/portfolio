@@ -12,8 +12,8 @@ I have spent more than a decade working in laboratories and leading teams across
 
 ## What I bring to a writing team
 
-- **Scientific editing**—I check the language around a result as closely as the numbers themselves. [See an example](projects/case-study.md).
-- **Publishing systems**—I use Markdown, Git, MkDocs, Pandoc, and Typst to maintain [web and print editions](projects/publishing.md) from shared text.
+- **Scientific editing:** I check the language around a result as closely as the numbers themselves. [See an example](projects/case-study.md).
+- **Publishing systems:** I use Markdown, Git, MkDocs, Pandoc, and Typst to maintain [web and print editions](projects/publishing.md) from shared text.
 
 ## Selected publications
 

@@ -41,7 +41,7 @@ I designed this **Quick Reference Guide (QRG)** as a compact benchtop companion 
 
 ## Next: Regulatory Gap Analysis & Active-Voice Audit
 
-See how the 78-page CDC EUA IFU maps against commercial **FDA 21 CFR 809.10** and **ISO 18113-2:2022** requirements—catching 6 commercial gaps, 5 editorial defects, and 2 wet-lab escalations—or review the full verbatim active-voice rewrite audit on the homepage:
+See how the 78-page CDC EUA IFU maps against commercial **FDA 21 CFR 809.10** and **ISO 18113-2:2022** requirements (6 commercial gaps, 5 editorial defects, and 2 wet-lab escalations), or review the full verbatim active-voice rewrite audit on the homepage:
 
 <div class="cta-row" markdown="1">
 [Read the Regulatory Gap Analysis →](../regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis.md){ .md-button .md-button--primary }

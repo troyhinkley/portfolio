@@ -1,5 +1,5 @@
 ---
-title: "Regulatory Gap Analysis — CDC Flu SC2 EUA IFU vs. FDA 21 CFR 809.10 & ISO 18113-2:2022"
+title: "Regulatory Gap Analysis: CDC Flu SC2 EUA IFU vs. FDA 21 CFR 809.10 & ISO 18113-2:2022"
 description: "Clause-by-clause regulatory gap analysis and editorial QA audit evaluating the 78-page CDC Influenza SARS-CoV-2 Multiplex Assay EUA IFU (LB-122 Rev 06) against commercial FDA 21 CFR 809.10 and ISO 18113-2:2022 requirements."
 tags:
   - Regulatory Writing
@@ -11,14 +11,14 @@ tags:
   - Portfolio Sample
 ---
 
-# Regulatory Gap Analysis — CDC Flu SC2 EUA IFU (`LB-122 Rev 06`)
+# Regulatory Gap Analysis: CDC Flu SC2 EUA IFU (`LB-122 Rev 06`)
 
 !!! info "Audit Scope & Purpose"
     This gap analysis evaluates the public-domain **CDC Influenza SARS-CoV-2 (Flu SC2) Multiplex Assay EUA IFU (`LB-122 Rev 06`, Effective August 6, 2024, 78 pages)** against the commercial strict-superset standard defined in the [Combined FDA 21 CFR 809.10 + ISO 18113 (2022) Guide](../fda-iso-18113-combined-ivd-labeling-agent-guide.md). It identifies what can be carried forward verbatim, what requires structural conversion, and which commercial compliance gaps require new verification or regulatory data before full 510(k)/IVDR commercialization.
 
 ## 1. Executive Summary
 
-Transitioning an Emergency Use Authorization (EUA) IFU to a commercial US/EU **Global Core IFU** is not a copy-edit—it requires re-sequencing sections to meet FDA's locked `809.10(b)` order, closing missing commercial validation and labeling elements, and correcting document-control defects accumulated across rapid pandemic revisions.
+Transitioning an Emergency Use Authorization (EUA) IFU to a commercial US/EU **Global Core IFU** requires re-sequencing sections to meet FDA's locked `809.10(b)` order, closing missing commercial validation and labeling elements, and correcting document-control defects accumulated across rapid pandemic revisions.
 
 | Audit Dimension | Source EUA (`LB-122 Rev 06`) | Modernized Global Core IFU |
 | :--- | :--- | :--- |
@@ -55,7 +55,7 @@ Status key: **Pass** (meets commercial requirement) | **Restructure** (data exis
 
 ## 3. Editorial & QA Defects Caught in Source PDF (`LB-122 Rev 06`)
 
-During primary-source verification of `EUA-CDC-Multiplex-ifu.pdf`, five concrete editorial and quality defects were identified—illustrating why human SME/technical-writer QA remains essential even on agency-authored labeling:
+Primary-source verification of `EUA-CDC-Multiplex-ifu.pdf` surfaced five editorial and quality defects in the agency-authored labeling:
 
 1. **Arithmetic Discrepancy in Clinical Sample Count (Page 46):** The Clinical Evaluation paragraph states *"A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens..."* However, `33 + 30 + 30 = 93` positive specimens, and `93 + 11 = 104` *total* specimens. The modernized IFU corrects this to report the exact verified subgroup counts (`33 + 30 + 30` positive and `11` negative).
 2. **Broken Internal Page Cross-References (Page 29):** The Results Interpretation Guide directs users to *"See pages 15 and 49 for referral and contact information."* In `LB-122 Rev 06`, Specimen Referral is actually on **Page 12** and Contact Information is on **Page 52** (stale page numbers left over from an earlier revision).
@@ -65,9 +65,9 @@ During primary-source verification of `EUA-CDC-Multiplex-ifu.pdf`, five concrete
 
 ## 4. Wet-Lab SME & Biosafety Escalations for Commercial Revision
 
-In addition to structural and editorial defects, primary-source molecular biology review identified two procedural instructions in `LB-122 Rev 06` that should be escalated to R&D, EHS, and Regulatory Affairs before commercial release—rather than silently altered on companion labeling (like a benchtop QRG), which must maintain 1:1 parity with the cleared IFU:
+In addition to structural and editorial defects, primary-source molecular biology review identified two procedural instructions in `LB-122 Rev 06` that require escalation to R&D, EHS, and Regulatory Affairs before commercial release. Companion labeling such as a benchtop QRG must stay aligned with the cleared IFU until those changes are formally approved:
 
-1. **Pulse-Vortexing RNA Positive Controls (`SC2PC` & `Combined FluSC2PC`):** `LB-122 Rev 06` directs analysts to *"pulse-vortex"* rehydrated `SC2PC` and assembled `Combined FluSC2PC` (`10 µL SC2PC + 90 µL extracted 1:10 SIPC`). Vortexing RNA solutions increases foaming, risks nucleic acid shearing, and generates micro-aerosols from high-copy positive controls—a major false-positive contamination risk in molecular laboratories. **Recommended remediation:** Validate replacing *"pulse-vortex"* with gentle pipetting to mix followed by brief centrifugation (`2,000 × g, 15 s`), then update both the Global Core IFU and benchtop QRG simultaneously.
+1. **Pulse-Vortexing RNA Positive Controls (`SC2PC` & `Combined FluSC2PC`):** `LB-122 Rev 06` directs analysts to *"pulse-vortex"* rehydrated `SC2PC` and assembled `Combined FluSC2PC` (`10 µL SC2PC + 90 µL extracted 1:10 SIPC`). Vortexing RNA solutions increases foaming, risks nucleic acid shearing, and generates micro-aerosols from high-copy positive controls, creating a major false-positive contamination risk in molecular laboratories. **Recommended remediation:** Validate replacing *"pulse-vortex"* with gentle pipetting to mix followed by brief centrifugation (`2,000 × g, 15 s`), then update both the Global Core IFU and benchtop QRG simultaneously.
 2. **Direct `10%` Bleach-to-`70%` Ethanol Decontamination Without Water Rinse (Page 10):** `LB-122 Rev 06` states *"Residual bleach should be removed using 70% ethanol."* Applying ethanol directly onto wet sodium hypochlorite can produce chloroform and chlorinated byproducts inside biosafety cabinets and accelerates stainless-steel corrosion. **Recommended remediation:** Coordinate with EHS and Regulatory Affairs to specify an intermediate water wipe (`10% bleach → nuclease-free water → 70% ethanol → RNase AWAY`) consistently across both the IFU and QRG.
 
 ## Related Portfolio Deliverables

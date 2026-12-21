@@ -1,5 +1,5 @@
 ---
-title: "FDA 21 CFR 809.10 — IVD Labeling Specification & AI Agent Guide"
+title: "FDA 21 CFR 809.10: IVD Labeling Specification & AI Agent Guide"
 description: "Complete regulatory requirements, verbatim mandatory statements, statutory section ordering, and executable AI agent instructions for drafting FDA-compliant In Vitro Diagnostic (IVD) labels and Instructions for Use (IFUs) under 21 CFR 809.10."
 tags:
   - Regulatory Writing
@@ -10,7 +10,7 @@ tags:
   - AI Agent Instructions
 ---
 
-# FDA 21 CFR 809.10 — IVD Labeling Specification & AI Agent Guide
+# FDA 21 CFR 809.10: IVD Labeling Specification & AI Agent Guide
 
 !!! info "Dual-Purpose Document (Portfolio Reference & AI Agent Specification)"
     This document functions both as a structured regulatory reference to **21 CFR 809.10** (*Labeling for in vitro diagnostic products*, eCFR verified December 2026) and as an executable instruction set for an AI authoring agent tasked with drafting, reviewing, or auditing US IVD labels and package inserts (Instructions for Use, or IFUs).
@@ -58,7 +58,7 @@ Copy the exact statutory wording below whenever the corresponding regulatory cat
 | **Class I Exempt Analyte Specific Reagents (ASR)** | `809.10(e)(1)(x)` | `Analyte Specific Reagent. Analytical and performance characteristics are not established` |
 | **Class II & III Analyte Specific Reagents (ASR)** | `809.10(e)(1)(xi)` | `Analyte Specific Reagent. Except as a component of the approved/cleared test (Name of approved/cleared test), analytical and performance characteristics of this ASR are not established.` |
 
-## 3. Product Labels — Immediate & Outer Containers (`809.10(a)`)
+## 3. Product Labels: Immediate & Outer Containers (`809.10(a)`)
 
 Under FD&C Act Section 201(k) (incorporated in `809.10(a)`), required label information must appear on the immediate container **and** on the outside container or wrapper of the retail package (or be easily legible through it), unless a container exemption applies.
 
@@ -155,7 +155,7 @@ Exempt from `(a)` and `(b)` (and Part 861 standards) only if:
 - **Reagents (`(d)(1)`):** Must bear `(i)` proprietary and established name; `(ii)` ingredient quantity/proportion/concentration (and biological source/activity); `(iii)` purity/quality with quantitative impurities (or conformity statement to ACS, USP, NF, or NRC); `(iv)` `16 CFR part 1500` warnings/precautions plus `"For Laboratory Use."`; `(v)` stability-backed storage instructions; `(vi)` net quantity; `(vii)` manufacturer/packer/distributor name and address; `(viii)` lot/control number. Small immediate containers (`(d)(1)(ix)`) may move `(ii)`–`(vi)` to the outer container.
 - **Equipment (`(d)(2)`):** Statement adequately describing the product, its composition, and physical characteristics if necessary for proper use.
 
-### 5.3 Analyte Specific Reagents — ASRs (`809.10(e)`)
+### 5.3 Analyte Specific Reagents: ASRs (`809.10(e)`)
 
 Applies to building-block reagents such as monoclonal antibodies, DNA probes, viral antigens, and ligands (`21 CFR 864.4020`, `809.30`):
 
@@ -187,7 +187,7 @@ Must be written in **language appropriate for lay users** and include:
 ## 7. AI Agent Output Template (`809.10(b)` Commercial IVD IFU)
 
 ```markdown
-# [Proprietary Name] ([Established Name]) — Instructions for Use
+# [Proprietary Name] ([Established Name]): Instructions for Use
 
 **For In Vitro Diagnostic Use** | **Rx only** *(or applicable limiting statement)*
 

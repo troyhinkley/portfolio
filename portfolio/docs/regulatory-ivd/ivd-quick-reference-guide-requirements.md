@@ -1,5 +1,5 @@
 ---
-title: "IVD Benchtop QRG — Requirements & Authoring Standard"
+title: "IVD Benchtop QRG: Requirements & Authoring Standard"
 description: "Regulatory, usability (IEC 62366-1), layout, and QA requirements for authoring laminated benchtop Quick Reference Guides for professional-use IVD molecular assays."
 tags:
   - Regulatory Writing
@@ -11,7 +11,7 @@ tags:
   - ISO 20417
 ---
 
-# IVD Benchtop QRG — Authoring Standards
+# IVD Benchtop QRG: Authoring Standards
 
 !!! info "Regulatory Status of a Quick Reference Guide"
     A benchtop Quick Reference Guide (QRG) is **regulated accompanying labeling** under FDA, ISO & IEC. </br></br>
@@ -29,7 +29,7 @@ tags:
 | **`ISO 14971`** | Risk management framework linking high-severity use hazards (e.g., guanidine + bleach gas generation, carryover contamination, missed QC failures) to prominent QRG warnings. |
 
 !!! warning "Mandatory Subordination Rule"
-    A QRG **supplements** the IFU for trained operators performing routine runs—it **never replaces** the full IFU. Every QRG must display a prominent notice instructing users to consult the complete IFU before initial use and for full warnings, limitations, and performance data.
+    A QRG **supplements** the IFU for trained operators performing routine runs. Every QRG must display a prominent notice instructing users to consult the complete IFU before initial use and for full warnings, limitations, and performance data.
 
 ## 2. Mandatory Identification & Document Control Block
 
@@ -44,7 +44,7 @@ Place this compact metadata strip in the header and/or footer of every page so t
 
 ## 3. Required Benchtop Content (Critical-Task Focus)
 
-Structure the QRG in strict **chronological bench workflow order**—covering only the high-frequency, high-risk tasks an operator needs at the hood or thermocycler:
+Structure the QRG in strict **chronological bench workflow order**, covering only the high-frequency, high-risk tasks an operator needs at the hood or thermocycler:
 
 ### 3.1 Critical Safety & Contamination Controls (Top of Page 1)
 - **Immediate Hazards:** Chemical incompatibilities (e.g., *Never mix guanidine lysis buffers with bleach*), biohazard/BSL requirements, and required PPE.
@@ -91,8 +91,8 @@ Design for a gloved operator standing at a biosafety cabinet under fluorescent l
 - **Typography & Contrast:**
   - Clean sans-serif body font (e.g., `Inter`, `Source Sans 3`, or `Helvetica`) at **9–10 pt minimum** (never shrink body text below 8.5 pt to force a fit).
   - Use **tabular numerals** (`tabular-nums`) and **SI units** (`µL`, `°C`, `× g`, `min`, `s`) consistently in all tables.
-  - High contrast (dark text on white/light-tinted backgrounds); never rely on color alone to convey pass/fail or hazard status—pair color with bold labels (`PASS`, `FAIL`, `WARNING`, `+`/`−`) for color-blind accessibility and B&W printing.
-- **Symbols:** Use official `ISO 15223-1` vector/SVG symbols or standard text codes (`IVD`, `REF`, `Rx only`)—never casual Unicode emojis.
+  - High contrast (dark text on white/light-tinted backgrounds); never rely on color alone to convey pass/fail or hazard status; pair color with bold labels (`PASS`, `FAIL`, `WARNING`, `+`/`−`) for color-blind accessibility and B&W printing.
+- **Symbols:** Use official `ISO 15223-1` vector/SVG symbols or standard text codes (`IVD`, `REF`, `Rx only`), and avoid Unicode emojis.
 - **Lamination & Lab Durability (`ISO 20417:2026`):** Maintain at least `0.5 in` (`12.7 mm`) outer margins so laminated edges seal cleanly without clipping text and cards withstand routine `10%` bleach / `70%` ethanol wipe-downs.
 
 ## 6. Pre-Release QA & Traceability Checklist

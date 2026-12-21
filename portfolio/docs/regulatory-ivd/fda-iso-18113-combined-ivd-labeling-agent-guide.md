@@ -1,5 +1,5 @@
 ---
-title: "Combined FDA 21 CFR 809.10 + ISO 18113 (2022) — Global IVD Labeling Specification & AI Agent Guide"
+title: "Combined FDA 21 CFR 809.10 + ISO 18113 (2022): Global IVD Labeling Specification & AI Agent Guide"
 description: "Unified strict-superset regulatory requirements, conflict-resolution rules, clause crosswalk, and executable AI agent instructions for authoring dual-compliant US FDA and EU/IMDRF IVD labels and Instructions for Use (IFUs)."
 tags:
   - Regulatory Writing
@@ -12,7 +12,7 @@ tags:
   - AI Agent Instructions
 ---
 
-# Combined FDA 21 CFR 809.10 + ISO 18113 (2022) — Global IVD Labeling Specification & AI Agent Guide
+# Combined FDA 21 CFR 809.10 + ISO 18113 (2022): Global IVD Labeling Specification & AI Agent Guide
 
 !!! info "Dual-Purpose Document (Global Harmonization Reference & AI Agent Specification)"
     This specification merges **FDA 21 CFR 809.10** (US) and **ISO 18113-1 through -5:2022 / EN ISO 18113:2024** (EU IVDR / IMDRF) into a single **strict-superset authoring standard**. Use it whenever a commercial IVD product requires a unified **Global Core IFU** or multi-market label that satisfies both US and international regulators simultaneously.
@@ -112,9 +112,9 @@ Every dual-compliant Global IFU must follow the **15-section FDA order** below w
 ## 6. AI Agent Output Template (Dual-Compliant Global IVD IFU)
 
 ```markdown
-# [Proprietary Name] ([Established Name]) — Instructions for Use
+# [Proprietary Name] ([Established Name]): Instructions for Use
 
-**Catalogue No. (`REF`):** [REF] | **IVD** — **For In Vitro Diagnostic Use** | **Rx only** *(or Self-Testing notice)* | **Version:** [vX.X] | **Date of Last Revision:** [YYYY-MM-DD]
+**Catalogue No. (`REF`):** [REF] | **IVD** (**For In Vitro Diagnostic Use**) | **Rx only** *(or Self-Testing notice)* | **Version:** [vX.X] | **Date of Last Revision:** [YYYY-MM-DD]
 
 ## 1. Proprietary and Established Name
 - **Proprietary Name:** [Brand name]

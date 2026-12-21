@@ -1,5 +1,5 @@
 ---
-title: "ISO 18113 (2022) Series — IVD Labelling Specification & AI Agent Guide"
+title: "ISO 18113 (2022) Series: IVD Labelling Specification & AI Agent Guide"
 description: "Complete clause-by-clause requirements across ISO 18113-1 through ISO 18113-5 (2022 editions; EN ISO 18113:2024) and executable AI agent instructions for authoring globally harmonized IVD labels and Instructions for Use (IFUs)."
 tags:
   - Regulatory Writing
@@ -11,10 +11,10 @@ tags:
   - AI Agent Instructions
 ---
 
-# ISO 18113 (2022) Series — IVD Labelling Specification & AI Agent Guide
+# ISO 18113 (2022) Series: IVD Labelling Specification & AI Agent Guide
 
 !!! info "Dual-Purpose Document (Portfolio Reference & AI Agent Specification)"
-    This document functions both as a structured regulatory reference to the five-part **ISO 18113:2022** series (*In vitro diagnostic medical devices — Information supplied by the manufacturer (labelling)*, adopted without modification as **EN ISO 18113:2024**) and as an executable instruction set for an AI authoring agent tasked with drafting, localizing, or auditing globally harmonized IVD outer labels, immediate container labels, instrument markings, and Instructions for Use (IFUs).
+    This document functions both as a structured regulatory reference to the five-part **ISO 18113:2022** series (*In vitro diagnostic medical devices: Information supplied by the manufacturer (labelling)*, adopted without modification as **EN ISO 18113:2024**) and as an executable instruction set for an AI authoring agent tasked with drafting, localizing, or auditing globally harmonized IVD outer labels, immediate container labels, instrument markings, and Instructions for Use (IFUs).
 
 ## 1. Standard Architecture & Part Routing Matrix
 
@@ -52,7 +52,7 @@ When instructed to draft or audit IVD labelling under **ISO 18113:2022**, comple
 !!! danger "Terminology, Safety & Legal Integrity Rules"
     1. **Zero fabricated data.** Never invent analytical/clinical performance metrics, traceability chains, cutoffs, UDI strings, lot/serial numbers, or storage temperatures. Insert `[PLACEHOLDER: <verified source required>]`.
     2. **Enforce ISO 18113-1 standardized terminology:**
-       - Use **`biological reference interval`** (or `reference interval`) — **do not** use `"normal range"`, `"normal values"`, or `"clinical range"` (`Part 1, 3.1.9 Note 4` explicitly discourages them as ambiguous).
+       - Use **`biological reference interval`** (or `reference interval`); **do not** use `"normal range"`, `"normal values"`, or `"clinical range"` (`Part 1, 3.1.9 Note 4` explicitly discourages them as ambiguous).
        - Distinguish **`analyte`** (component, e.g., glucose) from **`measurand`** (quantity intended to be measured, e.g., amount-of-substance concentration of glucose in plasma) (`Part 1, 3.1.4`).
        - Distinguish **`calibration`** from **`calibration verification`** and **`adjustment`** (`Part 1, 3.1.11–3.1.12`).
     3. **Prohibit illegal safety/performance disclaimers (`Parts 3 & 5, Clause 5.1`).** Labelling **shall not** contain disclaimers related to safety and performance for the intended purpose that are incompatible with the manufacturer's obligation to design and manufacture a safe, performing device throughout its expected lifetime.
@@ -62,7 +62,7 @@ When instructed to draft or audit IVD labelling under **ISO 18113:2022**, comple
        - **Parts 2 & 3 (Professional):** Precise clinical/metrological terminology; `ISO 8601-1` dates (`YYYY-MM-DD` or `YYYY-MM`).
        - **Parts 4 & 5 (Self-Testing):** Plain language easily understood by a lay person (`Part 4, 4.3.1`), supplemented by drawings/diagrams/video where appropriate; lay-friendly IVD notice (e.g., `"Only for use outside the body"`); lay-familiar date formats (`2027-May-01`, `May 01, 2027`); and explicit **follow-up action** instructions advising consultation with a healthcare provider before making medical decisions.
 
-## 3. Part 1 (`ISO 18113-1:2022`) — Universal General Requirements
+## 3. Part 1 (`ISO 18113-1:2022`): Universal General Requirements
 
 All labelling generated under Parts 2–5 must satisfy **Clause 4** of ISO 18113-1:2022:
 
@@ -84,7 +84,7 @@ All labelling generated under Parts 2–5 must satisfy **Clause 4** of ISO 18113
 
 ### 4.1 Universal UDI Rules (`Parts 2–5`, Clause 5.2.3 / 5.2.4)
 
-- **Dual Representation:** Include both **AIDC** (e.g., 1D/2D DataMatrix barcode meeting `ISO/IEC 15415` quality) and **HRI** (legible interpretation of encoded UDI characters — distinct from other label text). When space severely constrains both, AIDC is generally preferred unless HRI is more appropriate to the user environment.
+- **Dual Representation:** Include both **AIDC** (e.g., 1D/2D DataMatrix barcode meeting `ISO/IEC 15415` quality) and **HRI** (legible interpretation of encoded UDI characters, distinct from other label text). When space severely constrains both, AIDC is generally preferred unless HRI is more appropriate to the user environment.
 - **Structure:** Must contain **UDI-DI** (device model key, e.g., GS1 GTIN or HIBC-LIC) plus **UDI-PI**:
   - **Reagents (Parts 2 & 4):** UDI-PI shall include at least **batch/lot code** and **expiry date**.
   - **Instruments (Parts 3 & 5):** UDI-PI shall include at least **serial number** (or batch code if managed by batch).
@@ -168,13 +168,13 @@ All labelling generated under Parts 2–5 must satisfy **Clause 4** of ISO 18113
 | `7.17` | `7.16` | **Disposal Information:** Safe decontamination and disposal of consumables, hazardous waste, batteries, and decommissioned instruments |
 | `7.18` | `7.17` | **Maintenance:** Cleaning, disinfection, and user-level preventive maintenance schedule *(excludes field servicing/repair per Clause 1)* |
 | `7.19` | `7.18` | **Troubleshooting:** Error codes, symptom-cause-action tables, and when to contact technical support |
-| *(N/A)* | `7.19` | **Follow-Up Action (Part 5 — Self-Testing):** Clear guidance on what lay users must do after obtaining results, including consulting a healthcare provider |
+| *(N/A)* | `7.19` | **Follow-Up Action (Part 5: Self-Testing):** Clear guidance on what lay users must do after obtaining results, including consulting a healthcare provider |
 | `7.20` | `7.20` | **Document Control:** Document ID, version, date of issue/first applicability, and revision history |
 
 ## 6. AI Agent Output Template (`ISO 18113-2:2022` Professional Reagent IFU)
 
 ```markdown
-# [Product Name] — Instructions for Use
+# [Product Name]: Instructions for Use
 
 **Catalogue No.:** [REF] | **In Vitro Diagnostic Medical Device (IVD)** | **Version:** [vX.X] | **Date of Issue:** [YYYY-MM-DD]
 
