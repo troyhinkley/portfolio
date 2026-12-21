@@ -49,14 +49,13 @@
 .md-header__inner {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  min-height: 2.4rem;
+  gap: 1.1rem;
+  min-height: 2.5rem;
 }
 
 .site-brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
   color: #FFFFFF;
   text-decoration: none;
   margin-right: auto;
@@ -67,32 +66,45 @@
   opacity: 0.9;
 }
 
-.site-brand-mark {
-  display: block;
-  width: 24px;
-  height: 24px;
-  border-radius: 5px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  flex-shrink: 0;
-}
-
 .site-brand-name {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-weight: 700;
   letter-spacing: -0.01em;
   color: #FFFFFF;
   white-space: nowrap;
 }
 
-.site-brand-role {
-  font-size: 0.74rem;
-  font-weight: 400;
-  color: rgba(255, 255, 255, 0.72);
-  padding-left: 0.6rem;
-  border-left: 1px solid rgba(255, 255, 255, 0.22);
+.site-header-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  overflow-x: auto;
+  scrollbar-width: none;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+}
+
+.site-header-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.site-header-nav__link {
+  color: rgba(255, 255, 255, 0.84);
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-header-nav__link:hover {
+  color: #FFFFFF;
+}
+
+.site-header-nav__link--active {
+  color: #FFFFFF;
+  font-weight: 600;
+  border-bottom-color: #FFFFFF;
 }
 
 .header-home-btn {
@@ -109,6 +121,7 @@
   font-weight: 600;
   letter-spacing: 0.01em;
   white-space: nowrap;
+  flex-shrink: 0;
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -119,8 +132,8 @@
   color: #FFFFFF;
 }
 
-@media screen and (max-width: 48em) {
-  .site-brand-role {
+@media screen and (max-width: 54em) {
+  .site-header-nav {
     display: none;
   }
 }
