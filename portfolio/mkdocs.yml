@@ -6,6 +6,7 @@ docs_dir: docs
 site_dir: site
 watch:
   - content/snippets
+  - ../publications
 hooks: [scripts/routes.py]
 strict: true
 theme:
@@ -24,6 +25,7 @@ theme:
     - navigation.top
     - navigation.tracking
     - navigation.footer
+    - toc.integrate
     - content.code.copy
     - content.tabs.link
 plugins: []
@@ -40,14 +42,8 @@ nav:
       - CDC Flu SC2 QRG (PDF): projects/guide.md
       - Benchtop QRG Requirements: regulatory-ivd/ivd-quick-reference-guide-requirements.md
   - Case Study & Editing:
-      - CDC IFU Case Study: projects/case-study.md
-      - Regulatory Gap Analysis: regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis.md
       - Active-Voice Rewrite Audit: projects/active-voice-audit.md
-      - Editorial Concision Exercise: projects/editing.md
-      - Regulatory Review Matrix: projects/review.md
-  - Publishing & Workflows:
-      - Single-Source Publishing: projects/publishing.md
-      - AI Draft Review Workflow: projects/authoring.md
+      - CDC IFU Case Study & Gap Analysis: projects/case-study.md
   - Publications: /publications/
   - About & Contact: about.md
 markdown_extensions:
@@ -62,7 +58,7 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
   - toc:
-      toc_depth: 3
+      toc_depth: 2
       permalink: false
   - pymdownx.snippets:
       base_path: [content/snippets]

@@ -7,7 +7,6 @@ description: Eight side-by-side active-voice rewrites from the 78-page CDC Flu S
 --8<-- "active-voice-audit.md"
 
 <div class="cta-row" markdown="1">
-[Read the CDC IFU Case Study](case-study.md){ .md-button .md-button--primary }
-[Regulatory Gap Analysis](../regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis.md){ .md-button }
-[Editorial Concision Exercise](editing.md){ .md-button }
+[Read the Case Study &amp; Gap Analysis →](case-study.md){ .md-button .md-button--primary }
+[Quick Reference Guide](guide.md){ .md-button }
 </div>

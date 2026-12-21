@@ -11,9 +11,6 @@ from pathlib import Path
 before, after = [len(s[2:].split()) for s in Path("content/snippets/edit.md").read_text().splitlines() if s.startswith("> ")]
 Path("content/snippets/counts.md").write_text(f"The edit went from **{before} words to {after}**, a **{100*(before-after)/before:.1f}%** reduction.\n")
 PY
-cat content/templates/layout.typ > build/brief.typ
-pandoc content/snippets/brief.md -t typst >> build/brief.typ
-typst compile build/brief.typ "$assets/pdf/editorial-brief.pdf"
 typst compile --ppi 72 content/templates/social.typ "$assets/images/social.png"
 python3 -m mkdocs build --strict
 # Append standalone /publications/ page to sitemap.xml and refresh sitemap.xml.gz

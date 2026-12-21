@@ -40,4 +40,4 @@ The verb changes the document's status. A spell check would miss it.
 
 A model may invent a plausible citation or omit a qualification without flagging it. I compare the draft with the source in both directions, looking for additions and omissions. A missing-information marker helps me track a question. Its absence says nothing about accuracy.
 
-[See a regulatory review record →](review.md)
+[See a regulatory review record →](case-study.md#regulatory-review-matrix)

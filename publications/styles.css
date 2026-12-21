@@ -136,6 +136,7 @@ body {
 .site-brand {
   display: inline-flex;
   align-items: center;
+  gap: calc(0.45 * var(--md-rem));
   color: #FFFFFF;
   text-decoration: none;
   margin-right: auto;

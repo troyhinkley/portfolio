@@ -61,7 +61,7 @@ locations = {e.text for e in ElementTree.parse(root/"sitemap.xml").findall(".//{
 expected_locs = (set(pages) - {base+"404.html"}) | {base+"publications/"}
 if locations != expected_locs:
     errors.append(f"Sitemap mismatch: {locations ^ expected_locs}")
-expected_pdfs = {"CDC-Flu-SC2-QRG-v5.pdf", "editorial-brief.pdf", "troy-hinkley-resume.pdf"}
+expected_pdfs = {"CDC-Flu-SC2-QRG-v5.pdf", "troy-hinkley-resume.pdf"}
 actual_pdfs = {p.name for p in root.rglob("*.pdf")}
 if actual_pdfs != expected_pdfs:
     errors.append(f"Unexpected public PDF inventory: {actual_pdfs} (expected {expected_pdfs})")

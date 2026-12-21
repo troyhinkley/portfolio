@@ -73,6 +73,6 @@ In addition to structural and editorial defects, bench-level molecular biology r
 ## Related Portfolio Deliverables
 
 <div class="cta-row" markdown="1">
-[Active-Voice Rewrite Audit (8 Rewrites) →](../../projects/active-voice-audit.md){ .md-button .md-button--primary }
+[Active-Voice Rewrite Audit (8 Rewrites) →](../../projects/case-study.md#ifu-edits){ .md-button .md-button--primary }
 [View the QRG v5 PDF](../../projects/guide.md){ .md-button }
 </div>
