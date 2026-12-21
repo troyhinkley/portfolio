@@ -4,12 +4,13 @@ site_author: Troy Hinkley, PhD
 site_url: https://troyhinkley.com/
 docs_dir: docs
 site_dir: site
+watch:
+  - content/snippets
 hooks: [scripts/routes.py]
 strict: true
 theme:
   name: material
   custom_dir: overrides
-  logo: assets/images/th.svg
   favicon: assets/images/th.svg
   font:
     text: Plus Jakarta Sans
@@ -25,12 +26,9 @@ theme:
     - navigation.top
     - navigation.tracking
     - navigation.footer
-    - search.suggest
-    - search.highlight
     - content.code.copy
     - content.tabs.link
-plugins:
-  - search
+plugins: []
 extra_css:
   - stylesheets/portfolio.css
 extra:
@@ -40,9 +38,8 @@ extra:
   home: /
 nav:
   - Home: index.md
-  - QRG (PDF): projects/guide.md
-  - Rewrites & Gap Analysis:
-      - Active-Voice Rewrite Audit: regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-active-voice-rewrites.md
+  - Quick Reference Guide: projects/guide.md
+  - Gap Analysis & Editing:
       - Regulatory Gap Analysis: regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis.md
       - Editorial Concision Exercise: projects/editing.md
   - Regulatory Reference:
@@ -51,11 +48,6 @@ nav:
       - ISO 18113 (2022) Guide: regulatory-ivd/iso-18113-2022-ivd-labeling-agent-guide.md
       - IVD Labeling Agent User Guide: regulatory-ivd/ivd-labeling-agent-user-guide.md
       - Benchtop QRG Requirements: regulatory-ivd/ivd-quick-reference-guide-requirements.md
-  - Case Studies & Systems:
-      - Case Study Overview: projects/case-study.md
-      - Regulatory Review Matrix: projects/review.md
-      - Single-Source Publishing: projects/publishing.md
-      - AI-Assisted Authoring: projects/authoring.md
   - Publications: /publications/
   - About & Contact: about.md
 markdown_extensions:
@@ -69,7 +61,7 @@ markdown_extensions:
       alternate_style: true
   - toc:
       toc_depth: 3
-      permalink: true
+      permalink: false
   - pymdownx.snippets:
       base_path: [content/snippets]
       check_paths: true

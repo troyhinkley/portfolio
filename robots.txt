@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /*.pdf$
+Disallow: /assets/pdf/troy-hinkley-resume.pdf
+Sitemap: https://troyhinkley.com/sitemap.xml

@@ -18,7 +18,7 @@ I have spent more than a decade working in laboratories and leading teams across
 
 ## Selected publications
 
-My 24 peer-reviewed manuscripts span food science, diagnostics, and molecular biology. Selected first-author work includes the following articles.
+My 27 peer-reviewed manuscripts span food science, diagnostics, and molecular biology. Selected first-author work includes the following articles.
 
 - **Sensors** (2020), 20(7), 1953. A Syringe-based biosensor to rapidly detect low levels of Escherichia coli (ECOR13) in drinking water using engineered bacteriophages.
 - **Scientific Reports** (2018), 8, 14630. A phage-based assay for the rapid, quantitative, and single CFU visualization of E. coli (ECOR# 13) in drinking water.
@@ -26,6 +26,6 @@ My 24 peer-reviewed manuscripts span food science, diagnostics, and molecular bi
 
 [Browse my full publication record →](/publications/)
 
-## Contact
+## Contact & Profiles
 
-I'm available for scientific and regulatory technical writing opportunities. Reach me at [troyhinkleyphd@gmail.com](mailto:troyhinkleyphd@gmail.com).
+I'm available for scientific and regulatory technical writing opportunities. Reach me at [troyhinkleyphd@gmail.com](mailto:troyhinkleyphd@gmail.com), or find my code and publication record on [GitHub](https://github.com/troyhinkley) and [Google Scholar](https://scholar.google.com/citations?user=6QzlYFQAAAAJ).

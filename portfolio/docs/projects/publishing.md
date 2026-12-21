@@ -3,7 +3,7 @@ description: A single Markdown brief rendered for the web and PDF with MkDocs, P
 ---
 # One source, two formats
 
-I maintain the editorial brief below in a single Markdown file. MkDocs includes that file on this page. Pandoc converts the same text for a Typst print layout, which also supplies the homepage preview.
+I maintain the editorial brief below in a single Markdown file. MkDocs includes that file on this page, and Pandoc converts the same text for a Typst print layout (`editorial-brief.pdf`) so both editions stay in sync.
 
 [Compare the PDF edition](../assets/pdf/editorial-brief.pdf){ .md-button .md-button--primary }
 

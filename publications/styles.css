@@ -104,7 +104,8 @@ body {
 }
 
 .site-header-top {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  background: var(--accent-primary-hover);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .site-header-inner,
@@ -117,7 +118,9 @@ body {
 .site-header-inner {
   display: flex;
   align-items: center;
-  min-height: 48px;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 46px;
 }
 
 .site-brand {
@@ -127,15 +130,63 @@ body {
   color: #FFFFFF;
   text-decoration: none;
   font-weight: 700;
-  font-size: 0.96rem;
+  font-size: 0.92rem;
   letter-spacing: -0.01em;
+  min-width: 0;
 }
 
 .site-brand-logo {
   display: block;
-  width: 26px;
-  height: 26px;
+  width: 24px;
+  height: 24px;
   border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  flex-shrink: 0;
+}
+
+.site-brand-name {
+  white-space: nowrap;
+}
+
+.site-brand-role {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.72);
+  padding-left: 10px;
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-home-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.header-home-btn:hover,
+.header-home-btn:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #FFFFFF;
+}
+
+@media (max-width: 720px) {
+  .site-brand-role {
+    display: none;
+  }
 }
 
 .site-tabs {

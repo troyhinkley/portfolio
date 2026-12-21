@@ -73,6 +73,6 @@ In addition to structural and editorial defects, primary-source molecular biolog
 ## Related Portfolio Deliverables
 
 <div class="cta-row" markdown="1">
-[Active-Voice Rewrite Audit (8 Rewrites) →](cdc-flu-sc2-active-voice-rewrites.md){ .md-button .md-button--primary }
+[Active-Voice Rewrite Audit (8 Rewrites) →](../../index.md#ifu-edits){ .md-button .md-button--primary }
 [View the QRG v5 PDF](../../projects/guide.md){ .md-button }
 </div>

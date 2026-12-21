@@ -8,5 +8,6 @@ citations.csv
 portfolio/.venv/
 portfolio/build/
 portfolio/site/
+portfolio/styles/
 __pycache__/
 *.pyc
