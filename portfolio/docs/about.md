@@ -3,27 +3,17 @@ description: Troy Hinkley, PhD, molecular biologist and scientific technical wri
 ---
 # Troy Hinkley, PhD
 
-**Scientific and regulatory technical writer · Molecular biologist**
+**Molecular biologist · Scientific technical writer**
 
-I have spent more than a decade working in laboratories and leading teams across RNA vaccine manufacturing, quality control, bacteriophage diagnostics, and nanopore sequencing. I write for people who need to find an answer quickly and for reviewers who need to know where that answer came from.
+I have spent more than a decade working in laboratories and leading teams across bacteriophage diagnostics and RNA vaccine manufacturing.
 
 [View my resume](assets/pdf/troy-hinkley-resume.pdf){ .md-button .md-button--primary target="_blank" rel="noopener" }
 [Email me](mailto:troyhinkleyphd@gmail.com){ .md-button }
 
-## What I bring to a writing team
+--8<-- "team-value.md"
 
-- **Scientific editing:** I check the language around a result as closely as the numbers themselves. [See an example](projects/case-study.md).
-- **Publishing systems:** I use Markdown, Git, MkDocs, Pandoc, and Typst to maintain web and print editions from shared text.
-
-## Selected publications
-
-My peer-reviewed manuscripts span food science, diagnostics, and molecular biology. Selected first-author work includes the following articles.
-
-- **Sensors** (2020), 20(7), 1953. A Syringe-based biosensor to rapidly detect low levels of Escherichia coli (ECOR13) in drinking water using engineered bacteriophages.
-- **Scientific Reports** (2018), 8, 14630. A phage-based assay for the rapid, quantitative, and single CFU visualization of E. coli (ECOR# 13) in drinking water.
-
-[Browse my full publication record →](/publications/)
+--8<-- "selected-publications.md"
 
 ## Contact
 
-I'm available for scientific and regulatory technical writing opportunities. Reach me at [troyhinkleyphd@gmail.com](mailto:troyhinkleyphd@gmail.com), or find my code and publication record on [GitHub](https://github.com/troyhinkley) and [Google Scholar](https://scholar.google.com/citations?user=6QzlYFQAAAAJ).
+I'm available for scientific technical writing opportunities. Reach me at [troyhinkleyphd@gmail.com](mailto:troyhinkleyphd@gmail.com), or find my code and publication record on [GitHub](https://github.com/troyhinkley) and [Google Scholar](https://scholar.google.com/citations?user=6QzlYFQAAAAJ).

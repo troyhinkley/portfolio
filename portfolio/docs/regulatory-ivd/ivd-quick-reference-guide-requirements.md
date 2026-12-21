@@ -2,7 +2,7 @@
 title: "IVD Benchtop QRG: Requirements & Authoring Standard"
 description: "Regulatory, usability (IEC 62366-1), layout, and QA requirements for authoring laminated benchtop Quick Reference Guides for professional-use IVD molecular assays."
 tags:
-  - Regulatory Writing
+  - Scientific Technical Writing
   - Quick Reference Guide
   - IVD
   - IEC 62366-1

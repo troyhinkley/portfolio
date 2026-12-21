@@ -4,7 +4,7 @@ description: "Independent editorial review and clause-by-clause regulatory gap a
 ---
 # CDC IFU Case Study &amp; Regulatory Gap Analysis (`LB-122 Rev 06`)
 
-**Independent case study** · CDC Flu SC2 Multiplex Assay · Regulatory &amp; technical writing
+**Independent case study** · CDC Flu SC2 Multiplex Assay · Scientific technical writing
 
 This review evaluates the public-domain **CDC Influenza SARS-CoV-2 (Flu SC2) Multiplex Assay EUA IFU (`LB-122 Rev 06`, Effective August 6, 2024, 78 pages)** against commercial **FDA 21 CFR 809.10** and **ISO 18113-2:2022** labeling requirements. It documents what can carry forward as written, what requires restructuring, which commercial gaps need new verification data, and where editorial changes stop pending confirmation from the data owner. This was a self-directed exercise; the CDC did not commission or approve it.
 

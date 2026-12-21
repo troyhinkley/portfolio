@@ -45,6 +45,7 @@ rsync -a --delete \
   --exclude='CNAME' \
   --exclude='robots.txt' \
   --exclude='citations.csv' \
+  --exclude='assets/coverletter' \
   --exclude='portfolio' \
   --exclude='publications' \
   site/ ../

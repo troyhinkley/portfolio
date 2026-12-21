@@ -1,12 +1,12 @@
 ---
-title: Scientific technical writer
+title: Molecular biologist · Scientific technical writer
 hide: [navigation, toc]
 ---
 <section class="hero-pub">
   <div>
     <h1 class="hero-pub__title">Troy Hinkley, PhD</h1>
     <p class="hero-pub__lead">
-      <strong>Scientific technical writer</strong> with 10+ years of molecular biology experience split across RNA vaccines, novel phage diagnostics and antibody discovery.
+      <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience encompassing RNA vaccines, novel phage diagnostics and antibody discovery.
     </p>
     <div class="hero-pub__links">
       <a href="about/">About</a>
@@ -102,3 +102,7 @@ Here are some excerpts:
 [View All 8 Rewrites →](projects/active-voice-audit.md){ .md-button .md-button--primary }
 [Case Study &amp; Gap Analysis](projects/case-study.md){ .md-button }
 </div>
+
+--8<-- "team-value.md"
+
+--8<-- "selected-publications.md"

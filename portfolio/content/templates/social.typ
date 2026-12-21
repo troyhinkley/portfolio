@@ -4,6 +4,6 @@
 #v(20pt)
 #line(length:100%,stroke:2pt + rgb("#0F4C81"))
 #v(20pt)
-#text(size:65pt,weight:"bold")[Scientific & regulatory\ technical writer]
+#text(size:65pt,weight:"bold")[Molecular biologist &\ scientific technical writer]
 #v(30pt)
 #text(size:32pt,fill:rgb("#374151"))[Selected work    /    troyhinkley.com]
