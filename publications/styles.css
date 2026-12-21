@@ -1801,6 +1801,5 @@ body {
 }
 
 .site-footer-inner small {
-  width: 100%;
   color: var(--text-muted);
 }
