@@ -1,8 +1,8 @@
 ---
-title: CDC Flu SC2 Custom Quick Reference Guide (PDF)
+title: Custom Quick Reference Guide: CDC Flu SC2 Multiplex Assay
 description: View Troy Hinkley’s custom two-page CDC Flu SC2 quick reference guide (v5) distilled from the 78-page CDC EUA IFU (LB-122 Rev 06).
 ---
-# CDC Flu SC2 Custom Quick Reference Guide
+# Custom Quick Reference Guide: CDC Flu SC2 Multiplex Assay
 
 I designed this **Custom Quick Reference Guide (QRG)** as a compact benchtop companion to the 78-page CDC Influenza SARS-CoV-2 (Flu SC2) Multiplex Assay instructions for use (`LB-122 Rev 06`). Every workflow step, control criterion, and reagent setup rule was distilled so laboratory analysts can scan it at a glance and return to the exact right place after an interruption.
 

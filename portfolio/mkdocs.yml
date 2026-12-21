@@ -45,7 +45,6 @@ nav:
       - Active-Voice Rewrite Audit: projects/active-voice-audit.md
       - CDC IFU Case Study & Gap Analysis: projects/case-study.md
   - Publications: /publications/
-  - About & Contact: about.md
 markdown_extensions:
   - attr_list
   - md_in_html

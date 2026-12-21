@@ -154,7 +154,7 @@
   display: block;
 }
 
-/* Bold top-level left sidebar items (Home, Publications, About & Contact) to match section headings */
+/* Bold top-level left sidebar items (Home, Publications) to match section headings */
 .md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__link {
   font-weight: 700;
   color: var(--ink);
@@ -346,12 +346,18 @@
   width: 100%;
 }
 
-/* Side-by-side two-page QRG spread */
+.md-typeset .qrg-source-note {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin: 0 0 0.7rem;
+}
+
+/* Stacked full-width two-page QRG spread */
 .qrg-spread {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin: 1rem 0 1.25rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  margin: 0 0 1.5rem;
 }
 
 .md-typeset .pdf-card {

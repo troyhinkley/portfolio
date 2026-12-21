@@ -9,7 +9,6 @@ hide: [navigation, toc]
       <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience encompassing RNA vaccines, novel phage diagnostics and antibody discovery.
     </p>
     <div class="hero-pub__links">
-      <a href="about/">About</a>
       <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener">Resume</a>
       <a href="/publications/">Publications</a>
       <a href="https://github.com/troyhinkley" target="_blank" rel="noopener">GitHub</a>
@@ -35,7 +34,7 @@ hide: [navigation, toc]
   </aside>
 </section>
 
-## CDC Flu SC2 Quick Reference Guide
+<p class="qrg-source-note">Independent two-page distillation of the 78-page CDC Influenza SARS-CoV-2 Multiplex Assay IFU (<code>LB-122 Rev 06</code>, Eff. Aug. 6, 2024) · <a href="https://www.fda.gov/media/139743/download" target="_blank" rel="noopener">View source PDF ↗</a></p>
 
 <div class="qrg-spread">
   <figure class="pdf-card">
@@ -103,6 +102,10 @@ Here are some excerpts:
 [Case Study &amp; Gap Analysis](projects/case-study.md){ .md-button }
 </div>
 
+--8<-- "selected-publications.md"
+
 --8<-- "team-value.md"
 
---8<-- "selected-publications.md"
+## Contact
+
+I'm available for scientific technical writing opportunities. Reach me at [troyhinkleyphd@gmail.com](mailto:troyhinkleyphd@gmail.com), or find my code and publication record on [GitHub](https://github.com/troyhinkley) and [Google Scholar](https://scholar.google.com/citations?user=6QzlYFQAAAAJ).
