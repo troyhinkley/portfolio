@@ -9,10 +9,10 @@
 #### 1. Results Interpretation Rules (`Page 30`)
 
 <div class="rewrite-pair" markdown="1">
-!!! quote "Original Verbatim: Passive & Dense (211 words)"
-    "SC2 Multiplex Assay, the result should be considered invalid for the specimen. Repeat testing of specimen nucleic acid and/or re-extract and repeat RT-PCR. If all targets are negative after retest, report the specimen as invalid. Collection of a new specimen and subsequent testing should be considered. **Positive result** When all controls exhibit the expected results and one or more of the viral targets (InfA, InfB, and/or SC2) DOES cross the threshold line BEFORE 40.00 Ct then the specimen is considered positive for those virus(es). Multiple viruses may be detected in a single specimen. **Negative result** When all controls exhibit the expected results, a specimen is considered negative if all viral targets’ cycle threshold curves (InfA, InfB and SC2) DO NOT cross the threshold line BEFORE 40.00 Ct (< 40.00 cycles) AND the RP internal control DOES cross the threshold line at <35.00 Ct. **Invalid result** When all controls exhibit the expected results, and no curves cross the threshold line BEFORE 40.00 Ct (< 40.00 cycles) for InfA, InfB, SC2, and BEFORE 35.00 Ct (<35.00 cycles) for RP, then the result is invalid. Repeat testing of specimen nucleic acid and/or re-extract and repeat RT-PCR. If the specimen remains invalid upon retest, collection of a new specimen and subsequent testing should be considered."
+!!! quote "Original Verbatim: Passive & Dense (206 words)"
+    "[...] the result should be considered invalid for the specimen. Repeat testing of specimen nucleic acid and/or re-extract and repeat RT-PCR. If all targets are negative after retest, report the specimen as invalid. Collection of a new specimen and subsequent testing should be considered. **Positive result** When all controls exhibit the expected results and one or more of the viral targets (InfA, InfB, and/or SC2) DOES cross the threshold line BEFORE 40.00 Ct then the specimen is considered positive for those virus(es). Multiple viruses may be detected in a single specimen. **Negative result** When all controls exhibit the expected results, a specimen is considered negative if all viral targets’ cycle threshold curves (InfA, InfB and SC2) DO NOT cross the threshold line BEFORE 40.00 Ct (< 40.00 cycles) AND the RP internal control DOES cross the threshold line at <35.00 Ct. **Invalid result** When all controls exhibit the expected results, and no curves cross the threshold line BEFORE 40.00 Ct (< 40.00 cycles) for InfA, InfB, SC2, and BEFORE 35.00 Ct (<35.00 cycles) for RP, then the result is invalid. Repeat testing of specimen nucleic acid and/or re-extract and repeat RT-PCR. If the specimen remains invalid upon retest, collection of a new specimen and subsequent testing should be considered."
 
-!!! success "Active-Voice Rewrite (109 words, 48% reduction)"
+!!! success "Active-Voice Rewrite (109 words, 47% reduction)"
     Interpret clinical specimens only after all run controls pass:
 
     - **Positive:** Report a specimen as **Positive** for each viral target (`InfA`, `InfB`, and/or `SC2`) that crosses the threshold at **`< 40.00 Ct`**. The assay can detect co-infections in a single specimen.
@@ -28,8 +28,8 @@
 !!! success "Active-Voice Rewrite (94 words, 45% reduction)"
     CDC evaluated co-infection analytical sensitivity by serially diluting each viral target against high-titer background RNA (**Ct 21–23**; Table 24) from the other two targets.
 
-    - Analysts extracted RNA from three high-titer viral isolates (`2019-nCoV/USA-WA1/2020`, `A/Illinois/20/2018`, `B/Colorado/06/2017`) using the QIAGEN EZ1 DSP Virus Kit on the EZ1 Advanced XL and spiked in human A549 RNA to simulate clinical respiratory specimens.
-    - Technicians tested triplicate serial dilutions for each configuration (Table 25) with both **TaqPath™ 1-Step Multiplex Master Mix (No ROX)** and **Quantabio UltraPlex™ 1-Step ToughMix® (4X)**.
+    - CDC extracted RNA from three high-titer viral isolates (`2019-nCoV/USA-WA1/2020`, `A/Illinois/20/2018`, `B/Colorado/06/2017`) using the QIAGEN EZ1 DSP Virus Kit on the EZ1 Advanced XL and spiked in human A549 RNA to simulate clinical respiratory specimens.
+    - CDC tested triplicate serial dilutions for each configuration (Table 25) with both **TaqPath™ 1-Step Multiplex Master Mix (No ROX)** and **Quantabio UltraPlex™ 1-Step ToughMix® (4X)**.
 </div>
 #### 3. Specimen Referral to CDC (`Page 12`)
 
@@ -95,23 +95,23 @@
 !!! quote "Original Verbatim: Passive Prose + Verified Data Defect (146 words)"
     "Clinical performance of the SARS-CoV-2 Influenza Multiples Assay was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."
 
-!!! success "Active-Voice Rewrite (79 words, 46% reduction; typo & count corrected)"
-    CDC evaluated clinical performance using **104 residual upper and lower respiratory specimens** (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 triple-negative), confirmed with the FDA-authorized CDC 2019-nCoV rRT-PCR Diagnostic Panel and the FDA-cleared CDC Human Influenza Virus rRT-PCR Typing Kit.
+!!! success "Active-Voice Rewrite (proposed edit pending count confirmation)"
+    CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (`[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]`). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV rRT-PCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus rRT-PCR Typing Kit.
 
-    Analysts extracted all specimens on the **QIAGEN EZ1 Advanced XL** (EZ1 DSP Virus Kit) and tested them with both TaqPath™ 1-Step Multiplex Master Mix (No ROX) and Quantabio UltraPlex™ 1-Step ToughMix® (4X).
+    CDC extracted all specimens on the **QIAGEN EZ1 Advanced XL** (EZ1 DSP Virus Kit) and tested them with both TaqPath™ 1-Step Multiplex Master Mix (No ROX) and Quantabio UltraPlex™ 1-Step ToughMix® (4X).
 </div>
 
 ### Editing Summary
 
-Across the eight high-friction excerpts audited above from `EUA-CDC-Multiplex-ifu.pdf` (`LB-122 Rev 06`), converting passive constructions and nominalizations into direct active voice cut word count by **45% on average** while preserving 100% of the regulatory, biosafety, and analytical meaning.
+Across these eight excerpts from `EUA-CDC-Multiplex-ifu.pdf` (`LB-122 Rev 06`), converting passive constructions and nominalizations into active voice reduced word count by roughly **45% on average** while keeping technical cutoffs, safety rules, and open verification questions intact.
 
 | # | Source Section (`LB-122 Rev 06`) | Page | Original Words | Rewritten Words | Reduction | Primary Defect Fixed |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **1** | Results Interpretation (Positive/Negative/Invalid) | p. 30 | 211 | 109 | **48%** | 6 passive chains (`should be considered`, `is considered`); buried Ct cutoffs |
+| **1** | Results Interpretation (Positive/Negative/Invalid) | p. 30 | 206 | 109 | **47%** | 6 passive chains (`should be considered`, `is considered`); buried Ct cutoffs |
 | **2** | Co-Infection Sensitivity Study | p. 45 | 172 | 94 | **45%** | 6 passive verbs (`was evaluated`, `was extracted`, `were selected`, `were tested`) |
 | **3** | Specimen Referral to CDC | p. 12 | 127 | 67 | **47%** | Passive permission/routing chains (`may be shipped`, `should be directed`, `can be found`) |
 | **4** | False-Negative Footnote (`Table 10, Note b`) | p. 31 | 83 | 48 | **42%** | Triple hedging (`have not been determined`, `should especially be considered`, `should be considered`) |
 | **5** | Quality Control & Contamination Warnings | p. 10 | 95 | 51 | **46%** | Passive lab-safety rules (`should be maintained`, `must be thawed`, `should be cleaned`, `should be removed`) |
 | **6** | Limit of Detection Confirmation | p. 37 | 125 | 71 | **43%** | 5 passive verbs (`was demonstrated`, `were prepared`, `were then tested`, `were defined`, `are summarized`) |
 | **7** | Electronic Laboratory Reporting (ELR) Background | p. 32 | 122 | 56 | **54%** | Bureaucratic nominalizations (`implementation of adopted standards should be harmonized`) |
-| **8** | Clinical Evaluation Summary | p. 46 | 146 | 79 | **46%** | 5 passive verbs + arithmetic error (`104 positive` vs. `93 positive + 11 negative`) and typo (`Multiples`) |
+| **8** | Clinical Evaluation Summary | p. 46 | 146 | 89 | **39%** | 5 passive verbs + typo (`Multiples`); `104 positive` count discrepancy flagged pending owner confirmation |

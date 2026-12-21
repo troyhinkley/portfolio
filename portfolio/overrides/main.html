@@ -27,8 +27,8 @@
       <span class="site-brand-name">Troy Hinkley, PhD</span>
     </a>
     <div class="site-header-nav" aria-label="Primary navigation">
-      <a href="{{ 'guide/' | url }}" class="site-header-nav__link{% if cur.startswith('guide/') %} site-header-nav__link--active{% endif %}">Quick Reference Guide</a>
-      <a href="{{ 'regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis/' | url }}" class="site-header-nav__link{% if cur.startswith('regulatory-ivd/') or cur.startswith('editing/') %} site-header-nav__link--active{% endif %}">Gap Analysis &amp; Editing</a>
+      <a href="{{ 'guide/' | url }}" class="site-header-nav__link{% if cur.startswith('guide/') or cur.startswith('regulatory-ivd/ivd-quick-reference-guide-requirements/') %} site-header-nav__link--active{% endif %}">Quick Reference Guide</a>
+      <a href="{{ 'case-study/' | url }}" class="site-header-nav__link{% if cur.startswith('case-study/') or cur.startswith('regulatory-ivd/cdc-flu-sc2-modernization/') or cur.startswith('active-voice-audit/') or cur.startswith('editing/') or cur.startswith('review/') or cur.startswith('publishing/') or cur.startswith('authoring/') %} site-header-nav__link--active{% endif %}">Case Study &amp; Editing</a>
       <a href="{{ config.extra.research }}" class="site-header-nav__link">Publications</a>
       <a href="{{ 'about/' | url }}" class="site-header-nav__link{% if cur.startswith('about/') %} site-header-nav__link--active{% endif %}">About &amp; Contact</a>
     </div>

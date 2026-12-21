@@ -48,7 +48,7 @@ Structure the QRG in strict **chronological bench workflow order**, covering onl
 
 ### 3.1 Critical Safety & Contamination Controls (Top of Page 1)
 - **Immediate Hazards:** Chemical incompatibilities (e.g., *Never mix guanidine lysis buffers with bleach*), biohazard/BSL requirements, and required PPE.
-- **Contamination & Cold-Chain Rules:** Unidirectional workflow (Pre-PCR → Extraction → Positive Control), cold-block requirement (`2 °C to 8 °C`), and decontamination sequence (`10%` bleach → `70%` ethanol / RNase decontamination).
+- **Contamination & Cold-Chain Rules:** Unidirectional workflow (Pre-PCR → Extraction → Positive Control), cold-block requirement (`2 °C to 8 °C`), and decontamination sequence (`10%` bleach → nuclease-free water rinse → `70%` ethanol → RNase decontamination, aligned with EHS and IFU controls).
 
 ### 3.2 Pre-Run Prep & Master Mix Recipe
 - **Reagent Prep & Mixing Rules:** Thaw/aliquot limits, inversion/pipetting counts, centrifugation speed/time, and explicit prohibitions (e.g., **Do not vortex**).

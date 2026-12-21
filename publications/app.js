@@ -645,12 +645,12 @@ function renderPillars() {
     {
       id: 'phage',
       title: 'Bacteriophage Engineering & Diagnostics',
-      desc: 'Engineering bacteriophages with affinity-specific reporter probes to power filter-based and microfluidic lab-on-a-chip diagnostics for single-CFU E. coli detection.'
+      desc: 'Engineered bacteriophages with affinity-tagged reporter enzymes for filter-based and microfluidic diagnostics capable of single-CFU E. coli detection.'
     },
     {
       id: 'rna',
       title: 'Self-Amplifying RNA Vaccines & Therapeutics',
-      desc: 'Self-amplifying RNA vaccines across a massive range of targets, including hemorrhagic fevers (CCHFV, Sudan, Ebola, SFTSV, Andes hantavirus), respiratory & enteric viruses (H5N1, SARS-CoV-2, EV-D68, RSV), and latent/emerging threats (EBV, VZV, Nipah).'
+      desc: 'Self-amplifying RNA vaccines and therapeutics targeting hemorrhagic fevers (CCHFV, Sudan, Ebola, SFTSV, Andes hantavirus), respiratory and enteric viruses (H5N1, SARS-CoV-2, EV-D68, RSV), and latent or emerging pathogens (EBV, VZV, Nipah).'
     }
   ];
 

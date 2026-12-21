@@ -36,16 +36,18 @@ extra:
   home: /
 nav:
   - Home: index.md
-  - Quick Reference Guide: projects/guide.md
-  - Gap Analysis & Editing:
-      - Regulatory Gap Analysis: regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis.md
-      - Editorial Concision Exercise: projects/editing.md
-  - Regulatory Reference:
-      - FDA + ISO 18113 Combined Guide: regulatory-ivd/fda-iso-18113-combined-ivd-labeling-agent-guide.md
-      - FDA 21 CFR 809.10 Guide: regulatory-ivd/fda-21-cfr-809-10-ivd-labeling-agent-guide.md
-      - ISO 18113 (2022) Guide: regulatory-ivd/iso-18113-2022-ivd-labeling-agent-guide.md
-      - IVD Labeling Agent User Guide: regulatory-ivd/ivd-labeling-agent-user-guide.md
+  - Quick Reference Guide:
+      - CDC Flu SC2 QRG (PDF): projects/guide.md
       - Benchtop QRG Requirements: regulatory-ivd/ivd-quick-reference-guide-requirements.md
+  - Case Study & Editing:
+      - CDC IFU Case Study: projects/case-study.md
+      - Regulatory Gap Analysis: regulatory-ivd/cdc-flu-sc2-modernization/cdc-flu-sc2-regulatory-gap-analysis.md
+      - Active-Voice Rewrite Audit: projects/active-voice-audit.md
+      - Editorial Concision Exercise: projects/editing.md
+      - Regulatory Review Matrix: projects/review.md
+  - Publishing & Workflows:
+      - Single-Source Publishing: projects/publishing.md
+      - AI Draft Review Workflow: projects/authoring.md
   - Publications: /publications/
   - About & Contact: about.md
 markdown_extensions:
@@ -57,6 +59,8 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - toc:
       toc_depth: 3
       permalink: false
