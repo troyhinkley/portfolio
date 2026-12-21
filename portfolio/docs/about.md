@@ -13,16 +13,14 @@ I have spent more than a decade working in laboratories and leading teams across
 ## What I bring to a writing team
 
 - **Scientific editing**—I check the language around a result as closely as the numbers themselves. [See an example](projects/case-study.md).
-- **Regulatory documentation**—I track source passages, proposed changes, and questions for review in a [decision record](projects/review.md).
 - **Publishing systems**—I use Markdown, Git, MkDocs, Pandoc, and Typst to maintain [web and print editions](projects/publishing.md) from shared text.
 
 ## Selected publications
 
-My 27 peer-reviewed manuscripts span food science, diagnostics, and molecular biology. Selected first-author work includes the following articles.
+My peer-reviewed manuscripts span food science, diagnostics, and molecular biology. Selected first-author work includes the following articles.
 
 - **Sensors** (2020), 20(7), 1953. A Syringe-based biosensor to rapidly detect low levels of Escherichia coli (ECOR13) in drinking water using engineered bacteriophages.
 - **Scientific Reports** (2018), 8, 14630. A phage-based assay for the rapid, quantitative, and single CFU visualization of E. coli (ECOR# 13) in drinking water.
-- **Journal of Food Processing and Preservation** (2016), 40(5), 963–968. Determination of quantitative sodium mass transfer coefficient during osmotic processing of potatoes.
 
 [Browse my full publication record →](/publications/)
 
