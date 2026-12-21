@@ -33,7 +33,7 @@ extra_css:
   - stylesheets/portfolio.css
 extra:
   generator: false
-  email: troyhinkleyphd@gmail.com
+  email: troy.hinkley@gmail.com
   research: /publications/
   home: /
 nav:

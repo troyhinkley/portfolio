@@ -13,7 +13,7 @@ hide: [navigation, toc]
       <a href="/publications/">Publications</a>
       <a href="https://github.com/troyhinkley" target="_blank" rel="noopener">GitHub</a>
       <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="mailto:troyhinkleyphd@gmail.com">Contact</a>
+      <a href="mailto:troy.hinkley@gmail.com">Contact</a>
     </div>
   </div>
   <aside class="hero-pub__card" aria-label="Highlights">
@@ -108,4 +108,4 @@ Here are some excerpts:
 
 ## Contact
 
-I'm available for scientific technical writing opportunities. Reach me at [troyhinkleyphd@gmail.com](mailto:troyhinkleyphd@gmail.com), or find my code and publication record on [GitHub](https://github.com/troyhinkley) and [Google Scholar](https://scholar.google.com/citations?user=6QzlYFQAAAAJ).
+I'm available for scientific technical writing opportunities. Reach me at [troy.hinkley@gmail.com](mailto:troy.hinkley@gmail.com), or find my code and publication record on [GitHub](https://github.com/troyhinkley) and [Google Scholar](https://scholar.google.com/citations?user=6QzlYFQAAAAJ).
