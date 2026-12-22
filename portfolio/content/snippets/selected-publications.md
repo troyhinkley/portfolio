@@ -34,7 +34,7 @@
     <div class="pub-main">
       <div class="pub-meta-top">
         <span class="venue-name">Molecular Therapy</span>
-        <span class="venue-details">(2026) &bull; Vol. 34, No. 7, pp. 4136-4152</span>
+        <span class="venue-details">(2026) &bull; Vol. 34, No. 7, pp. 4136–4152</span>
       </div>
       <h4 class="pub-title">
         <button type="button" class="pub-title-btn" aria-expanded="false">
@@ -63,7 +63,7 @@
     <div class="pub-main">
       <div class="pub-meta-top">
         <span class="venue-name">Molecular Therapy</span>
-        <span class="venue-details">(2023) &bull; Vol. 31, No. 8, pp. 2360-2375</span>
+        <span class="venue-details">(2023) &bull; Vol. 31, No. 8, pp. 2360–2375</span>
       </div>
       <h4 class="pub-title">
         <button type="button" class="pub-title-btn" aria-expanded="false">

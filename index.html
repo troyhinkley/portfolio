@@ -102,7 +102,7 @@
     
 
 <header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Site header">
+  <nav class="md-header__inner md-grid" aria-label="Primary navigation">
     <label class="md-header__button md-icon" for="__drawer" aria-label="Open navigation">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </label>
@@ -110,12 +110,21 @@
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>
       <span class="site-brand-name">Troy Hinkley, PhD</span>
     </a>
-    <div class="site-header-nav" aria-label="Primary navigation">
-      <a href="guide/" class="site-header-nav__link">Quick Reference Guide</a>
-      <a href="active-voice-audit/" class="site-header-nav__link">Case Study &amp; Editing</a>
+    <div class="site-header-nav" aria-label="Main navigation">
+      <a href="." class="site-header-nav__link site-header-nav__link--active">Home</a>
       <a href="/publications/" class="site-header-nav__link">Publications</a>
+      <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="site-header-nav__link">Resume</a>
     </div>
   </nav>
+  <div class="site-subbar">
+    <nav class="site-subbar__inner md-grid" aria-label="CDC Flu SC2 portfolio">
+      <span class="site-subbar__label">Technical Writing Portfolio</span>
+      <a href="guide/" class="site-header-nav__link">Custom QRG</a>
+      <a href="regulatory-ivd/ivd-quick-reference-guide-requirements/" class="site-header-nav__link">QRG Requirements</a>
+      <a href="active-voice-audit/" class="site-header-nav__link">Active-Voice Rewrite</a>
+      <a href="case-study/" class="site-header-nav__link">Gap Analysis</a>
+    </nav>
+  </div>
 </header>
 
     <div class="md-container" data-md-component="container">
@@ -220,7 +229,7 @@
   <a href="#ifu-edits" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Selected Before-and-After Edits (LB-122 Rev 06)
+        Selected before-and-after edits (LB-122 Rev 06)
       
     </span>
   </a>
@@ -548,14 +557,14 @@
   <div>
     <h1 class="hero-pub__title">Troy Hinkley, PhD</h1>
     <p class="hero-pub__lead">
-      <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience encompassing RNA vaccines, novel phage diagnostics and antibody discovery.
+      <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience encompassing RNA vaccines, novel phage diagnostics, and antibody discovery.
     </p>
     <div class="hero-pub__links">
-      <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a href="/publications/">Publications</a>
-      <a href="https://github.com/troyhinkley" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="mailto:troy.hinkley@gmail.com">Contact</a>
+      <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="hero-pub__cta">Resume</a>
+      <a href="/publications/" class="hero-pub__cta">Publications</a>
+      <a href="https://github.com/troyhinkley" target="_blank" rel="noopener" class="hero-pub__cta">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ" target="_blank" rel="noopener" class="hero-pub__cta">Google Scholar</a>
+      <a href="mailto:troy.hinkley@gmail.com" class="hero-pub__cta">Contact</a>
     </div>
   </div>
   <aside class="hero-pub__card" aria-label="Highlights">
@@ -591,7 +600,7 @@
   </figure>
 </div>
 
-<h2 id="ifu-edits">Selected Before-and-After Edits (<code>LB-122 Rev 06</code>)</h2>
+<h2 id="ifu-edits">Selected before-and-after edits (<code>LB-122 Rev 06</code>)</h2>
 <p>I performed a full active-voice and readability audit of the 78-page CDC Influenza SARS-CoV-2 Multiplex Assay IFU (<code>LB-122 Rev 06</code>).</p>
 <p>Here are some excerpts:</p>
 <h4 id="specimen-referral-to-cdc-page-12">Specimen Referral to CDC (<code>Page 12</code>)</h4>
@@ -622,7 +631,7 @@
 <ul>
 <li><strong>Positive:</strong> Report a specimen as <strong>Positive</strong> for each viral target (<code>InfA</code>, <code>InfB</code>, and/or <code>SC2</code>) that crosses the threshold at <strong><code>&lt; 40.00 Ct</code></strong>. The assay can detect co-infections in a single specimen.</li>
 <li><strong>Negative:</strong> Report a specimen as <strong>Negative</strong> when all three viral targets remain <strong><code>≥ 40.00 Ct</code></strong> and the <code>RP</code> internal control crosses the threshold at <strong><code>&lt; 35.00 Ct</code></strong>.</li>
-<li><strong>Invalid:</strong> Mark the result <strong>Invalid</strong> when all viral targets are <strong><code>≥ 40.00 Ct</code></strong> and <code>RP</code> is <strong><code>≥ 35.00 Ct</code></strong>. Repeat RT-PCR on the extracted RNA or re-extract the specimen. If the retest remains invalid, report <strong>Invalid</strong> and request a new specimen.</li>
+<li><strong>Invalid:</strong> Mark the result <strong>Invalid</strong> when all viral targets are <strong><code>≥ 40.00 Ct</code></strong> and <code>RP</code> is <strong><code>≥ 35.00 Ct</code></strong>. Repeat RT-qPCR on the extracted RNA or re-extract the specimen. If the retest remains invalid, report <strong>Invalid</strong> and request a new specimen.</li>
 </ul>
 </div>
 </div>
@@ -630,11 +639,11 @@
 <div class="rewrite-pair">
 <div class="admonition quote">
 <p class="admonition-title">Original Verbatim: Passive Prose + Verified Data Defect (146 words)</p>
-<p>"Clinical performance of the SARS-CoV-2 Influenza Multiples Assay was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."</p>
+<p>"Clinical performance of the SARS-CoV-2 Influenza Multiples Assay [sic] was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."</p>
 </div>
 <div class="admonition success">
 <p class="admonition-title">Active-Voice Rewrite (proposed edit pending count confirmation)</p>
-<p>CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (<code>[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]</code>). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV rRT-PCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus rRT-PCR Typing Kit.</p>
+<p>CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (<code>[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]</code>). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV RT-qPCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus RT-qPCR Typing Kit.</p>
 <p>CDC extracted all specimens on the <strong>QIAGEN EZ1 Advanced XL</strong> (EZ1 DSP Virus Kit) and tested them with both TaqPath™ 1-Step Multiplex Master Mix (No ROX) and Quantabio UltraPlex™ 1-Step ToughMix® (4X).</p>
 </div>
 </div>
@@ -677,7 +686,7 @@
     <div class="pub-main">
       <div class="pub-meta-top">
         <span class="venue-name">Molecular Therapy</span>
-        <span class="venue-details">(2026) &bull; Vol. 34, No. 7, pp. 4136-4152</span>
+        <span class="venue-details">(2026) &bull; Vol. 34, No. 7, pp. 4136–4152</span>
       </div>
       <h4 class="pub-title">
         <button type="button" class="pub-title-btn" aria-expanded="false">
@@ -706,7 +715,7 @@
     <div class="pub-main">
       <div class="pub-meta-top">
         <span class="venue-name">Molecular Therapy</span>
-        <span class="venue-details">(2023) &bull; Vol. 31, No. 8, pp. 2360-2375</span>
+        <span class="venue-details">(2023) &bull; Vol. 31, No. 8, pp. 2360–2375</span>
       </div>
       <h4 class="pub-title">
         <button type="button" class="pub-title-btn" aria-expanded="false">

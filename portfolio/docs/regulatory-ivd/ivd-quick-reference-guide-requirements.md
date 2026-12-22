@@ -1,5 +1,5 @@
 ---
-title: "IVD Benchtop QRG: Requirements & Authoring Standard"
+title: "Benchtop QRG Requirements"
 description: "Regulatory, usability (IEC 62366-1), layout, and QA requirements for authoring laminated benchtop Quick Reference Guides for professional-use IVD molecular assays."
 tags:
   - Scientific Technical Writing
@@ -11,7 +11,7 @@ tags:
   - ISO 20417
 ---
 
-# IVD Benchtop QRG: Authoring Standards
+# Benchtop QRG Requirements
 
 !!! info "Regulatory Status of a Quick Reference Guide"
     A benchtop Quick Reference Guide (QRG) is **regulated accompanying labeling** under FDA, ISO & IEC. </br></br>

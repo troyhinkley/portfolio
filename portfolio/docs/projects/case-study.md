@@ -19,7 +19,24 @@ Transitioning an Emergency Use Authorization (EUA) IFU to a commercial US/EU **G
 | **Compliance Status** | **4 Pass, 6 Restructure, 9 Commercial Gaps** across 19 mapped clauses | All 19 clauses mapped; all 9 commercial gaps flagged with `[SOURCE NEEDED]` |
 | **Editorial / QA Defects Found** | **5 verified defects** (count discrepancy, broken page cross-refs, truncated sentence, typos, inconsistent headers) | All 5 defects documented; confirmed typos and broken cross-references fixed, and the page 46 count discrepancy flagged pending data-owner confirmation |
 
-## 2. Clause-by-Clause Regulatory Gap Matrix
+## 2. Editorial &amp; QA Defects Caught in Source PDF (`LB-122 Rev 06`)
+
+Direct review of `EUA-CDC-Multiplex-ifu.pdf` surfaced five editorial and quality defects in the agency-authored labeling:
+
+1. **Arithmetic Discrepancy in Clinical Sample Count (Page 46):** The Clinical Evaluation paragraph states *"A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens..."* The positive subgroups sum to `93`, and `93 + 11 = 104` *total* specimens. It would be easy to replace "positive" with "total," which would make the sentence read cleanly, but it would also resolve a question the text alone cannot answer. I preserve the original wording in the review record and flag the passage with `[SOURCE NEEDED]` pending confirmation from the data owner.
+2. **Broken Internal Page Cross-References (Page 29):** The Results Interpretation Guide directs users to *"See pages 15 and 49 for referral and contact information."* In `LB-122 Rev 06`, Specimen Referral is on **Page 12** and Contact Information is on **Page 52** (stale page numbers left over from an earlier revision).
+3. **Truncated Sentence Fragment (Page 10):** Under Warnings and Precautions, a paragraph begins mid-sentence with lowercase *"minimize the risk of cross-contamination between samples, and the inadvertent introduction of nucleases..."* where the opening clause was dropped during PDF layout.
+4. **Product Name Typo (Page 46):** The Clinical Evaluation section refers to the *"SARS-CoV-2 Influenza **Multiples** Assay"* instead of *Multiplex Assay*.
+5. **Inconsistent Header Dates &amp; Revision Strings (Pages 1–52):** Page 1 displays `LB-122 Rev 06` and `Effective Date: August 6, 2024`, whereas multiple interior headers (e.g., Pages 2, 3, 4, 31, 44–52) render `LB-122 6,` and `Effective Date: August 2024`. Docs-as-code single-sourcing eliminates this class of manual header drift.
+
+## 3. Wet-Lab SME &amp; Biosafety Escalations for Commercial Revision
+
+Bench-level molecular biology review also identified two procedural instructions in `LB-122 Rev 06` that require escalation to R&amp;D, EHS, and Regulatory Affairs before commercial release. Companion labeling such as a benchtop QRG must stay aligned with the cleared IFU until those changes are formally approved:
+
+1. **Pulse-Vortexing RNA Positive Controls (`SC2PC` &amp; `Combined FluSC2PC`):** `LB-122 Rev 06` directs analysts to *"pulse-vortex"* rehydrated `SC2PC` and assembled `Combined FluSC2PC` (`10 µL SC2PC + 90 µL extracted 1:10 SIPC`). Vortexing RNA solutions increases foaming, risks nucleic acid shearing, and generates micro-aerosols from high-copy positive controls, creating a false-positive contamination risk in molecular laboratories. **Recommended remediation:** Validate replacing *"pulse-vortex"* with gentle pipetting to mix followed by brief centrifugation (`2,000 × g, 15 s`), then update both the Global Core IFU and benchtop QRG simultaneously.
+2. **Direct `10%` Bleach-to-`70%` Ethanol Decontamination Without Water Rinse (Page 10):** `LB-122 Rev 06` states *"Residual bleach should be removed using 70% ethanol."* Applying ethanol directly onto wet sodium hypochlorite can produce chloroform and chlorinated byproducts inside biosafety cabinets and accelerates stainless-steel corrosion. **Recommended remediation:** Coordinate with EHS and Regulatory Affairs to specify an intermediate water wipe (`10% bleach → nuclease-free water → 70% ethanol → RNase AWAY`) consistently across both the IFU and QRG.
+
+## 4. Clause-by-Clause Regulatory Gap Matrix
 
 Status key: **Pass** (meets commercial requirement) | **Restructure** (data exists in EUA but out of order or incomplete) | **Gap** (missing from EUA; requires new commercial data or regulatory assignment).
 
@@ -44,33 +61,6 @@ Status key: **Pass** (meets commercial requirement) | **Restructure** (data exis
 | **13. Bibliography** | `809.10(b)(13)`, `ISO 18113-2 7.19` | **Gap** | **No formal Bibliography section**; external references (BMBL, CLSI MM13-A, CDC guidelines) appear only as unkeyed inline mentions | Created keyed Section 13 Bibliography |
 | **14. Symbols Glossary, Manufacturer &amp; Auth Rep** | `809.10(b)(14), (g)(3)(ii)`, `ISO 18113-2 7.1` | **Gap** | Cover (p. 1) lists CDC Atlanta address and p. 52 lists email support, but **no 4-column `ISO 15223-1` symbols glossary**, **no `EC REP`**, and **no EU IVDR serious-incident reporting notice** | Built compliant 4-column symbols glossary and added `EC REP` `[SOURCE NEEDED]` + EU vigilance notice |
 | **15. Document Control &amp; Revision History** | `809.10(b)(15)`, `ISO 18113-2 7.20`, `Part 1 4.7` | **Pass** | Page 1 states Effective Date (`August 6, 2024`) and Page 52 contains a complete Revision History table (`Rev 00`–`06`) | Harmonized dates to `ISO 8601-1` (`YYYY-MM-DD`) and standardized document control block |
-
-## 3. Editorial &amp; QA Defects Caught in Source PDF (`LB-122 Rev 06`)
-
-Direct review of `EUA-CDC-Multiplex-ifu.pdf` surfaced five editorial and quality defects in the agency-authored labeling:
-
-1. **Arithmetic Discrepancy in Clinical Sample Count (Page 46):** The Clinical Evaluation paragraph states *"A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens..."* The positive subgroups sum to `93`, and `93 + 11 = 104` *total* specimens. It would be easy to replace "positive" with "total," which would make the sentence read cleanly, but it would also resolve a question the text alone cannot answer. I preserve the original wording in the review record and flag the passage with `[SOURCE NEEDED]` pending confirmation from the data owner.
-2. **Broken Internal Page Cross-References (Page 29):** The Results Interpretation Guide directs users to *"See pages 15 and 49 for referral and contact information."* In `LB-122 Rev 06`, Specimen Referral is on **Page 12** and Contact Information is on **Page 52** (stale page numbers left over from an earlier revision).
-3. **Truncated Sentence Fragment (Page 10):** Under Warnings and Precautions, a paragraph begins mid-sentence with lowercase *"minimize the risk of cross-contamination between samples, and the inadvertent introduction of nucleases..."* where the opening clause was dropped during PDF layout.
-4. **Product Name Typo (Page 46):** The Clinical Evaluation section refers to the *"SARS-CoV-2 Influenza **Multiples** Assay"* instead of *Multiplex Assay*.
-5. **Inconsistent Header Dates &amp; Revision Strings (Pages 1–52):** Page 1 displays `LB-122 Rev 06` and `Effective Date: August 6, 2024`, whereas multiple interior headers (e.g., Pages 2, 3, 4, 31, 44–52) render `LB-122 6,` and `Effective Date: August 2024`. Docs-as-code single-sourcing eliminates this class of manual header drift.
-
-### Example Editorial Handoff
-
-I can normalize headings and repair a cross-reference once I know the destination, but I leave changes to the meaning of a claim open until the responsible reviewer supplies evidence.
-
-**Record E-01 · Open**  
-**Source** · LB-122 Rev 06, page 46, clinical evaluation summary  
-**Observation** · The group description conflicts with the breakdown that follows.  
-**Question for the data owner** · Does the group label describe all records or a subset? Please identify the source record that supports the label.  
-**Acceptance criterion** · The document owner confirms the category in writing and a second reviewer checks the revised passage against that confirmation.
-
-## 4. Wet-Lab SME &amp; Biosafety Escalations for Commercial Revision
-
-Bench-level molecular biology review also identified two procedural instructions in `LB-122 Rev 06` that require escalation to R&amp;D, EHS, and Regulatory Affairs before commercial release. Companion labeling such as a benchtop QRG must stay aligned with the cleared IFU until those changes are formally approved:
-
-1. **Pulse-Vortexing RNA Positive Controls (`SC2PC` &amp; `Combined FluSC2PC`):** `LB-122 Rev 06` directs analysts to *"pulse-vortex"* rehydrated `SC2PC` and assembled `Combined FluSC2PC` (`10 µL SC2PC + 90 µL extracted 1:10 SIPC`). Vortexing RNA solutions increases foaming, risks nucleic acid shearing, and generates micro-aerosols from high-copy positive controls, creating a false-positive contamination risk in molecular laboratories. **Recommended remediation:** Validate replacing *"pulse-vortex"* with gentle pipetting to mix followed by brief centrifugation (`2,000 × g, 15 s`), then update both the Global Core IFU and benchtop QRG simultaneously.
-2. **Direct `10%` Bleach-to-`70%` Ethanol Decontamination Without Water Rinse (Page 10):** `LB-122 Rev 06` states *"Residual bleach should be removed using 70% ethanol."* Applying ethanol directly onto wet sodium hypochlorite can produce chloroform and chlorinated byproducts inside biosafety cabinets and accelerates stainless-steel corrosion. **Recommended remediation:** Coordinate with EHS and Regulatory Affairs to specify an intermediate water wipe (`10% bleach → nuclease-free water → 70% ethanol → RNase AWAY`) consistently across both the IFU and QRG.
 
 <div class="cta-row" markdown="1">
 [View All 8 Verbatim Rewrites →](active-voice-audit.md){ .md-button .md-button--primary }

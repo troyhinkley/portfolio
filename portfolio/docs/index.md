@@ -6,14 +6,14 @@ hide: [navigation, toc]
   <div>
     <h1 class="hero-pub__title">Troy Hinkley, PhD</h1>
     <p class="hero-pub__lead">
-      <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience encompassing RNA vaccines, novel phage diagnostics and antibody discovery.
+      <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience encompassing RNA vaccines, novel phage diagnostics, and antibody discovery.
     </p>
     <div class="hero-pub__links">
-      <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a href="/publications/">Publications</a>
-      <a href="https://github.com/troyhinkley" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="mailto:troy.hinkley@gmail.com">Contact</a>
+      <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="hero-pub__cta">Resume</a>
+      <a href="/publications/" class="hero-pub__cta">Publications</a>
+      <a href="https://github.com/troyhinkley" target="_blank" rel="noopener" class="hero-pub__cta">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ" target="_blank" rel="noopener" class="hero-pub__cta">Google Scholar</a>
+      <a href="mailto:troy.hinkley@gmail.com" class="hero-pub__cta">Contact</a>
     </div>
   </div>
   <aside class="hero-pub__card" aria-label="Highlights">
@@ -49,7 +49,7 @@ hide: [navigation, toc]
   </figure>
 </div>
 
-## Selected Before-and-After Edits (`LB-122 Rev 06`) { #ifu-edits }
+## Selected before-and-after edits (`LB-122 Rev 06`) { #ifu-edits }
 
 I performed a full active-voice and readability audit of the 78-page CDC Influenza SARS-CoV-2 Multiplex Assay IFU (`LB-122 Rev 06`).
 
@@ -81,7 +81,7 @@ Here are some excerpts:
 
     - **Positive:** Report a specimen as **Positive** for each viral target (`InfA`, `InfB`, and/or `SC2`) that crosses the threshold at **`< 40.00 Ct`**. The assay can detect co-infections in a single specimen.
     - **Negative:** Report a specimen as **Negative** when all three viral targets remain **`≥ 40.00 Ct`** and the `RP` internal control crosses the threshold at **`< 35.00 Ct`**.
-    - **Invalid:** Mark the result **Invalid** when all viral targets are **`≥ 40.00 Ct`** and `RP` is **`≥ 35.00 Ct`**. Repeat RT-PCR on the extracted RNA or re-extract the specimen. If the retest remains invalid, report **Invalid** and request a new specimen.
+    - **Invalid:** Mark the result **Invalid** when all viral targets are **`≥ 40.00 Ct`** and `RP` is **`≥ 35.00 Ct`**. Repeat RT-qPCR on the extracted RNA or re-extract the specimen. If the retest remains invalid, report **Invalid** and request a new specimen.
 </div>
 
 
@@ -89,10 +89,10 @@ Here are some excerpts:
 
 <div class="rewrite-pair" markdown="1">
 !!! quote "Original Verbatim: Passive Prose + Verified Data Defect (146 words)"
-    "Clinical performance of the SARS-CoV-2 Influenza Multiples Assay was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."
+    "Clinical performance of the SARS-CoV-2 Influenza Multiples Assay [sic] was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."
 
 !!! success "Active-Voice Rewrite (proposed edit pending count confirmation)"
-    CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (`[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]`). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV rRT-PCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus rRT-PCR Typing Kit.
+    CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (`[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]`). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV RT-qPCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus RT-qPCR Typing Kit.
 
     CDC extracted all specimens on the **QIAGEN EZ1 Advanced XL** (EZ1 DSP Virus Kit) and tested them with both TaqPath™ 1-Step Multiplex Master Mix (No ROX) and Quantabio UltraPlex™ 1-Step ToughMix® (4X).
 </div>
