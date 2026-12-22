@@ -25,7 +25,7 @@
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="icon" href="../assets/images/th.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 
 <body>
@@ -46,11 +46,11 @@
     </div>
     <div class="site-subbar">
       <nav class="site-subbar__inner" aria-label="CDC Flu SC2 portfolio">
-        <span class="site-subbar__label">Technical Writing Portfolio</span>
-        <a href="../guide/" class="site-header-nav__link">Custom QRG</a>
-        <a href="../regulatory-ivd/ivd-quick-reference-guide-requirements/" class="site-header-nav__link">QRG Requirements</a>
-        <a href="../active-voice-audit/" class="site-header-nav__link">Active-Voice Rewrite</a>
-        <a href="../case-study/" class="site-header-nav__link">Gap Analysis</a>
+        <span class="site-subbar__label">Technical Writing Portfolio - CDC RT-qPCR - FLU SARS-CoV-2</span>
+        <a href="../custom-qrg/" class="site-header-nav__link">Custom QRG</a>
+        <a href="../qrg-requirements/" class="site-header-nav__link">QRG Requirements</a>
+        <a href="../active-voice-rewrite/" class="site-header-nav__link">Active-Voice Rewrite</a>
+        <a href="../gap-analysis/" class="site-header-nav__link">Gap Analysis</a>
       </nav>
     </div>
   </header>
@@ -188,7 +188,21 @@
     </div>
   </footer>
 
-  <script src="app.js?v=10"></script>
+  <div id="resume-modal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="resume-modal__backdrop" data-resume-close></div>
+    <div class="resume-modal__panel">
+      <div class="resume-modal__bar">
+        <strong id="resume-modal-title">Resume &middot; Troy Hinkley, PhD</strong>
+        <div class="resume-modal__actions">
+          <a id="resume-modal-open" href="../assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="resume-modal__link">Open in new tab &nearr;</a>
+          <button type="button" class="resume-modal__close" data-resume-close aria-label="Close resume viewer">&times;</button>
+        </div>
+      </div>
+      <iframe id="resume-modal-frame" class="resume-modal__frame" title="Troy Hinkley, PhD Resume PDF"></iframe>
+    </div>
+  </div>
+
+  <script src="app.js?v=11"></script>
 </body>
 
 </html>

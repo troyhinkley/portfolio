@@ -952,3 +952,34 @@ function initPortfolio() {
 }
 
 document.addEventListener('DOMContentLoaded', initPortfolio);
+
+// In-page Resume PDF viewer modal
+(function () {
+  document.addEventListener('click', function (e) {
+    const modal = document.getElementById('resume-modal');
+    if (!modal) return;
+    const link = e.target.closest('a[href*="troy-hinkley-resume.pdf"]');
+    if (link && !link.closest('.resume-modal__bar')) {
+      e.preventDefault();
+      const frame = document.getElementById('resume-modal-frame');
+      const openLink = document.getElementById('resume-modal-open');
+      const href = link.getAttribute('href');
+      if (frame && frame.getAttribute('src') !== href) frame.setAttribute('src', href);
+      if (openLink) openLink.setAttribute('href', href);
+      modal.hidden = false;
+      document.body.classList.add('resume-modal-open');
+      return;
+    }
+    if (e.target.closest('[data-resume-close]')) {
+      modal.hidden = true;
+      document.body.classList.remove('resume-modal-open');
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    const modal = document.getElementById('resume-modal');
+    if (e.key === 'Escape' && modal && !modal.hidden) {
+      modal.hidden = true;
+      document.body.classList.remove('resume-modal-open');
+    }
+  });
+})();

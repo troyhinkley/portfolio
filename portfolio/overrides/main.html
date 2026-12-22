@@ -31,11 +31,11 @@
   </nav>
   <div class="site-subbar">
     <nav class="site-subbar__inner md-grid" aria-label="CDC Flu SC2 portfolio">
-      <span class="site-subbar__label">Technical Writing Portfolio</span>
-      <a href="{{ 'guide/' | url }}" class="site-header-nav__link{% if cur.startswith('guide/') %} site-header-nav__link--active{% endif %}">Custom QRG</a>
-      <a href="{{ 'regulatory-ivd/ivd-quick-reference-guide-requirements/' | url }}" class="site-header-nav__link{% if cur.startswith('regulatory-ivd/ivd-quick-reference-guide-requirements/') %} site-header-nav__link--active{% endif %}">QRG Requirements</a>
-      <a href="{{ 'active-voice-audit/' | url }}" class="site-header-nav__link{% if cur.startswith('active-voice-audit/') %} site-header-nav__link--active{% endif %}">Active-Voice Rewrite</a>
-      <a href="{{ 'case-study/' | url }}" class="site-header-nav__link{% if cur.startswith('case-study/') %} site-header-nav__link--active{% endif %}">Gap Analysis</a>
+      <span class="site-subbar__label">Technical Writing Portfolio - CDC RT-qPCR - FLU SARS-CoV-2</span>
+      <a href="{{ 'custom-qrg/' | url }}" class="site-header-nav__link{% if cur.startswith('custom-qrg/') %} site-header-nav__link--active{% endif %}">Custom QRG</a>
+      <a href="{{ 'qrg-requirements/' | url }}" class="site-header-nav__link{% if cur.startswith('qrg-requirements/') %} site-header-nav__link--active{% endif %}">QRG Requirements</a>
+      <a href="{{ 'active-voice-rewrite/' | url }}" class="site-header-nav__link{% if cur.startswith('active-voice-rewrite/') %} site-header-nav__link--active{% endif %}">Active-Voice Rewrite</a>
+      <a href="{{ 'gap-analysis/' | url }}" class="site-header-nav__link{% if cur.startswith('gap-analysis/') %} site-header-nav__link--active{% endif %}">Gap Analysis</a>
     </nav>
   </div>
 </header>
@@ -45,4 +45,47 @@
 <strong>Troy Hinkley, PhD</strong>
 <small>Independent portfolio samples for editorial review only. These materials have no official regulatory or clinical status.</small>
 </div></footer>
+<div id="resume-modal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+  <div class="resume-modal__backdrop" data-resume-close></div>
+  <div class="resume-modal__panel">
+    <div class="resume-modal__bar">
+      <strong id="resume-modal-title">Resume &middot; Troy Hinkley, PhD</strong>
+      <div class="resume-modal__actions">
+        <a id="resume-modal-open" href="{{ 'assets/pdf/troy-hinkley-resume.pdf' | url }}" target="_blank" rel="noopener" class="resume-modal__link">Open in new tab &nearr;</a>
+        <button type="button" class="resume-modal__close" data-resume-close aria-label="Close resume viewer">&times;</button>
+      </div>
+    </div>
+    <iframe id="resume-modal-frame" class="resume-modal__frame" title="Troy Hinkley, PhD Resume PDF"></iframe>
+  </div>
+</div>
+<script>
+(function () {
+  var modal = document.getElementById('resume-modal');
+  var frame = document.getElementById('resume-modal-frame');
+  var openLink = document.getElementById('resume-modal-open');
+  if (!modal || !frame) return;
+  function openModal(href) {
+    if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
+    if (openLink) openLink.setAttribute('href', href);
+    modal.hidden = false;
+    document.body.classList.add('resume-modal-open');
+  }
+  function closeModal() {
+    modal.hidden = true;
+    document.body.classList.remove('resume-modal-open');
+  }
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href*="troy-hinkley-resume.pdf"]');
+    if (link && !link.closest('.resume-modal__bar')) {
+      e.preventDefault();
+      openModal(link.getAttribute('href'));
+      return;
+    }
+    if (e.target.closest('[data-resume-close]')) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+  });
+})();
+</script>
 {% endblock %}

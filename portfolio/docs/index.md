@@ -98,8 +98,8 @@ Here are some excerpts:
 </div>
 
 <div class="cta-row" markdown="1">
-[View All 8 Rewrites →](projects/active-voice-audit.md){ .md-button .md-button--primary }
-[Case Study &amp; Gap Analysis](projects/case-study.md){ .md-button }
+[View All 8 Rewrites →](projects/active-voice-rewrite.md){ .md-button .md-button--primary }
+[Gap Analysis](projects/gap-analysis.md){ .md-button }
 </div>
 
 --8<-- "selected-publications.md"

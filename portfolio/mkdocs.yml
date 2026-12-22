@@ -38,12 +38,10 @@ extra:
   home: /
 nav:
   - Home: index.md
-  - Quick Reference Guide:
-      - CDC Flu SC2 QRG (PDF): projects/guide.md
-      - Benchtop QRG Requirements: regulatory-ivd/ivd-quick-reference-guide-requirements.md
-  - Case Study & Editing:
-      - Active-Voice Rewrite Audit: projects/active-voice-audit.md
-      - CDC IFU Case Study & Gap Analysis: projects/case-study.md
+  - Custom QRG: projects/custom-qrg.md
+  - QRG Requirements: projects/qrg-requirements.md
+  - Active-Voice Rewrite: projects/active-voice-rewrite.md
+  - Gap Analysis: projects/gap-analysis.md
   - Publications: /publications/
 markdown_extensions:
   - attr_list
