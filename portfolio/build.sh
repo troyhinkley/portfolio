@@ -12,6 +12,12 @@ before, after = [len(s[2:].split()) for s in Path("content/snippets/edit.md").re
 Path("content/snippets/counts.md").write_text(f"The edit went from **{before} words to {after}**, a **{100*(before-after)/before:.1f}%** reduction.\n")
 PY
 typst compile --ppi 72 content/templates/social.typ "$assets/images/social.png"
+vale docs/
+if [ -n "$(vale --output=line docs/)" ]; then
+  echo "Vale reported style alerts; failing build." >&2
+  exit 1
+fi
+cspell "docs/**/*.md" --no-progress
 python3 -m mkdocs build --strict
 # Append standalone /publications/ page to sitemap.xml and refresh sitemap.xml.gz
 python3 - <<'PY'

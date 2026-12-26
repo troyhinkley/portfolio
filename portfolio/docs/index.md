@@ -101,7 +101,6 @@ Here are some excerpts:
 <div class="cta-row" markdown="1">
 [View All 8 Rewrites →](projects/active-voice-rewrite.md){ .md-button .md-button--primary }
 [Gap Analysis](projects/gap-analysis.md){ .md-button }
-[cGMP SOP Sample](projects/cgmp-sop-sample.md){ .md-button }
 [Docs-as-Code Architecture](projects/docs-as-code-architecture.md){ .md-button }
 </div>
 
@@ -110,7 +109,6 @@ Here are some excerpts:
 | Discipline | Featured sample | Standards and toolchain demonstrated |
 | :--- | :--- | :--- |
 | **IVD &amp; Diagnostic Labeling** | [Custom QRG](projects/custom-qrg.md) · [QRG Requirements](projects/qrg-requirements.md) · [Gap Analysis](projects/gap-analysis.md) · [Active-Voice Rewrite](projects/active-voice-rewrite.md) | `FDA 21 CFR 809.10`, `ISO 18113-1/-2:2022`, `ISO 20417`, `IEC 62366-1`, `ISO 14971`, Typst layout |
-| **Biopharma cGMP SOP &amp; QC** | [Controlled saRNA QC Release SOP &amp; Batch Checklist](projects/cgmp-sop-sample.md) | `FDA 21 CFR Part 211`, `ICH Q2(R2)`, `ICH Q6B`, `ALCOA+`, `OOS Phase I/II` escalation |
 | **Docs-as-Code &amp; QA Engineering** | [Single-Source Publishing &amp; Automated QA Architecture](projects/docs-as-code-architecture.md) | `Markdown`, `Git`, `MkDocs Material`, `Typst`, `Vale` (Google Style Guide), `cspell`, Python verification |
 
 --8<-- "selected-publications.md"

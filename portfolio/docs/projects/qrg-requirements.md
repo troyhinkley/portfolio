@@ -19,14 +19,14 @@ tags:
 
 ## 1. Governing Standards & Scope
 
-| Standard / Regulation | Role in Benchtop QRG Design |
+| Standard or regulation | Role in benchtop QRG design |
 | :--- | :--- |
 | **FDA `21 CFR 809.10`** | Governs US IVD labeling consistency, mandatory statutory notices (`IVD`, `Rx only`), and symbols glossary alignment. |
 | **`ISO 18113-1/-2:2022`** | Primary international standard for IVD reagent information supplied by the manufacturer (takes precedence over `ISO 20417` for IVDs). |
 | **`ISO 20417:2026`** | Horizontal medical device labeling standard reinforcing information as a risk-control measure, cross-format consistency, and label/accompanying-doc durability. |
 | **`ISO 15223-1:2021 + Amd 1:2025`** | Standardized graphical symbols (`IVD`, `REF`, `LOT`, temperature limits, consult IFU) so critical notices scan cleanly without clutter. |
 | **`IEC 62366-1:2015 + A1:2020`** | Usability engineering standard requiring labeling to mitigate foreseeable use errors on **critical tasks** in the real clinical lab environment. |
-| **`ISO 14971`** | Risk management framework linking high-severity use hazards (e.g., guanidine + bleach gas generation, carryover contamination, missed QC failures) to prominent QRG warnings. |
+| **`ISO 14971`** | Risk management framework linking high-severity use hazards (for example, guanidine + bleach gas generation, carryover contamination, and missed QC failures) to prominent QRG warnings. |
 
 !!! warning "Mandatory Subordination Rule"
     A QRG **supplements** the IFU for trained operators performing routine runs. Every QRG must display a prominent notice instructing users to consult the complete IFU before initial use and for full warnings, limitations, and performance data.
@@ -35,10 +35,10 @@ tags:
 
 Place this compact metadata strip in the header and/or footer of every page so the laminated card stays traceable under a Quality Management System (QMS):
 
-- **Proprietary Assay Name** (exact match to IFU Section 1) and **Document Title** (e.g., *Benchtop Quick Reference Guide*).
-- **Catalogue Number(s) (`REF`)** and **Regulatory Status Symbols** (`IVD`, `Rx only` where applicable).
+- **Proprietary Assay Name** (exact match to IFU Section 1) and **Document Title** (for example, *Benchtop Quick Reference Guide*).
+- **Catalogue Numbers (`REF`)** and **Regulatory Status Symbols** (`IVD`, `Rx only` where applicable).
 - **Mandatory Consult-IFU Notice:** *"For routine reference only. Consult the full Instructions for Use (`[IFU Doc ID]`) for complete warnings, precautions, limitations, and performance characteristics."* (Include the `ISO 15223-1` Consult IFU symbol `5.4.3` where appropriate.)
-- **Document Control:** Unique QRG Document ID (e.g., `QRG-LB-122`), Revision Number, Effective Date (`YYYY-MM-DD` per `ISO 8601`), and parent IFU Revision reference so labs can detect out-of-date bench cards during audits.
+- **Document Control:** Unique QRG Document ID (for example, `QRG-LB-122`), Revision Number, Effective Date (`YYYY-MM-DD` per `ISO 8601`), and parent IFU Revision reference so labs can detect out-of-date bench cards during audits.
 - **Page Numbering:** `Page X of Y` using Arabic numerals on every page.
 - **Legal Manufacturer & Technical Support Contact** (email/phone/eIFU URL) in the page footer.
 
@@ -47,24 +47,24 @@ Place this compact metadata strip in the header and/or footer of every page so t
 Structure the QRG in strict **chronological bench workflow order**, covering only the high-frequency, high-risk tasks an operator needs at the hood or thermocycler:
 
 ### 3.1 Critical Safety & Contamination Controls (Top of Page 1)
-- **Immediate Hazards:** Chemical incompatibilities (e.g., *Never mix guanidine lysis buffers with bleach*), biohazard/BSL requirements, and required PPE.
+- **Immediate Hazards:** Chemical incompatibilities (for example, *Never mix guanidine lysis buffers with bleach*), biohazard/BSL requirements, and required PPE.
 - **Contamination & Cold-Chain Rules:** Unidirectional workflow (Pre-PCR → Extraction → Positive Control), cold-block requirement (`2 °C to 8 °C`), and decontamination sequence (`10%` bleach → nuclease-free water rinse → `70%` ethanol → RNase decontamination, aligned with EHS and IFU controls).
 
 ### 3.2 Pre-Run Prep & Master Mix Recipe
-- **Reagent Prep & Mixing Rules:** Thaw/aliquot limits, inversion/pipetting counts, centrifugation speed/time, and explicit prohibitions (e.g., **Do not vortex**).
-- **Master Mix Table:** Exact per-reaction volumes, reagent addition order, overage formula (e.g., `N = n + 2` for `n ≤ 48`; `N = n + 4` for `n > 48`), and final reaction volume (`20 µL` mix + `5 µL` RNA = `25 µL`).
+- **Reagent Prep & Mixing Rules:** Thaw/aliquot limits, inversion/pipetting counts, centrifugation speed/time, and explicit prohibitions (for example, **Do not vortex**).
+- **Master Mix Table:** Exact per-reaction volumes, reagent addition order, overage formula (for example, `N = n + 2` for `n ≤ 48`; `N = n + 4` for `n > 48`), and final reaction volume (`20 µL` mix + `5 µL` RNA = `25 µL`).
 
 ### 3.3 Visual Plate / Strip Map & Addition Sequence
 - **Graphical 96-Well Plate or 8-Tube Strip Map** clearly marking `NTC`, `HSC`, clinical specimens, and `Positive Control` wells.
 - **Strict Addition & Capping Order:** Add `NTC` first (cap immediately) → Clinical specimens & `HSC` → Positive control last (in separate area). Include optical-cap reminders (*Never label tube tops; do not use adhesive film*).
 
 ### 3.4 Instrument Setup & Thermal Cycling Profile
-- **Validated Instrument & Software Version** (e.g., ABI 7500 Fast Dx, SDS `v1.4.1`, `Standard 7500` mode, `25 µL` reaction volume, `Passive Reference: none`).
+- **Validated Instrument & Software Version** (for example, ABI 7500 Fast Dx, SDS `v1.4.1`, `Standard 7500` mode, `25 µL` reaction volume, `Passive Reference: none`).
 - **Optical Detector Table:** Target name, reporter dye, and quencher setting.
 - **Thermal Cycling Table:** Stage, temperature, duration, cycle count, and **highlighted data-collection step**.
 
 ### 3.5 Quality Control Pass/Fail Gate
-- **Evaluate Controls First:** Compact pass/fail table listing every required run control (`Positive Control`, `HSC`, `NTC`), expected `+`/`−` pattern, and exact `Ct` cutoffs (e.g., `< 40.00 Ct` viral, `< 35.00 Ct` RP).
+- **Evaluate Controls First:** Compact pass/fail table listing every required run control (`Positive Control`, `HSC`, `NTC`), expected `+`/`−` pattern, and exact `Ct` cutoffs (for example, `< 40.00 Ct` viral and `< 35.00 Ct` RP).
 - **Immediate Failure Action:** One-line rule for what to invalidate and repeat if any control fails.
 
 ### 3.6 Result Interpretation Matrix
@@ -85,11 +85,11 @@ Design for a gloved operator standing at a biosafety cabinet under fluorescent l
 
 - **Length & Format:** Strictly **1 page (single-sided)** or **2 pages (front-and-back single laminated card)** on US Letter (`8.5 × 11 in`) or A4. Never let a benchtop QRG spill onto an awkward Page 3.
 - **Writing Style:**
-  - Use **imperative, active voice** (*"Pipette 20 µL master mix..."*, never *"20 µL of master mix should be pipetted..."*).
+  - Use **imperative, active voice** (*"Pipette 20 µL master mix,"* rather than *"20 µL of master mix should be pipetted"*).
   - Limit each numbered step to **one action** (or at most two closely coupled actions) and **one instruction per sentence**.
   - Bold critical numbers, cutoffs, and negative prohibitions (**Do not vortex**, **`< 40.00 Ct`**).
 - **Typography & Contrast:**
-  - Clean sans-serif body font (e.g., `Inter`, `Source Sans 3`, or `Helvetica`) at **9–10 pt minimum** (never shrink body text below 8.5 pt to force a fit).
+  - Clean sans-serif body font (for example, `Inter`, `Source Sans 3`, or `Helvetica`) at **9–10 pt minimum** (never shrink body text below 8.5 pt to force a fit).
   - Use **tabular numerals** (`tabular-nums`) and **SI units** (`µL`, `°C`, `× g`, `min`, `s`) consistently in all tables.
   - High contrast (dark text on white/light-tinted backgrounds); never rely on color alone to convey pass/fail or hazard status; pair color with bold labels (`PASS`, `FAIL`, `WARNING`, `+`/`−`) for color-blind accessibility and B&W printing.
 - **Symbols:** Use official `ISO 15223-1` vector/SVG symbols or standard text codes (`IVD`, `REF`, `Rx only`), and avoid Unicode emojis.

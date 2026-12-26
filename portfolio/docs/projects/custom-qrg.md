@@ -31,7 +31,7 @@ I designed this **Custom Quick Reference Guide (QRG)** as a compact benchtop com
 
 | Dimension | Approach |
 | --- | --- |
-| **Format** | Two US Letter landscape pages (`11 × 8.5 in`), optimized for lamination or benchtop binder use |
+| **Format** | Two US Letter landscape pages (`11 × 8.5 in`) formatted for lamination or benchtop binder use |
 | **Hierarchy** | High-contrast section headers, scannable tables, and visual separation between pre-analytical, amplification, and interpretation steps |
 | **Traceability** | Preserves critical Ct cutoffs, control pass/fail rules, and source revision references from `LB-122 Rev 06` |
 | **Companion Spec** | See the [Benchtop QRG Requirements Specification](qrg-requirements.md) for the full design ruleset |

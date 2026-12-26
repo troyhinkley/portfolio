@@ -1,18 +1,19 @@
 ---
 title: "Docs-as-Code Architecture"
-description: "Architecture and automated QA reference for troyhinkley.com: single-source Markdown, MkDocs Material, Typst print PDFs, Vale Google Style Guide linting, and Python verification gates."
+description: "Architecture and automated QA reference for troyhinkley.com: single-source Markdown, MkDocs Material, Typst print PDFs, Vale Google Style Guide linting, cspell domain checks, and Python verification gates."
 tags:
   - Docs-as-Code
   - MkDocs Material
   - Typst
   - Vale
+  - cspell
   - Python QA
   - Diataxis
 ---
 
 # Docs-as-Code Architecture & Automated QA Pipeline
 
-This reference documents the live single-source publishing architecture powering **troyhinkley.com** (`github.com/troyhinkley/portfolio`) and its companion print-PDF deliverables. Every toolchain component, automated check, and build invariant described here runs directly in production.
+This reference documents the live single-source publishing architecture powering **troyhinkley.com** (`github.com/troyhinkley/portfolio`) and its companion print-PDF workflow. Every toolchain component, automated check, and build invariant described here runs directly in `build.sh` or its companion verification scripts.
 
 ## 1. Design Goals & Diataxis Structure
 
@@ -22,14 +23,14 @@ This repository eliminates manual drift through four engineering principles:
 
 1. **Single-source authoring:** reusable passages, selected publications, and audit metrics live in modular Markdown snippets (`content/snippets/`) rather than duplicated copy.
 2. **Dual-channel publishing:** web HTML (`MkDocs Material`) and print-ready vector PDFs (`Typst`) build deterministically from version-controlled plain text.
-3. **Automated style and domain gates:** prose passes through `Vale` (Google Developer Documentation Style Guide) and `cspell` (custom molecular biology dictionary) before release.
+3. **Automated style and domain gates:** `build.sh` runs `Vale` (Google Developer Documentation Style Guide) and `cspell` (custom molecular biology dictionary) before compiling HTML, failing the build on any alert or unknown term.
 4. **Strict build and link invariants:** any missing internal anchor, wrong canonical URL, broken asset path, or unexpected public PDF fails the build immediately.
 
 | Diataxis quadrant | Portfolio implementation | Target audience |
 | :--- | :--- | :--- |
-| **How-to Guides** | [Custom QRG](custom-qrg.md) (`CDC-Flu-SC2-QRG-v5.pdf`) & [cGMP SOP Sample](cgmp-sop-sample.md) | Gloved bench analysts and QC operators executing critical tasks |
-| **Reference** | [QRG Requirements](qrg-requirements.md) & this Architecture Reference | Regulatory affairs, QMS reviewers, and documentation engineers |
-| **Explanation** | [Gap Analysis](gap-analysis.md) & [Active-Voice Rewrite](active-voice-rewrite.md) | Hiring managers evaluating regulatory judgment and editorial rationale |
+| **How-to guides** | [Custom QRG](custom-qrg.md) (`CDC-Flu-SC2-QRG-v5.pdf`) | Gloved bench analysts executing time-critical assay steps |
+| **Reference** | [QRG Requirements](qrg-requirements.md) and this architecture reference | Regulatory affairs, QMS reviewers, and documentation engineers |
+| **Explanation** | [Gap Analysis](gap-analysis.md) and [Active-Voice Rewrite](active-voice-rewrite.md) | Hiring managers evaluating regulatory judgment and editorial rationale |
 
 ---
 
@@ -40,8 +41,8 @@ portfolio/
 ├── mkdocs.yml                  # Strict build config, nav, pymdownx.snippets
 ├── .vale.ini                   # Google Developer Documentation Style Guide ruleset
 ├── cspell.json                 # Custom molecular biology spell-check config
-├── dictionary.txt              # Domain vocabulary (saRNA, RT-qPCR, ALCOA+, CGE, etc.)
-├── build.sh                    # Deterministic end-to-end build + QA + deploy sync
+├── dictionary.txt              # Domain vocabulary (saRNA, RT-qPCR, CLSI, CGE, etc.)
+├── build.sh                    # Deterministic end-to-end lint + build + QA + deploy sync
 ├── content/
 │   ├── snippets/               # Single-source Markdown inclusions (audit, publications)
 │   └── templates/              # Typst layout & OpenGraph social card templates
@@ -61,15 +62,16 @@ portfolio/
 
 ## 3. Deterministic Build Pipeline (`build.sh`)
 
-Every site build executes five sequential stages under `set -euo pipefail`, halting on the first warning or defect:
+Every site build executes six sequential stages under `set -euo pipefail`, halting on the first alert or defect:
 
 | Stage | Command or module | What it enforces |
 | :---: | :--- | :--- |
-| **1. Metric Generation** | Inline Python snippet counter | Computes exact word-count reductions directly from `content/snippets/edit.md` and writes `counts.md` so narrative claims never go stale. |
-| **2. Print & Social Assets** | `typst compile content/templates/social.typ` | Compiles deterministic vector layouts and OpenGraph preview cards from Typst templates. |
-| **3. Strict Static Build** | `python3 -m mkdocs build --strict` | Rejects unresolved snippet paths (`check_paths: true`), broken relative links, and invalid Markdown extensions. |
-| **4. Sitemap Synchronization** | Sitemap post-processor | Injects the standalone `/publications/` bibliography app into `sitemap.xml` and refreshes `sitemap.xml.gz`. |
-| **5. Offline HTML & Asset QA** | `python3 scripts/check.py` | Parses every built HTML page to verify canonical URLs, internal anchors, `alt` text, sitemap parity, and exact public PDF allowlisting. |
+| **1. Metric generation** | Inline Python snippet counter | Computes exact word-count reductions directly from `content/snippets/edit.md` and writes `counts.md` so narrative claims stay synchronized. |
+| **2. Social card asset** | `typst compile content/templates/social.typ` | Compiles deterministic vector OpenGraph preview cards from Typst templates. |
+| **3. Style and spelling gates** | `vale docs/` and `cspell "docs/**/*.md"` | Enforces Google Developer Documentation Style Guide rules and custom biology spell-checking, halting the build on any alert or unknown term. |
+| **4. Strict static build** | `python3 -m mkdocs build --strict` | Rejects unresolved snippet paths (`check_paths: true`), broken relative links, and invalid Markdown extensions. |
+| **5. Sitemap synchronization** | Sitemap post-processor | Injects the standalone `/publications/` bibliography app into `sitemap.xml` and refreshes `sitemap.xml.gz`. |
+| **6. Offline HTML and asset QA** | `python3 scripts/check.py` | Parses every built HTML page to verify canonical URLs, internal anchors, `alt` text, sitemap parity, and exact public PDF allowlisting. |
 
 ---
 
@@ -89,10 +91,14 @@ BasedOnStyles = Vale, Google
 Vale.Spelling = NO
 Google.Acronyms = NO
 Google.Headings = NO
+Google.FirstPerson = NO
+Google.We = NO
+Google.Colons = NO
+Google.Ellipses = NO
 ```
 
-- **Active voice and clarity:** flags passive constructions, wordy phrasing, Latin abbreviations, and vague pronouns automatically during authoring.
-- **Domain terminology control:** `cspell.json` pairs standard English spell-checking with a custom `dictionary.txt` covering molecular biology, IVD standards, and analytical chemistry terms so scientific accuracy never produces alert fatigue.
+- **Active voice and clarity:** `Vale` flags Latin abbreviations, passive or wordy constructions, optional plurals, and punctuation errors directly inside `build.sh`. Rules incompatible with personal portfolio prose or verbatim regulatory quotes (`Google.FirstPerson`, `Google.We`, `Google.Colons`, and `Google.Ellipses`) are explicitly turned off in version control rather than ignored manually.
+- **Domain terminology control:** `cspell.json` pairs standard English spell-checking with `dictionary.txt` covering molecular biology, IVD standards, and analytical chemistry terms so scientific accuracy passes cleanly without suppressing real typos.
 
 ### 4.2 Offline Site Integrity Verification (`scripts/check.py`)
 
@@ -104,16 +110,16 @@ Before syncing output to the GitHub Pages deployment root, `scripts/check.py` pa
 4. **Sitemap completeness:** `sitemap.xml` must match the exact set of public HTML pages plus `/publications/`.
 5. **Public PDF allowlist:** only explicitly approved PDFs (`CDC-Flu-SC2-QRG-v5.pdf` and `troy-hinkley-resume.pdf`) may exist in the public build tree. This rule prevents accidental exposure of draft or tailored resume files.
 
-### 4.3 Print-PDF Automated Verification (`verify_pdfs.py`)
+### 4.3 Companion Print-PDF Verification (`verify_pdfs.py`)
 
-Companion Typst deliverables (resumes, cover letters, and laminated benchtop guides) pass through a dedicated macOS PDFKit verification script before release:
+Outside the static-site build, local Typst deliverables (resumes and cover letters compiled from shared Typst libraries) pass through a dedicated macOS `PDFKit` verification script (`verify_pdfs.py`) before distribution:
 
 | QA check | Automated assertion |
 | :--- | :--- |
-| **Page Budget** | Strictly enforces `1 page` for cover letters, `2 pages` for resumes, and `2 pages` for laminated benchtop QRGs. |
-| **Character Integrity** | Scans extracted selectable text for zero `U+FFFD` replacement glyphs and zero soft-hyphen (`U+00AD`) copy-paste corruption. |
-| **Clickable URI Annotations** | Verifies every required `mailto:`, portfolio, LinkedIn, and GitHub link is embedded as a live PDF URI annotation. |
-| **Metadata Hygiene** | Confirms non-empty PDF `Title` metadata matching the intended document without leftover template titles. |
+| **Page budget** | Enforces `1 page` for cover letters and `2 pages` for resumes. |
+| **Character integrity** | Scans extracted selectable text for zero `U+FFFD` replacement glyphs and zero soft-hyphen (`U+00AD`) copy-paste corruption. |
+| **Clickable URI annotations** | Verifies every required `mailto:`, portfolio, LinkedIn, and GitHub link is embedded as a live PDF URI annotation. |
+| **Metadata and timeline hygiene** | Confirms non-empty PDF `Title` metadata, fixed header subtitle, and verified dates with no leftover template strings. |
 
 ---
 
@@ -122,18 +128,15 @@ Companion Typst deliverables (resumes, cover letters, and laminated benchtop gui
 Run the complete local verification suite before pushing any change:
 
 ```bash
-# 1. Lint Markdown sources against Google Developer Documentation Style Guide
-vale portfolio/docs/
-
-# 2. Run deterministic Typst + strict MkDocs build + offline check.py QA gate
+# 1. Run deterministic lint (Vale + cspell) + Typst + strict MkDocs build + check.py QA gate
 bash portfolio/build.sh
 
-# 3. Verify external DOI and regulatory source URLs on demand
+# 2. Verify external DOI and regulatory source URLs on demand
 python3 portfolio/scripts/check_external_links.py
 ```
 
 <div class="cta-row" markdown="1">
 [View Source Repository on GitHub ↗](https://github.com/troyhinkley/portfolio){ .md-button .md-button--primary target="_blank" rel="noopener" }
-[cGMP SOP Sample](cgmp-sop-sample.md){ .md-button }
+[Custom QRG](custom-qrg.md){ .md-button }
 [Gap Analysis](gap-analysis.md){ .md-button }
 </div>

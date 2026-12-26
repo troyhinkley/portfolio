@@ -12,7 +12,7 @@ This review evaluates the public-domain **CDC Influenza SARS-CoV-2 (Flu SC2) Mul
 
 Transitioning an Emergency Use Authorization (EUA) IFU to a commercial US/EU **Global Core IFU** requires re-sequencing sections to meet FDA's locked `809.10(b)` order, closing missing commercial validation and labeling elements, and resolving document-control defects accumulated across rapid pandemic revisions.
 
-| Audit Dimension | Source EUA (`LB-122 Rev 06`) | Modernized Global Core IFU |
+| Audit dimension | Source EUA (`LB-122 Rev 06`) | Modernized global core IFU |
 | :--- | :--- | :--- |
 | **Regulatory Basis** | FDA Section 564 EUA (US emergency use only) | Commercial `21 CFR 809.10(b)` + `ISO 18113-1/-2:2022` |
 | **Length &amp; Structure** | 78 pages; non-standard section order; 26 pages of screenshot appendices | Streamlined 15-section Markdown IFU with modular reference tables |
@@ -27,20 +27,20 @@ Direct review of the public [FDA EUA IFU PDF (`LB-122 Rev 06`)](https://www.fda.
 2. **Broken Internal Page Cross-References (Page 29):** The Results Interpretation Guide directs users to *"See pages 15 and 49 for referral and contact information."* In `LB-122 Rev 06`, Specimen Referral is on **Page 12** and Contact Information is on **Page 52** (stale page numbers left over from an earlier revision).
 3. **Truncated Sentence Fragment (Page 10):** Under Warnings and Precautions, a paragraph begins mid-sentence with lowercase *"minimize the risk of cross-contamination between samples, and the inadvertent introduction of nucleases..."* where the opening clause was dropped during PDF layout.
 4. **Product Name Typo (Page 46):** The Clinical Evaluation section refers to the *"SARS-CoV-2 Influenza **Multiples** Assay"* instead of *Multiplex Assay*.
-5. **Inconsistent Header Dates &amp; Revision Strings (Pages 1–52):** Page 1 displays `LB-122 Rev 06` and `Effective Date: August 6, 2024`, whereas multiple interior headers (e.g., Pages 2, 3, 4, 31, 44–52) render `LB-122 6,` and `Effective Date: August 2024`. Docs-as-code single-sourcing eliminates this class of manual header drift.
+5. **Inconsistent Header Dates &amp; Revision Strings (Pages 1–52):** Page 1 displays `LB-122 Rev 06` and `Effective Date: August 6, 2024`, whereas multiple interior headers (for example, Pages 2, 3, 4, 31, and 44–52) render `LB-122 6,` and `Effective Date: August 2024`. Docs-as-code single-sourcing eliminates this class of manual header drift.
 
-## 3. Wet-Lab SME &amp; Biosafety Escalations for Commercial Revision
+## 3. Procedural Items Flagged for SME &amp; EHS Review
 
-Bench-level molecular biology review also identified two procedural instructions in `LB-122 Rev 06` that require escalation to R&amp;D, EHS, and Regulatory Affairs before commercial release. Companion labeling such as a benchtop QRG must stay aligned with the cleared IFU until those changes are formally approved:
+Bench-level molecular biology review also flagged two procedural instructions in `LB-122 Rev 06` for discussion with R&amp;D, EHS, and Regulatory Affairs during commercial transition. Because companion labeling must stay aligned with the cleared IFU, neither change should be made unilaterally without formal validation and change control:
 
-1. **Pulse-Vortexing RNA Positive Controls (`SC2PC` &amp; `Combined FluSC2PC`):** `LB-122 Rev 06` directs analysts to *"pulse-vortex"* rehydrated `SC2PC` and assembled `Combined FluSC2PC` (`10 µL SC2PC + 90 µL extracted 1:10 SIPC`). Vortexing RNA solutions increases foaming, risks nucleic acid shearing, and generates micro-aerosols from high-copy positive controls, creating a false-positive contamination risk in molecular laboratories. **Recommended remediation:** Validate replacing *"pulse-vortex"* with gentle pipetting to mix followed by brief centrifugation (`2,000 × g, 15 s`), then update both the Global Core IFU and benchtop QRG simultaneously.
-2. **Direct `10%` Bleach-to-`70%` Ethanol Decontamination Without Water Rinse (Page 10):** `LB-122 Rev 06` states *"Residual bleach should be removed using 70% ethanol."* Applying ethanol directly onto wet sodium hypochlorite can produce chloroform and chlorinated byproducts inside biosafety cabinets and accelerates stainless-steel corrosion. **Recommended remediation:** Coordinate with EHS and Regulatory Affairs to specify an intermediate water wipe (`10% bleach → nuclease-free water → 70% ethanol → RNase AWAY®`) consistently across both the IFU and QRG. *(Note: The independent portfolio QRG v5 previews this 4-step water-rinse sequence with an explicit "follow site SOP if different" safeguard while formal IFU change control remains pending.)*
+1. **Mixing Method for RNA Positive Controls (`SC2PC` &amp; `Combined FluSC2PC`):** `LB-122 Rev 06` instructs analysts to *"pulse-vortex"* rehydrated `SC2PC` and assembled `Combined FluSC2PC` (`10 µL SC2PC + 90 µL extracted 1:10 SIPC`). While pulse-vortexing is common validated IFU practice, high-copy positive controls can foam or aerosolize during vigorous mixing. **SME review question:** Confirm with R&amp;D whether gentle pipetting plus brief centrifugation (`2,000 × g, 15 s`) is an acceptable validated alternative for commercial labeling, and keep the IFU and benchtop QRG aligned.
+2. **Bleach-to-Ethanol Surface Decontamination Sequence (Page 10):** `LB-122 Rev 06` states *"Residual bleach should be removed using 70% ethanol."* Wiping residual sodium hypochlorite directly with ethanol can accelerate stainless-steel corrosion and generate trace chlorinated byproducts inside biosafety cabinets. **EHS review question:** Confirm with EHS and Regulatory Affairs whether commercial labeling should specify an intermediate water wipe (`10% bleach → nuclease-free water → 70% ethanol → RNase AWAY®`) across both the IFU and QRG. *(Note: The independent portfolio QRG v5 notes this water-rinse option alongside an explicit instruction to follow site SOPs.)*
 
 ## 4. Clause-by-Clause Regulatory Gap Matrix
 
 Status key: **Pass** (meets commercial requirement) | **Restructure** (data exists in EUA but out of order or incomplete) | **Gap** (missing from EUA; requires new commercial data or regulatory assignment).
 
-| Unified Section | FDA `809.10` / `ISO 18113-2:2022` Requirement | Status in `LB-122 Rev 06` | Source Evidence &amp; Gap Details | Remediation Action |
+| Unified section | FDA `809.10` / `ISO 18113-2:2022` requirement | Status in `LB-122 Rev 06` | Source evidence and gap details | Remediation action |
 | :--- | :--- | :---: | :--- | :--- |
 | **1. Name &amp; Identification** | `809.10(b)(1)`, `ISO 18113-2 7.2, 5.2.3` | **Restructure** | Cover (p. 1) lists proprietary name and 4 `REF` numbers, but lacks **UDI-DI / UDI-PI** and formal established name | Added established name and `[SOURCE NEEDED]` for commercial UDI-DI |
 | **2. Intended Use** | `809.10(b)(2)`, `ISO 18113-2 7.3` | **Restructure** | Page 3 includes full qualitative intended use, matrices, and CLIA high-complexity limit, but is wrapped in EUA emergency-declaration language | Stripped Section 564 EUA language; retained clinical matrices, differential diagnosis purpose, and professional-use scope |
