@@ -106,3 +106,9 @@ Run this audit before releasing any QRG alongside an IFU:
 - [ ] **QC Gate Enforced:** Control acceptance criteria appear *before* the clinical specimen interpretation table.
 - [ ] **Active Voice & Scannability:** Every procedural step starts with an imperative verb; no dense prose paragraphs.
 - [ ] **Print Proofed:** Exported PDF fits cleanly on **1–2 pages** with zero orphaned headings, clipped tables, or sub-9 pt body text.
+
+<div class="cta-row" markdown="1">
+[View Custom QRG (v5) →](custom-qrg.md){ .md-button .md-button--primary }
+[Gap Analysis](gap-analysis.md){ .md-button }
+[Active-Voice Rewrite](active-voice-rewrite.md){ .md-button }
+</div>

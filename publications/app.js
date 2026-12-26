@@ -259,7 +259,7 @@ function resolvePublisherLink(title, venue, publisher, year) {
     return { url: 'https://www.nature.com/articles/s41541-025-01269-9', label: 'Read full paper at nature.com' };
   }
   if (t.includes('a localizing replicon rna vaccine harnesses the intramuscular immune microenvironment') || t.includes('shapes a local muscle immune landscape to coordinate adaptive responses')) {
-    return { url: 'https://doi.org/10.21203/rs.3.rs-8022891/v1', label: 'Read full paper at cell.com' };
+    return { url: 'https://doi.org/10.21203/rs.3.rs-8022891/v1', label: 'Read preprint at researchsquare.com' };
   }
   if (t.includes('an rna-to-rna pipeline for rapid antiviral antibody development')) {
     return { url: 'https://doi.org/10.1016/j.ymthe.2026.04.021', label: 'Read full paper at cell.com' };

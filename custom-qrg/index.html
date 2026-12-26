@@ -383,6 +383,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/assets/pdf/troy-hinkley-resume.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resume
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -402,12 +429,20 @@
 
 <h1 id="custom-qrg">Custom QRG</h1>
 <p>I designed this <strong>Custom Quick Reference Guide (QRG)</strong> as a compact benchtop companion to the 78-page CDC Influenza SARS-CoV-2 (Flu SC2) Multiplex Assay instructions for use (<code>LB-122 Rev 06</code>). Every workflow step, control criterion, and reagent setup rule was distilled so laboratory analysts can scan it at a glance and return to the exact right place after an interruption.</p>
+<div class="cta-row">
+<p><a class="md-button md-button--primary" href="../assets/pdf/CDC-Flu-SC2-QRG-v5.pdf" rel="noopener" target="_blank">Download Full PDF (2 pages) ↗</a>
+<a class="md-button" href="https://www.fda.gov/media/139743/download" rel="noopener" target="_blank">View Source FDA IFU (<code>LB-122 Rev 06</code>) ↗</a></p>
+</div>
 <div class="pdf-pages">
   <figure class="pdf-page-card">
-    <img src="../assets/images/qrg-page-1.webp" width="1584" height="1224" alt="Page 1 of the CDC Flu SC2 Quick Reference Guide v5: reagent setup, master mix table, and 96-well plate map">
+    <a href="../assets/pdf/CDC-Flu-SC2-QRG-v5.pdf" target="_blank" rel="noopener" aria-label="Open full-sized CDC Flu SC2 Quick Reference Guide PDF">
+      <img src="../assets/images/qrg-page-1.webp" width="1584" height="1224" alt="Page 1 of the CDC Flu SC2 Quick Reference Guide v5: reagent setup, master mix table, and 96-well plate map">
+    </a>
   </figure>
   <figure class="pdf-page-card">
-    <img src="../assets/images/qrg-page-2.webp" width="1584" height="1224" alt="Page 2 of the CDC Flu SC2 Quick Reference Guide v5: thermal cycling, control rules, and result interpretation">
+    <a href="../assets/pdf/CDC-Flu-SC2-QRG-v5.pdf" target="_blank" rel="noopener" aria-label="Open full-sized CDC Flu SC2 Quick Reference Guide PDF">
+      <img src="../assets/images/qrg-page-2.webp" width="1584" height="1224" alt="Page 2 of the CDC Flu SC2 Quick Reference Guide v5: thermal cycling, control rules, and result interpretation">
+    </a>
   </figure>
 </div>
 
@@ -485,6 +520,7 @@
     <div class="resume-modal__bar">
       <strong id="resume-modal-title">Resume &middot; Troy Hinkley, PhD</strong>
       <div class="resume-modal__actions">
+        <a id="resume-modal-download" href="../assets/pdf/troy-hinkley-resume.pdf" download="Troy-Hinkley-PhD-Resume.pdf" class="resume-modal__link">Download PDF</a>
         <a id="resume-modal-open" href="../assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="resume-modal__link">Open in new tab &nearr;</a>
         <button type="button" class="resume-modal__close" data-resume-close aria-label="Close resume viewer">&times;</button>
       </div>
@@ -497,10 +533,12 @@
   var modal = document.getElementById('resume-modal');
   var frame = document.getElementById('resume-modal-frame');
   var openLink = document.getElementById('resume-modal-open');
+  var dlLink = document.getElementById('resume-modal-download');
   if (!modal || !frame) return;
   function openModal(href) {
     if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
     if (openLink) openLink.setAttribute('href', href);
+    if (dlLink) dlLink.setAttribute('href', href);
     modal.hidden = false;
     document.body.classList.add('resume-modal-open');
   }
@@ -511,6 +549,7 @@
   document.addEventListener('click', function (e) {
     var link = e.target.closest('a[href*="troy-hinkley-resume.pdf"]');
     if (link && !link.closest('.resume-modal__bar')) {
+      if (window.matchMedia('(max-width: 54em)').matches) return;
       e.preventDefault();
       openModal(link.getAttribute('href'));
       return;

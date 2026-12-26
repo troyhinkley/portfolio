@@ -14,7 +14,7 @@
 
 !!! success "Active-Voice Rewrite (51 words, 46% reduction)"
     - **Maintain cold chain:** Thaw and keep all primers, probes, enzyme master mix, and extracted RNA on ice or a cold block throughout preparation and use.
-    - **Decontaminate equipment:** Clean work surfaces, pipettes, and centrifuges with 10% bleach, DNAZap™, or RNase AWAY™; wipe away residual bleach with 70% ethanol.
+    - **Decontaminate equipment:** Clean work surfaces, pipettes, and centrifuges with 10% bleach, DNAZap™, or RNase AWAY®; wipe away residual bleach with 70% ethanol.
     - **Use aseptic technique** whenever handling nucleic acids.
 </div>
 
@@ -43,7 +43,7 @@
 
     - **Positive:** Report a specimen as **Positive** for each viral target (`InfA`, `InfB`, and/or `SC2`) that crosses the threshold at **`< 40.00 Ct`**. The assay can detect co-infections in a single specimen.
     - **Negative:** Report a specimen as **Negative** when all three viral targets remain **`≥ 40.00 Ct`** and the `RP` internal control crosses the threshold at **`< 35.00 Ct`**.
-    - **Invalid:** Mark the result **Invalid** when all viral targets are **`≥ 40.00 Ct`** and `RP` is **`≥ 35.00 Ct`**. Repeat RT-PCR on the extracted RNA or re-extract the specimen. If the retest remains invalid, report **Invalid** and request a new specimen.
+    - **Invalid:** Mark the result **Invalid** when all viral targets are **`≥ 40.00 Ct`** and `RP` is **`≥ 35.00 Ct`**. Repeat RT-qPCR on the extracted RNA or re-extract the specimen. If the retest remains invalid, report **Invalid** and request a new specimen.
 </div>
 
 #### 4. False-Negative Caution Footnote (`Page 31, Table 10 Note b`)
@@ -100,17 +100,17 @@
 
 <div class="rewrite-pair" markdown="1">
 !!! quote "Original Verbatim: Passive Prose + Verified Data Defect (146 words)"
-    "Clinical performance of the SARS-CoV-2 Influenza Multiples Assay was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."
+    "Clinical performance of the SARS-CoV-2 Influenza Multiples Assay [sic] was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."
 
 !!! success "Active-Voice Rewrite (proposed edit pending count confirmation)"
-    CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (`[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]`). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV rRT-PCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus rRT-PCR Typing Kit.
+    CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (`[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]`). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV RT-qPCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus RT-qPCR Typing Kit.
 
     CDC extracted all specimens on the **QIAGEN EZ1 Advanced XL** (EZ1 DSP Virus Kit) and tested them with both TaqPath™ 1-Step Multiplex Master Mix (No ROX) and Quantabio UltraPlex™ 1-Step ToughMix® (4X).
 </div>
 
 ### Editing Summary
 
-Across these eight excerpts from `EUA-CDC-Multiplex-ifu.pdf` (`LB-122 Rev 06`), converting passive constructions and nominalizations into active voice reduced word count by roughly **45% on average** while keeping technical cutoffs, safety rules, and open verification questions intact.
+Across these eight excerpts from the public [FDA EUA IFU PDF (`LB-122 Rev 06`)](https://www.fda.gov/media/139743/download), converting passive constructions and nominalizations into active voice reduced word count by roughly **45% on average** while keeping technical cutoffs, safety rules, and open verification questions intact.
 
 | # | Source Section (`LB-122 Rev 06`) | Page | Original Words | Rewritten Words | Reduction | Primary Defect Fixed |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |

@@ -331,6 +331,12 @@
   border-bottom: 1px solid var(--line);
 }
 
+.md-typeset table:not([class]) th code {
+  background: rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
 .md-typeset table:not([class]) tr:nth-child(even) {
   background: var(--bg-subtle);
 }

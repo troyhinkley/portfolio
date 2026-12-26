@@ -412,6 +412,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/assets/pdf/troy-hinkley-resume.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resume
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -440,6 +467,7 @@
     <div class="hero-pub__links">
       <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="hero-pub__cta">Resume</a>
       <a href="/publications/" class="hero-pub__cta">Publications</a>
+      <a href="https://www.linkedin.com/in/troy-hinkley" target="_blank" rel="noopener" class="hero-pub__cta">LinkedIn</a>
       <a href="https://github.com/troyhinkley" target="_blank" rel="noopener" class="hero-pub__cta">GitHub</a>
       <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ" target="_blank" rel="noopener" class="hero-pub__cta">Google Scholar</a>
       <a href="mailto:troy.hinkley@gmail.com" class="hero-pub__cta">Contact</a>
@@ -702,7 +730,7 @@ document.addEventListener('click', function (e) {
 <li><strong>Cross-team collaboration:</strong> I partner with antigen design, formulation, in vivo, research associate, and external GMP teams to find shared solutions and turn SOPs, reagent labels, quick-start guides, and QC reports into clear, practical tools shaped by direct user feedback.</li>
 </ul>
 <h2 id="contact">Contact</h2>
-<p>I'm available for scientific technical writing opportunities. Reach me at <a href="mailto:troy.hinkley@gmail.com">troy.hinkley@gmail.com</a>, or find my code and publication record on <a href="https://github.com/troyhinkley">GitHub</a> and <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ">Google Scholar</a>.</p>
+<p>I'm available for remote scientific and technical writing opportunities. Reach me at <a href="mailto:troy.hinkley@gmail.com">troy.hinkley@gmail.com</a>, connect on <a href="https://www.linkedin.com/in/troy-hinkley">LinkedIn</a>, or explore my code and publication record on <a href="https://github.com/troyhinkley">GitHub</a> and <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ">Google Scholar</a>.</p>
 
 
 
@@ -748,6 +776,7 @@ document.addEventListener('click', function (e) {
     <div class="resume-modal__bar">
       <strong id="resume-modal-title">Resume &middot; Troy Hinkley, PhD</strong>
       <div class="resume-modal__actions">
+        <a id="resume-modal-download" href="assets/pdf/troy-hinkley-resume.pdf" download="Troy-Hinkley-PhD-Resume.pdf" class="resume-modal__link">Download PDF</a>
         <a id="resume-modal-open" href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="resume-modal__link">Open in new tab &nearr;</a>
         <button type="button" class="resume-modal__close" data-resume-close aria-label="Close resume viewer">&times;</button>
       </div>
@@ -760,10 +789,12 @@ document.addEventListener('click', function (e) {
   var modal = document.getElementById('resume-modal');
   var frame = document.getElementById('resume-modal-frame');
   var openLink = document.getElementById('resume-modal-open');
+  var dlLink = document.getElementById('resume-modal-download');
   if (!modal || !frame) return;
   function openModal(href) {
     if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
     if (openLink) openLink.setAttribute('href', href);
+    if (dlLink) dlLink.setAttribute('href', href);
     modal.hidden = false;
     document.body.classList.add('resume-modal-open');
   }
@@ -774,6 +805,7 @@ document.addEventListener('click', function (e) {
   document.addEventListener('click', function (e) {
     var link = e.target.closest('a[href*="troy-hinkley-resume.pdf"]');
     if (link && !link.closest('.resume-modal__bar')) {
+      if (window.matchMedia('(max-width: 54em)').matches) return;
       e.preventDefault();
       openModal(link.getAttribute('href'));
       return;

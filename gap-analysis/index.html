@@ -414,6 +414,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/assets/pdf/troy-hinkley-resume.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resume
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -468,7 +495,7 @@
 </tbody>
 </table>
 <h2 id="2-editorial-qa-defects-caught-in-source-pdf-lb-122-rev-06">2. Editorial &amp; QA Defects Caught in Source PDF (<code>LB-122 Rev 06</code>)</h2>
-<p>Direct review of <code>EUA-CDC-Multiplex-ifu.pdf</code> surfaced five editorial and quality defects in the agency-authored labeling:</p>
+<p>Direct review of the public <a href="https://www.fda.gov/media/139743/download">FDA EUA IFU PDF (<code>LB-122 Rev 06</code>)</a> surfaced five editorial and quality defects in the agency-authored labeling:</p>
 <ol>
 <li><strong>Arithmetic Discrepancy in Clinical Sample Count (Page 46):</strong> The Clinical Evaluation paragraph states <em>"A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens..."</em> The positive subgroups sum to <code>93</code>, and <code>93 + 11 = 104</code> <em>total</em> specimens. It would be easy to replace "positive" with "total," which would make the sentence read cleanly, but it would also resolve a question the text alone cannot answer. I preserve the original wording in the review record and flag the passage with <code>[SOURCE NEEDED]</code> pending confirmation from the data owner.</li>
 <li><strong>Broken Internal Page Cross-References (Page 29):</strong> The Results Interpretation Guide directs users to <em>"See pages 15 and 49 for referral and contact information."</em> In <code>LB-122 Rev 06</code>, Specimen Referral is on <strong>Page 12</strong> and Contact Information is on <strong>Page 52</strong> (stale page numbers left over from an earlier revision).</li>
@@ -480,7 +507,7 @@
 <p>Bench-level molecular biology review also identified two procedural instructions in <code>LB-122 Rev 06</code> that require escalation to R&amp;D, EHS, and Regulatory Affairs before commercial release. Companion labeling such as a benchtop QRG must stay aligned with the cleared IFU until those changes are formally approved:</p>
 <ol>
 <li><strong>Pulse-Vortexing RNA Positive Controls (<code>SC2PC</code> &amp; <code>Combined FluSC2PC</code>):</strong> <code>LB-122 Rev 06</code> directs analysts to <em>"pulse-vortex"</em> rehydrated <code>SC2PC</code> and assembled <code>Combined FluSC2PC</code> (<code>10 µL SC2PC + 90 µL extracted 1:10 SIPC</code>). Vortexing RNA solutions increases foaming, risks nucleic acid shearing, and generates micro-aerosols from high-copy positive controls, creating a false-positive contamination risk in molecular laboratories. <strong>Recommended remediation:</strong> Validate replacing <em>"pulse-vortex"</em> with gentle pipetting to mix followed by brief centrifugation (<code>2,000 × g, 15 s</code>), then update both the Global Core IFU and benchtop QRG simultaneously.</li>
-<li><strong>Direct <code>10%</code> Bleach-to-<code>70%</code> Ethanol Decontamination Without Water Rinse (Page 10):</strong> <code>LB-122 Rev 06</code> states <em>"Residual bleach should be removed using 70% ethanol."</em> Applying ethanol directly onto wet sodium hypochlorite can produce chloroform and chlorinated byproducts inside biosafety cabinets and accelerates stainless-steel corrosion. <strong>Recommended remediation:</strong> Coordinate with EHS and Regulatory Affairs to specify an intermediate water wipe (<code>10% bleach → nuclease-free water → 70% ethanol → RNase AWAY</code>) consistently across both the IFU and QRG.</li>
+<li><strong>Direct <code>10%</code> Bleach-to-<code>70%</code> Ethanol Decontamination Without Water Rinse (Page 10):</strong> <code>LB-122 Rev 06</code> states <em>"Residual bleach should be removed using 70% ethanol."</em> Applying ethanol directly onto wet sodium hypochlorite can produce chloroform and chlorinated byproducts inside biosafety cabinets and accelerates stainless-steel corrosion. <strong>Recommended remediation:</strong> Coordinate with EHS and Regulatory Affairs to specify an intermediate water wipe (<code>10% bleach → nuclease-free water → 70% ethanol → RNase AWAY®</code>) consistently across both the IFU and QRG. <em>(Note: The independent portfolio QRG v5 previews this 4-step water-rinse sequence with an explicit "follow site SOP if different" safeguard while formal IFU change control remains pending.)</em></li>
 </ol>
 <h2 id="4-clause-by-clause-regulatory-gap-matrix">4. Clause-by-Clause Regulatory Gap Matrix</h2>
 <p>Status key: <strong>Pass</strong> (meets commercial requirement) | <strong>Restructure</strong> (data exists in EUA but out of order or incomplete) | <strong>Gap</strong> (missing from EUA; requires new commercial data or regulatory assignment).</p>
@@ -677,6 +704,7 @@
     <div class="resume-modal__bar">
       <strong id="resume-modal-title">Resume &middot; Troy Hinkley, PhD</strong>
       <div class="resume-modal__actions">
+        <a id="resume-modal-download" href="../assets/pdf/troy-hinkley-resume.pdf" download="Troy-Hinkley-PhD-Resume.pdf" class="resume-modal__link">Download PDF</a>
         <a id="resume-modal-open" href="../assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="resume-modal__link">Open in new tab &nearr;</a>
         <button type="button" class="resume-modal__close" data-resume-close aria-label="Close resume viewer">&times;</button>
       </div>
@@ -689,10 +717,12 @@
   var modal = document.getElementById('resume-modal');
   var frame = document.getElementById('resume-modal-frame');
   var openLink = document.getElementById('resume-modal-open');
+  var dlLink = document.getElementById('resume-modal-download');
   if (!modal || !frame) return;
   function openModal(href) {
     if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
     if (openLink) openLink.setAttribute('href', href);
+    if (dlLink) dlLink.setAttribute('href', href);
     modal.hidden = false;
     document.body.classList.add('resume-modal-open');
   }
@@ -703,6 +733,7 @@
   document.addEventListener('click', function (e) {
     var link = e.target.closest('a[href*="troy-hinkley-resume.pdf"]');
     if (link && !link.closest('.resume-modal__bar')) {
+      if (window.matchMedia('(max-width: 54em)').matches) return;
       e.preventDefault();
       openModal(link.getAttribute('href'));
       return;

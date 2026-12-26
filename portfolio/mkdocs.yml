@@ -43,6 +43,7 @@ nav:
   - Active-Voice Rewrite: projects/active-voice-rewrite.md
   - Gap Analysis: projects/gap-analysis.md
   - Publications: /publications/
+  - Resume: /assets/pdf/troy-hinkley-resume.pdf
 markdown_extensions:
   - attr_list
   - md_in_html
