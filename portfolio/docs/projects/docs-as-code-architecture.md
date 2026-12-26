@@ -62,13 +62,13 @@ portfolio/
 
 ## 3. Deterministic Build Pipeline (`build.sh`)
 
-Every site build executes six sequential stages under `set -euo pipefail`, halting on the first alert or defect:
+Every site build executes six sequential stages under `set -euo pipefail`, halting on the first alert or defect (and mirrored in `.github/workflows/ci.yml` on every push to `main`):
 
 | Stage | Command or module | What it enforces |
 | :---: | :--- | :--- |
-| **1. Metric generation** | Inline Python snippet counter | Computes exact word-count reductions directly from `content/snippets/edit.md` and writes `counts.md` so narrative claims stay synchronized. |
+| **1. Word-count parity** | `python3 scripts/verify_word_counts.py` | Verifies exact original, rewritten, and percentage-reduction metrics in `content/snippets/active-voice-audit.md` (`1,102 → 571` words, `48%` overall) so narrative claims never drift. |
 | **2. Social card asset** | `typst compile content/templates/social.typ` | Compiles deterministic vector OpenGraph preview cards from Typst templates. |
-| **3. Style and spelling gates** | `vale docs/` and `cspell "docs/**/*.md"` | Enforces Google Developer Documentation Style Guide rules and custom biology spell-checking, halting the build on any alert or unknown term. |
+| **3. Style and spelling gates** | `vale docs/ content/snippets/` and `cspell "docs/**/*.md" "content/snippets/*.md"` | Enforces Google Developer Documentation Style Guide rules and custom biology spell-checking across all pages and single-source snippets, halting the build on any alert or unknown term. |
 | **4. Strict static build** | `python3 -m mkdocs build --strict` | Rejects unresolved snippet paths (`check_paths: true`), broken relative links, and invalid Markdown extensions. |
 | **5. Sitemap synchronization** | Sitemap post-processor | Injects the standalone `/publications/` bibliography app into `sitemap.xml` and refreshes `sitemap.xml.gz`. |
 | **6. Offline HTML and asset QA** | `python3 scripts/check.py` | Parses every built HTML page to verify canonical URLs, internal anchors, `alt` text, sitemap parity, and exact public PDF allowlisting. |

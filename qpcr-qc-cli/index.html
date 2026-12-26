@@ -1,0 +1,773 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Diataxis end-user documentation (quickstart, how-to guide, command-line reference, and control-failure troubleshooting) for a Python RT-qPCR plate QC validator implementing CDC Flu SC2 LB-122 Rev 06 rules.">
+      
+      
+        <meta name="author" content="Troy Hinkley, PhD">
+      
+      
+        <link rel="canonical" href="https://troyhinkley.com/qpcr-qc-cli/">
+      
+      
+        <link rel="prev" href="../gap-analysis/">
+      
+      
+        <link rel="next" href="../docs-as-code-architecture/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/th.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>RT-qPCR Plate QC Validator - Troy Hinkley, PhD</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Plus Jakarta Sans";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/portfolio.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="qPCR QC CLI · Troy Hinkley, PhD">
+<meta property="og:description" content="Diataxis end-user documentation (quickstart, how-to guide, command-line reference, and control-failure troubleshooting) for a Python RT-qPCR plate QC validator implementing CDC Flu SC2 LB-122 Rev 06 rules.">
+<meta property="og:image" content="https://troyhinkley.com/assets/images/social.png">
+<meta property="og:image:alt" content="Troy Hinkley, PhD · Molecular biologist · Scientific technical writer">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://troyhinkley.com/qpcr-qc-cli/">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#rt-qpcr-plate-qc-validator" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Primary navigation">
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Open navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <a href=".." class="site-brand-link" aria-label="Troy Hinkley, PhD - Home">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>
+      <span class="site-brand-name">Troy Hinkley, PhD</span>
+    </a>
+    <div class="site-header-nav" aria-label="Main navigation">
+      <a href=".." class="site-header-nav__link">Home</a>
+      <a href="/publications/" class="site-header-nav__link">Publications</a>
+      <a href="../assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="site-header-nav__link">Resume</a>
+    </div>
+  </nav>
+  <div class="site-subbar">
+    <nav class="site-subbar__inner md-grid" aria-label="Technical writing portfolio samples">
+      <span class="site-subbar__label">Portfolio Samples</span>
+      <a href="../custom-qrg/" class="site-header-nav__link">Custom QRG</a>
+      <a href="../qrg-requirements/" class="site-header-nav__link">QRG Requirements</a>
+      <a href="../active-voice-rewrite/" class="site-header-nav__link">Active-Voice Rewrite</a>
+      <a href="../gap-analysis/" class="site-header-nav__link">Gap Analysis</a>
+      <a href="./" class="site-header-nav__link site-header-nav__link--active">qPCR QC CLI</a>
+      <a href="../docs-as-code-architecture/" class="site-header-nav__link">Docs-as-Code</a>
+    </nav>
+  </div>
+</header>
+
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Troy Hinkley, PhD" class="md-nav__button md-logo" aria-label="Troy Hinkley, PhD" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Troy Hinkley, PhD
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../custom-qrg/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom QRG
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qrg-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QRG Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../active-voice-rewrite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Active-Voice Rewrite
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gap-analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gap Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    qPCR QC CLI
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    qPCR QC CLI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-quickstart-tutorial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Quickstart (Tutorial)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-how-to-export-json-for-lims-or-benchling-import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. How-To: Export JSON for LIMS or Benchling Import
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-command-line-schema-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Command-Line &amp; Schema Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-troubleshooting-control-specimen-failures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Troubleshooting Control &amp; Specimen Failures
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../docs-as-code-architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Docs-as-Code Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/publications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/assets/pdf/troy-hinkley-resume.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resume
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="rt-qpcr-plate-qc-validator">RT-qPCR Plate QC Validator</h1>
+<p><strong>End-user developer &amp; lab-support documentation</strong> · Python <code>stdlib</code> command-line tool · Diataxis structure</p>
+<p><code>flu_sc2_qc</code> is a zero-dependency Python command-line tool that validates 96-well RT-qPCR plate CSV exports against the public run-control and specimen-interpretation rules in the <strong>CDC Influenza SARS-CoV-2 Multiplex Assay IFU (<code>LB-122 Rev 06</code>)</strong>. It gates every clinical call behind <code>NTC</code>, <code>HSC</code>, and <code>Combined FluSC2PC</code> control checks before emitting structured table, CSV, or JSON results for downstream LIMS import.</p>
+<div class="admonition note">
+<p class="admonition-title">Independent portfolio sample</p>
+<p>This command-line tool and documentation sample implements public cutoff logic from <code>LB-122 Rev 06</code> for editorial and engineering demonstration only. It is not validated clinical software or an FDA-cleared diagnostic tool.</p>
+</div>
+<hr />
+<h2 id="1-quickstart-tutorial">1. Quickstart (Tutorial)</h2>
+<p>Run the validator on the bundled synthetic 10-well plate (<code>portfolio/tools/flu_sc2_qc/sample_plate.csv</code>) using Python 3.10+:</p>
+<div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>portfolio/tools/flu_sc2_qc
+python3<span class="w"> </span>cli.py<span class="w"> </span>sample_plate.csv
+</code></pre></div>
+<p>Expected terminal output (<code>exit code 0</code>):</p>
+<div class="highlight"><pre><span></span><code>Run status: VALID_RUN
+Well | Sample ID | Call | Action
+---|---|---|---
+C1 | SPEC-001 | POSITIVE (InfA) | Report positive target(s)
+D1 | SPEC-002 | POSITIVE (InfB) | Report positive target(s)
+E1 | SPEC-003 | POSITIVE (InfA, SC2) | Report positive target(s)
+F1 | SPEC-004 | NEGATIVE | Report negative
+G1 | SPEC-005 | INVALID | Repeat RT-qPCR on extracted RNA or re-extract specimen
+H1 | SPEC-006 | POSITIVE (SC2) | Report positive target(s)
+A2 | SPEC-007 | NEGATIVE | Report negative
+</code></pre></div>
+<p>Run the unit test suite (<code>7</code> boundary, co-infection, and control-failure tests):</p>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>unittest<span class="w"> </span>test_cli.py
+</code></pre></div>
+<hr />
+<h2 id="2-how-to-export-json-for-lims-or-benchling-import">2. How-To: Export JSON for LIMS or Benchling Import</h2>
+<p>To feed validated plate calls into a downstream LIMS, Benchling notebook hook, or automated QC script, pass <code>--format json</code> and check the process exit code before importing:</p>
+<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>cli.py<span class="w"> </span>plate_export.csv<span class="w"> </span>--format<span class="w"> </span>json<span class="w"> </span>&gt;<span class="w"> </span>plate_qc.json
+<span class="nb">echo</span><span class="w"> </span><span class="s2">"Exit status: </span><span class="nv">$?</span><span class="s2">"</span>
+</code></pre></div>
+<ul>
+<li><strong>Exit <code>0</code> (<code>VALID_RUN</code>):</strong> All required controls (<code>NTC</code>, <code>HSC</code>, <code>PC</code>) passed. Downstream pipelines can safely import <code>specimen_calls</code>.</li>
+<li><strong>Exit <code>2</code> (<code>INVALID_RUN</code>):</strong> One or more run controls failed. The validator intentionally returns an empty <code>specimen_calls</code> array so failed runs cannot be imported accidentally.</li>
+<li><strong>Exit <code>1</code>:</strong> Input file missing, required CSV column absent, or non-numeric Ct value detected.</li>
+</ul>
+<hr />
+<h2 id="3-command-line-schema-reference">3. Command-Line &amp; Schema Reference</h2>
+<h3 id="command-signature">Command signature</h3>
+<div class="highlight"><pre><span></span><code>python3 cli.py &lt;csv_path&gt; [--format {table,json,csv}]
+</code></pre></div>
+<h3 id="required-input-csv-columns">Required input CSV columns</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Column</th>
+<th style="text-align: left;">Accepted values</th>
+<th style="text-align: left;">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>well</code></td>
+<td style="text-align: left;"><code>A1</code>–<code>H12</code></td>
+<td style="text-align: left;">Plate coordinate reported in failure diagnostics</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sample_id</code></td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">Unique specimen or control identifier</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sample_type</code></td>
+<td style="text-align: left;"><code>NTC</code>, <code>HSC</code>, <code>PC</code>, <code>SPECIMEN</code></td>
+<td style="text-align: left;">Case-insensitive; at least one <code>NTC</code>, <code>HSC</code>, and <code>PC</code> row is required</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>InfA_Ct</code>, <code>InfB_Ct</code>, <code>SC2_Ct</code></td>
+<td style="text-align: left;">Float <code>&gt;= 0</code> or <code>Undetermined</code> / blank</td>
+<td style="text-align: left;">Viral target cutoff: <strong><code>&lt; 40.00 Ct</code></strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RP_Ct</code></td>
+<td style="text-align: left;">Float <code>&gt;= 0</code> or <code>Undetermined</code> / blank</td>
+<td style="text-align: left;">Human RNase P internal control cutoff: <strong><code>&lt; 35.00 Ct</code></strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="json-output-schema">JSON output schema</h3>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"run_status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"VALID_RUN | INVALID_RUN"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"control_failures"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"CTRL_NTC_CONTAMINATION | CTRL_HSC_FAIL | CTRL_PC_DROPOUT | CTRL_MISSING"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"control"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NTC | HSC | PC"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"well"</span><span class="p">:</span><span class="w"> </span><span class="s2">"A1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"detail"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Human-readable diagnostic explanation"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"specimen_calls"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"well"</span><span class="p">:</span><span class="w"> </span><span class="s2">"E1"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"sample_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"SPEC-003"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"call"</span><span class="p">:</span><span class="w"> </span><span class="s2">"POSITIVE (InfA, SC2)"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"action"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Report positive target(s)"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"ct"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"InfA"</span><span class="p">:</span><span class="w"> </span><span class="mf">29.4</span><span class="p">,</span><span class="w"> </span><span class="nt">"InfB"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w"> </span><span class="nt">"SC2"</span><span class="p">:</span><span class="w"> </span><span class="mf">31.2</span><span class="p">,</span><span class="w"> </span><span class="nt">"RP"</span><span class="p">:</span><span class="w"> </span><span class="mf">26.05</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+<hr />
+<h2 id="4-troubleshooting-control-specimen-failures">4. Troubleshooting Control &amp; Specimen Failures</h2>
+<p>Pair the validator's structured failure codes with the benchtop <a href="../custom-qrg/">Custom QRG</a> to isolate root causes rapidly:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Failure code or call</th>
+<th style="text-align: left;">Trigger rule (<code>LB-122 Rev 06</code>)</th>
+<th style="text-align: left;">Likely root cause</th>
+<th style="text-align: left;">Recommended bench action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>CTRL_NTC_CONTAMINATION</code></strong></td>
+<td style="text-align: left;">Any target (<code>InfA</code>, <code>InfB</code>, <code>SC2</code>, or <code>RP</code>) <code>&lt; 40.00 Ct</code> in <code>NTC</code></td>
+<td style="text-align: left;">Reagent carryover, positive-control aerosol, or improper capping order</td>
+<td style="text-align: left;">Invalidate entire plate; decontaminate pipettes and hood per site SOP; prepare fresh master mix and repeat run</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>CTRL_HSC_FAIL</code></strong></td>
+<td style="text-align: left;"><code>HSC</code> shows <code>RP &gt;= 35.00 Ct</code> or any viral target <code>&lt; 40.00 Ct</code></td>
+<td style="text-align: left;">Failed nucleic acid extraction, degraded HSC lot, or cross-contamination during extraction</td>
+<td style="text-align: left;">Invalidate plate; inspect extraction kit reagents and repeat extraction and RT-qPCR</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>CTRL_PC_DROPOUT</code></strong></td>
+<td style="text-align: left;">One or more viral targets <code>&gt;= 40.00 Ct</code> in <code>Combined FluSC2PC</code></td>
+<td style="text-align: left;">Degraded positive-control RNA, omitted primer/probe mix, or thermal cycler optical channel error</td>
+<td style="text-align: left;">Invalidate plate; verify <code>SC2PC</code> storage and ABI 7500 Fast Dx dye settings; repeat with fresh control aliquot</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>CTRL_MISSING</code></strong></td>
+<td style="text-align: left;">Plate CSV omits <code>NTC</code>, <code>HSC</code>, or <code>PC</code></td>
+<td style="text-align: left;">Export filter excluded control wells or incorrect <code>sample_type</code> tag</td>
+<td style="text-align: left;">Re-export complete 96-well plate table with control labels intact</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Specimen <code>INVALID</code></strong></td>
+<td style="text-align: left;">All viral targets <code>&gt;= 40.00 Ct</code> and <code>RP &gt;= 35.00 Ct</code> (controls valid)</td>
+<td style="text-align: left;">Insufficient cellular material, PCR inhibition, or extraction loss</td>
+<td style="text-align: left;">Repeat RT-qPCR on extracted RNA or re-extract specimen; if still invalid, request a new clinical specimen</td>
+</tr>
+</tbody>
+</table>
+<div class="cta-row">
+<p><a class="md-button md-button--primary" href="https://github.com/troyhinkley/portfolio/tree/main/portfolio/tools/flu_sc2_qc" rel="noopener" target="_blank">View Source Code on GitHub ↗</a>
+<a class="md-button" href="../custom-qrg/">Custom QRG</a>
+<a class="md-button" href="../docs-as-code-architecture/">Docs-as-Code Architecture</a></p>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+<footer class="signature"><div class="md-grid">
+<strong>Troy Hinkley, PhD</strong>
+<small>Independent portfolio samples for editorial review only. These materials have no official regulatory or clinical status.</small>
+</div></footer>
+<div id="resume-modal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+  <div class="resume-modal__backdrop" data-resume-close></div>
+  <div class="resume-modal__panel">
+    <div class="resume-modal__bar">
+      <strong id="resume-modal-title">Resume &middot; Troy Hinkley, PhD</strong>
+      <div class="resume-modal__actions">
+        <a id="resume-modal-download" href="../assets/pdf/troy-hinkley-resume.pdf" download="Troy-Hinkley-PhD-Resume.pdf" class="resume-modal__link">Download PDF</a>
+        <a id="resume-modal-open" href="../assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="resume-modal__link">Open in new tab &nearr;</a>
+        <button type="button" class="resume-modal__close" data-resume-close aria-label="Close resume viewer">&times;</button>
+      </div>
+    </div>
+    <iframe id="resume-modal-frame" class="resume-modal__frame" title="Troy Hinkley, PhD Resume PDF"></iframe>
+  </div>
+</div>
+<script>
+(function () {
+  var modal = document.getElementById('resume-modal');
+  var frame = document.getElementById('resume-modal-frame');
+  var openLink = document.getElementById('resume-modal-open');
+  var dlLink = document.getElementById('resume-modal-download');
+  if (!modal || !frame) return;
+  function openModal(href) {
+    if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
+    if (openLink) openLink.setAttribute('href', href);
+    if (dlLink) dlLink.setAttribute('href', href);
+    modal.hidden = false;
+    document.body.classList.add('resume-modal-open');
+  }
+  function closeModal() {
+    modal.hidden = true;
+    document.body.classList.remove('resume-modal-open');
+  }
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href*="troy-hinkley-resume.pdf"]');
+    if (link && !link.closest('.resume-modal__bar')) {
+      if (window.matchMedia('(max-width: 54em)').matches) return;
+      e.preventDefault();
+      openModal(link.getAttribute('href'));
+      return;
+    }
+    if (e.target.closest('[data-resume-close]')) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+  });
+})();
+</script>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.footer", "toc.integrate", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

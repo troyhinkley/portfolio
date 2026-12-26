@@ -18,7 +18,7 @@
         <link rel="prev" href="../active-voice-rewrite/">
       
       
-        <link rel="next" href="../docs-as-code-architecture/">
+        <link rel="next" href="../qpcr-qc-cli/">
       
       
         
@@ -125,6 +125,7 @@
       <a href="../qrg-requirements/" class="site-header-nav__link">QRG Requirements</a>
       <a href="../active-voice-rewrite/" class="site-header-nav__link">Active-Voice Rewrite</a>
       <a href="./" class="site-header-nav__link site-header-nav__link--active">Gap Analysis</a>
+      <a href="../qpcr-qc-cli/" class="site-header-nav__link">qPCR QC CLI</a>
       <a href="../docs-as-code-architecture/" class="site-header-nav__link">Docs-as-Code</a>
     </nav>
   </div>
@@ -397,6 +398,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../qpcr-qc-cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    qPCR QC CLI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../docs-as-code-architecture/" class="md-nav__link">
         
   
@@ -498,7 +526,7 @@
 <tr>
 <th style="text-align: left;">Audit dimension</th>
 <th style="text-align: left;">Source EUA (<code>LB-122 Rev 06</code>)</th>
-<th style="text-align: left;">Modernized global core IFU</th>
+<th style="text-align: left;">Recommended commercial IFU target</th>
 </tr>
 </thead>
 <tbody>
@@ -515,12 +543,12 @@
 <tr>
 <td style="text-align: left;"><strong>Compliance Status</strong></td>
 <td style="text-align: left;"><strong>4 Pass, 6 Restructure, 9 Commercial Gaps</strong> across 19 mapped clauses</td>
-<td style="text-align: left;">All 19 clauses mapped; all 9 commercial gaps flagged with <code>[SOURCE NEEDED]</code></td>
+<td style="text-align: left;">Map all 19 clauses; flag all 9 commercial gaps with <code>[SOURCE NEEDED]</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Editorial / QA Defects Found</strong></td>
 <td style="text-align: left;"><strong>5 verified defects</strong> (count discrepancy, broken page cross-refs, truncated sentence, typos, inconsistent headers)</td>
-<td style="text-align: left;">All 5 defects documented; confirmed typos and broken cross-references fixed, and the page 46 count discrepancy flagged pending data-owner confirmation</td>
+<td style="text-align: left;">Document all 5 defects; fix confirmed typos and broken cross-references, and flag the page 46 count discrepancy pending data-owner confirmation</td>
 </tr>
 </tbody>
 </table>
@@ -537,7 +565,7 @@
 <p>Bench-level molecular biology review also flagged two procedural instructions in <code>LB-122 Rev 06</code> for discussion with R&amp;D, EHS, and Regulatory Affairs during commercial transition. Because companion labeling must stay aligned with the cleared IFU, neither change should be made unilaterally without formal validation and change control:</p>
 <ol>
 <li><strong>Mixing Method for RNA Positive Controls (<code>SC2PC</code> &amp; <code>Combined FluSC2PC</code>):</strong> <code>LB-122 Rev 06</code> instructs analysts to <em>"pulse-vortex"</em> rehydrated <code>SC2PC</code> and assembled <code>Combined FluSC2PC</code> (<code>10 µL SC2PC + 90 µL extracted 1:10 SIPC</code>). While pulse-vortexing is common validated IFU practice, high-copy positive controls can foam or aerosolize during vigorous mixing. <strong>SME review question:</strong> Confirm with R&amp;D whether gentle pipetting plus brief centrifugation (<code>2,000 × g, 15 s</code>) is an acceptable validated alternative for commercial labeling, and keep the IFU and benchtop QRG aligned.</li>
-<li><strong>Bleach-to-Ethanol Surface Decontamination Sequence (Page 10):</strong> <code>LB-122 Rev 06</code> states <em>"Residual bleach should be removed using 70% ethanol."</em> Wiping residual sodium hypochlorite directly with ethanol can accelerate stainless-steel corrosion and generate trace chlorinated byproducts inside biosafety cabinets. <strong>EHS review question:</strong> Confirm with EHS and Regulatory Affairs whether commercial labeling should specify an intermediate water wipe (<code>10% bleach → nuclease-free water → 70% ethanol → RNase AWAY®</code>) across both the IFU and QRG. <em>(Note: The independent portfolio QRG v5 notes this water-rinse option alongside an explicit instruction to follow site SOPs.)</em></li>
+<li><strong>Bleach-to-Ethanol Surface Decontamination Sequence (Page 10):</strong> <code>LB-122 Rev 06</code> states <em>"Residual bleach should be removed using 70% ethanol."</em> Wiping residual sodium hypochlorite directly with ethanol can accelerate stainless-steel corrosion and generate trace chlorinated byproducts inside biosafety cabinets. <strong>EHS review question:</strong> Confirm with EHS and Regulatory Affairs whether commercial labeling should specify an intermediate water wipe (<code>10% bleach → nuclease-free water → 70% ethanol → RNase AWAY®</code>) across both the IFU and QRG. <em>(Note: The current independent portfolio QRG v5 illustrates the water-rinse option alongside an instruction to follow site SOPs; a planned v6 update harmonizes the QRG text directly with the cleared IFU and adds an ISO 8601 Effective Date.)</em></li>
 </ol>
 <h2 id="4-clause-by-clause-regulatory-gap-matrix">4. Clause-by-Clause Regulatory Gap Matrix</h2>
 <p>Status key: <strong>Pass</strong> (meets commercial requirement) | <strong>Restructure</strong> (data exists in EUA but out of order or incomplete) | <strong>Gap</strong> (missing from EUA; requires new commercial data or regulatory assignment).</p>
@@ -548,7 +576,7 @@
 <th style="text-align: left;">FDA <code>809.10</code> / <code>ISO 18113-2:2022</code> requirement</th>
 <th style="text-align: center;">Status in <code>LB-122 Rev 06</code></th>
 <th style="text-align: left;">Source evidence and gap details</th>
-<th style="text-align: left;">Remediation action</th>
+<th style="text-align: left;">Recommended remediation</th>
 </tr>
 </thead>
 <tbody>
@@ -557,133 +585,133 @@
 <td style="text-align: left;"><code>809.10(b)(1)</code>, <code>ISO 18113-2 7.2, 5.2.3</code></td>
 <td style="text-align: center;"><strong>Restructure</strong></td>
 <td style="text-align: left;">Cover (p. 1) lists proprietary name and 4 <code>REF</code> numbers, but lacks <strong>UDI-DI / UDI-PI</strong> and formal established name</td>
-<td style="text-align: left;">Added established name and <code>[SOURCE NEEDED]</code> for commercial UDI-DI</td>
+<td style="text-align: left;">Add established name and <code>[SOURCE NEEDED]</code> placeholder for commercial UDI-DI</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>2. Intended Use</strong></td>
 <td style="text-align: left;"><code>809.10(b)(2)</code>, <code>ISO 18113-2 7.3</code></td>
 <td style="text-align: center;"><strong>Restructure</strong></td>
 <td style="text-align: left;">Page 3 includes full qualitative intended use, matrices, and CLIA high-complexity limit, but is wrapped in EUA emergency-declaration language</td>
-<td style="text-align: left;">Stripped Section 564 EUA language; retained clinical matrices, differential diagnosis purpose, and professional-use scope</td>
+<td style="text-align: left;">Strip Section 564 EUA language; retain clinical matrices, differential diagnosis purpose, and professional-use scope</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>3. Summary &amp; Explanation</strong></td>
 <td style="text-align: left;"><code>809.10(b)(3)</code></td>
 <td style="text-align: center;"><strong>Restructure</strong></td>
 <td style="text-align: left;">Page 3–4 summarizes epidemiology but omits keyed literature citations and a balanced merits/limitations comparison</td>
-<td style="text-align: left;">Condensed into balanced merits/limitations summary with keyed references</td>
+<td style="text-align: left;">Condense into balanced merits/limitations summary with keyed references</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>4. Principles of Procedure</strong></td>
 <td style="text-align: left;"><code>809.10(b)(4)</code>, <code>ISO 18113-2 7.4</code></td>
 <td style="text-align: center;"><strong>Pass</strong></td>
 <td style="text-align: left;">Page 4 clearly describes 5'-nuclease TaqMan rRT-PCR and genomic targets (<code>N</code>, <code>M1</code>, <code>NS2</code>, <code>RP</code>)</td>
-<td style="text-align: left;">Converted passive prose to active voice and added target summary table</td>
+<td style="text-align: left;">Convert passive prose to active voice and add target summary table</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>5a. Reactive &amp; Nonreactive Ingredients</strong></td>
 <td style="text-align: left;"><code>809.10(b)(5)(i)</code>, <code>ISO 18113-2 7.6</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;">Pages 5–6 list nmol/volume for primers/probes and copies/µL for SC2PC, but <strong>omit nonreactive ingredients</strong> (buffers, preservatives, stabilizers)</td>
-<td style="text-align: left;">Retained verified reactive specs; flagged missing nonreactive ingredient declarations with <code>[SOURCE NEEDED]</code></td>
+<td style="text-align: left;">Retain verified reactive specs; flag missing nonreactive ingredient declarations with <code>[SOURCE NEEDED]</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>5b. Warnings, Residual Risks &amp; Disposal</strong></td>
 <td style="text-align: left;"><code>809.10(b)(5)(ii)</code>, <code>ISO 18113-2 7.10</code>, <code>Part 1 4.8</code></td>
 <td style="text-align: center;"><strong>Restructure</strong></td>
 <td style="text-align: left;">Pages 7, 9–10 include <code>"For In Vitro Diagnostic Use"</code>, <code>"Rx Only"</code>, guanidine-bleach warning, and BMBL precautions, but lack structured <code>ISO 14971</code> residual-risk framing</td>
-<td style="text-align: left;">Consolidated into Section 5.2 with explicit residual-risk and hazardous-waste disposal statements</td>
+<td style="text-align: left;">Consolidate into Section 5.2 with explicit residual-risk and hazardous-waste disposal statements</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>5c. Reagent Prep &amp; Post-Opening Stability</strong></td>
 <td style="text-align: left;"><code>809.10(b)(5)(iii)–(vi)</code>, <code>ISO 18113-2 7.8, 7.9</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;">Pages 10, 13–15 define <code>≤ −20 °C</code> unopened storage and 3-week thawed primer/probe stability at <code>2–8 °C</code>, but <strong>omit validated post-rehydration shelf life for SC2PC</strong> and formal deterioration indicators</td>
-<td style="text-align: left;">Tabulated verified storage limits; flagged missing SC2PC post-rehydration shelf life with <code>[SOURCE NEEDED]</code></td>
+<td style="text-align: left;">Tabulate verified storage limits; flag missing SC2PC post-rehydration shelf life with <code>[SOURCE NEEDED]</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>6. Instruments &amp; Cybersecurity</strong></td>
 <td style="text-align: left;"><code>809.10(b)(6)</code>, <code>ISO 18113-3 7.2.2, 7.9</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;">Pages 20–23 and Appendices A–B cover ABI 7500 Fast Dx SDS v1.4.1 setup, but <strong>omit instrument cybersecurity / LIS security controls</strong> required in ISO 18113-3:2022</td>
-<td style="text-align: left;">Summarized instrument parameters in Section 6; flagged cybersecurity reference with <code>[SOURCE NEEDED]</code></td>
+<td style="text-align: left;">Summarize instrument parameters in Section 6; flag cybersecurity reference with <code>[SOURCE NEEDED]</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>7. Specimen Collection &amp; Stability</strong></td>
 <td style="text-align: left;"><code>809.10(b)(7)</code>, <code>ISO 18113-2 7.11</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;">Pages 11–12 specify synthetic swabs, VTM/UTM, and IATA UN 3373 shipping, but <strong>delegate specimen hold times to an external CDC webpage</strong> instead of stating validated hours/temperatures in the IFU</td>
-<td style="text-align: left;">Retained swab/media/IATA rules; flagged missing in-document specimen stability times with <code>[SOURCE NEEDED]</code></td>
+<td style="text-align: left;">Retain swab/media/IATA rules; flag missing in-document specimen stability times with <code>[SOURCE NEEDED]</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>8a. Procedure &amp; Final Reaction Stability</strong></td>
 <td style="text-align: left;"><code>809.10(b)(8)(i)–(iv)</code>, <code>ISO 18113-2 7.7, 7.12</code></td>
 <td style="text-align: center;"><strong>Restructure</strong></td>
 <td style="text-align: left;">Pages 6–8, 16–23 provide complete extraction, master mix, plate map, and cycling protocols, but split materials across 3 non-adjacent sections and omit max pre-run plate hold time</td>
-<td style="text-align: left;">Consolidated into sequential Section 8 with clean reagent &amp; cycling tables; flagged pre-run hold time</td>
+<td style="text-align: left;">Consolidate into sequential Section 8 with clean reagent &amp; cycling tables; flag pre-run hold time</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>8b. Calibration &amp; Metrological Traceability</strong></td>
 <td style="text-align: left;"><code>809.10(b)(8)(v)</code>, <code>ISO 18113-2 7.5</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;">Qualitative assay (no standard curve), but <strong>no <code>ISO 17511</code> metrological traceability statement</strong> for control materials (<code>SIPC</code>/<code>SC2PC</code>)</td>
-<td style="text-align: left;">Added traceability subsection with <code>[SOURCE NEEDED]</code> for WHO/certified reference material linkage</td>
+<td style="text-align: left;">Add traceability subsection with <code>[SOURCE NEEDED]</code> for WHO/certified reference material linkage</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>8c. Quality Control</strong></td>
 <td style="text-align: left;"><code>809.10(b)(8)(vi)</code>, <code>ISO 18113-2 7.13</code></td>
 <td style="text-align: center;"><strong>Pass</strong></td>
 <td style="text-align: left;">Pages 28–29 and 33 clearly define <code>Combined FluSC2PC</code>, <code>HSC</code>, <code>NTC</code>, Ct cutoffs (<code>&lt; 40.00</code> / <code>&lt; 35.00</code>), and failure actions</td>
-<td style="text-align: left;">Consolidated scattered QC rules (pp. 28–29 &amp; 33) into Section 8.5</td>
+<td style="text-align: left;">Consolidate scattered QC rules (pp. 28–29 &amp; 33) into Section 8.5</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>9. Results &amp; Interpretation</strong></td>
 <td style="text-align: left;"><code>809.10(b)(9)</code>, <code>ISO 18113-2 7.14, 7.15</code></td>
 <td style="text-align: center;"><strong>Pass</strong></td>
 <td style="text-align: left;">Pages 24–31 provide full SDS v1.4.1 analysis steps and 9-row multiplex interpretation matrix</td>
-<td style="text-align: left;">Streamlined into active-voice Section 9 with unified interpretation table</td>
+<td style="text-align: left;">Streamline into active-voice Section 9 with unified interpretation table</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>10. Limitations &amp; Interferents</strong></td>
 <td style="text-align: left;"><code>809.10(b)(10)</code>, <code>ISO 18113-2 7.18</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;">Pages 33–34 explicitly disclose that <strong>no interference study for common cold medications was performed</strong> (<code>p. 34</code>)</td>
-<td style="text-align: left;">Preserved limitation verbatim; flagged commercial <code>CLSI EP07</code> interferent study requirement</td>
+<td style="text-align: left;">Preserve limitation verbatim; flag commercial <code>CLSI EP07</code> interferent study requirement</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>11. Expected Values (Biological Reference Intervals)</strong></td>
 <td style="text-align: left;"><code>809.10(b)(11)</code>, <code>ISO 18113-2 7.17</code>, <code>Part 1 3.1.9</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;"><strong>Section completely absent</strong> from <code>LB-122 Rev 06</code></td>
-<td style="text-align: left;">Added Section 11 using ISO-compliant <em>biological reference interval</em> terminology</td>
+<td style="text-align: left;">Add Section 11 using ISO-compliant <em>biological reference interval</em> terminology</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>12. Performance Characteristics</strong></td>
 <td style="text-align: left;"><code>809.10(b)(12)</code>, <code>ISO 18113-2 7.16</code></td>
 <td style="text-align: center;"><strong>Restructure</strong></td>
 <td style="text-align: left;">Pages 35–51 contain rich LoD, FDA Reference Panel, inclusivity, exclusivity, co-infection, extraction bridging, and clinical studies, but <strong>lack a multi-day precision/reproducibility study</strong></td>
-<td style="text-align: left;">Structured into ISO's 3 sub-clauses (<code>12.1 Analytical</code>, <code>12.2 Clinical</code>, <code>12.3 Measuring Interval</code>); flagged precision study gap</td>
+<td style="text-align: left;">Structure into ISO's 3 sub-clauses (<code>12.1 Analytical</code>, <code>12.2 Clinical</code>, <code>12.3 Measuring Interval</code>); flag precision study gap</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>13. Bibliography</strong></td>
 <td style="text-align: left;"><code>809.10(b)(13)</code>, <code>ISO 18113-2 7.19</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
 <td style="text-align: left;"><strong>No formal Bibliography section</strong>; external references (BMBL, CLSI MM13-A, CDC guidelines) appear only as unkeyed inline mentions</td>
-<td style="text-align: left;">Created keyed Section 13 Bibliography</td>
+<td style="text-align: left;">Create keyed Section 13 Bibliography</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>14. Symbols Glossary, Manufacturer &amp; Auth Rep</strong></td>
-<td style="text-align: left;"><code>809.10(b)(14), (g)(3)(ii)</code>, <code>ISO 18113-2 7.1</code></td>
+<td style="text-align: left;"><code>809.10(b)(14), (g)(3)(ii)</code>, <code>ISO 18113-2 7.1</code>, <code>ISO 15223-1:2021 + Amd 1:2025</code></td>
 <td style="text-align: center;"><strong>Gap</strong></td>
-<td style="text-align: left;">Cover (p. 1) lists CDC Atlanta address and p. 52 lists email support, but <strong>no 4-column <code>ISO 15223-1</code> symbols glossary</strong>, <strong>no <code>EC REP</code></strong>, and <strong>no EU IVDR serious-incident reporting notice</strong></td>
-<td style="text-align: left;">Built compliant 4-column symbols glossary and added <code>EC REP</code> <code>[SOURCE NEEDED]</code> + EU vigilance notice</td>
+<td style="text-align: left;">Cover (p. 1) lists CDC Atlanta address and p. 52 lists email support, but <strong>no 4-column <code>ISO 15223-1</code> symbols glossary</strong>, <strong>no Authorized Representative</strong>, and <strong>no EU IVDR serious-incident reporting notice</strong></td>
+<td style="text-align: left;">Build compliant 4-column symbols glossary per <code>ISO 15223-1:2021 + Amd 1:2025</code> (region-neutral Authorized Rep symbol) and add Authorized Rep <code>[SOURCE NEEDED]</code> + EU vigilance notice</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>15. Document Control &amp; Revision History</strong></td>
 <td style="text-align: left;"><code>809.10(b)(15)</code>, <code>ISO 18113-2 7.20</code>, <code>Part 1 4.7</code></td>
 <td style="text-align: center;"><strong>Pass</strong></td>
 <td style="text-align: left;">Page 1 states Effective Date (<code>August 6, 2024</code>) and Page 52 contains a complete Revision History table (<code>Rev 00</code>–<code>06</code>)</td>
-<td style="text-align: left;">Harmonized dates to <code>ISO 8601-1</code> (<code>YYYY-MM-DD</code>) and standardized document control block</td>
+<td style="text-align: left;">Harmonize dates to <code>ISO 8601-1</code> (<code>YYYY-MM-DD</code>) and standardize document control block</td>
 </tr>
 </tbody>
 </table>

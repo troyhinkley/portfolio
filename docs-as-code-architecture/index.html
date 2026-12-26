@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://troyhinkley.com/docs-as-code-architecture/">
       
       
-        <link rel="prev" href="../gap-analysis/">
+        <link rel="prev" href="../qpcr-qc-cli/">
       
       
       
@@ -123,6 +123,7 @@
       <a href="../qrg-requirements/" class="site-header-nav__link">QRG Requirements</a>
       <a href="../active-voice-rewrite/" class="site-header-nav__link">Active-Voice Rewrite</a>
       <a href="../gap-analysis/" class="site-header-nav__link">Gap Analysis</a>
+      <a href="../qpcr-qc-cli/" class="site-header-nav__link">qPCR QC CLI</a>
       <a href="./" class="site-header-nav__link site-header-nav__link--active">Docs-as-Code</a>
     </nav>
   </div>
@@ -285,6 +286,33 @@
     
   
     Gap Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qpcr-qc-cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    qPCR QC CLI
   
 
     
@@ -558,7 +586,7 @@
 </code></pre></div>
 <hr />
 <h2 id="3-deterministic-build-pipeline-buildsh">3. Deterministic Build Pipeline (<code>build.sh</code>)</h2>
-<p>Every site build executes six sequential stages under <code>set -euo pipefail</code>, halting on the first alert or defect:</p>
+<p>Every site build executes six sequential stages under <code>set -euo pipefail</code>, halting on the first alert or defect (and mirrored in <code>.github/workflows/ci.yml</code> on every push to <code>main</code>):</p>
 <table>
 <thead>
 <tr>
@@ -569,9 +597,9 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: center;"><strong>1. Metric generation</strong></td>
-<td style="text-align: left;">Inline Python snippet counter</td>
-<td style="text-align: left;">Computes exact word-count reductions directly from <code>content/snippets/edit.md</code> and writes <code>counts.md</code> so narrative claims stay synchronized.</td>
+<td style="text-align: center;"><strong>1. Word-count parity</strong></td>
+<td style="text-align: left;"><code>python3 scripts/verify_word_counts.py</code></td>
+<td style="text-align: left;">Verifies exact original, rewritten, and percentage-reduction metrics in <code>content/snippets/active-voice-audit.md</code> (<code>1,102 → 571</code> words, <code>48%</code> overall) so narrative claims never drift.</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>2. Social card asset</strong></td>
@@ -580,8 +608,8 @@
 </tr>
 <tr>
 <td style="text-align: center;"><strong>3. Style and spelling gates</strong></td>
-<td style="text-align: left;"><code>vale docs/</code> and <code>cspell "docs/**/*.md"</code></td>
-<td style="text-align: left;">Enforces Google Developer Documentation Style Guide rules and custom biology spell-checking, halting the build on any alert or unknown term.</td>
+<td style="text-align: left;"><code>vale docs/ content/snippets/</code> and <code>cspell "docs/**/*.md" "content/snippets/*.md"</code></td>
+<td style="text-align: left;">Enforces Google Developer Documentation Style Guide rules and custom biology spell-checking across all pages and single-source snippets, halting the build on any alert or unknown term.</td>
 </tr>
 <tr>
 <td style="text-align: center;"><strong>4. Strict static build</strong></td>

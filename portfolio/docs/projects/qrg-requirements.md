@@ -14,7 +14,8 @@ tags:
 # QRG Requirements
 
 !!! info "Regulatory Status of a Quick Reference Guide"
-    A benchtop Quick Reference Guide (QRG) is **regulated accompanying labeling** under FDA, ISO & IEC. </br></br>
+    A benchtop Quick Reference Guide (QRG) is **regulated accompanying labeling** under FDA, ISO, and IEC standards.
+
     Every volume, temperature, warning, and acceptance criterion on a QRG must match the controlled Instructions for Use (IFU) with **zero contradictions**.
 
 ## 1. Governing Standards & Scope
@@ -48,7 +49,7 @@ Structure the QRG in strict **chronological bench workflow order**, covering onl
 
 ### 3.1 Critical Safety & Contamination Controls (Top of Page 1)
 - **Immediate Hazards:** Chemical incompatibilities (for example, *Never mix guanidine lysis buffers with bleach*), biohazard/BSL requirements, and required PPE.
-- **Contamination & Cold-Chain Rules:** Unidirectional workflow (Pre-PCR → Extraction → Positive Control), cold-block requirement (`2 °C to 8 °C`), and decontamination sequence (`10%` bleach → nuclease-free water rinse → `70%` ethanol → RNase decontamination, aligned with EHS and IFU controls).
+- **Contamination & Cold-Chain Rules:** Unidirectional workflow (Pre-PCR → Extraction → Positive Control), cold-block requirement (`2 °C to 8 °C`), and surface decontamination aligned strictly with the cleared IFU and site EHS SOPs (never alter chemical decontamination sequences unilaterally on a QRG without formal IFU change control).
 
 ### 3.2 Pre-Run Prep & Master Mix Recipe
 - **Reagent Prep & Mixing Rules:** Thaw/aliquot limits, inversion/pipetting counts, centrifugation speed/time, and explicit prohibitions (for example, **Do not vortex**).
@@ -83,7 +84,7 @@ Keep the QRG fast to scan by **excluding** material that belongs strictly in the
 
 Design for a gloved operator standing at a biosafety cabinet under fluorescent lab lighting:
 
-- **Length & Format:** Strictly **1 page (single-sided)** or **2 pages (front-and-back single laminated card)** on US Letter (`8.5 × 11 in`) or A4. Never let a benchtop QRG spill onto an awkward Page 3.
+- **Length & Format:** Strictly **1 page (single-sided)** or **2 pages (front-and-back single laminated card)** on US Letter (`8.5 × 11 in` portrait or `11 × 8.5 in` landscape) or A4. Never let a benchtop QRG spill onto an awkward Page 3.
 - **Writing Style:**
   - Use **imperative, active voice** (*"Pipette 20 µL master mix,"* rather than *"20 µL of master mix should be pipetted"*).
   - Limit each numbered step to **one action** (or at most two closely coupled actions) and **one instruction per sentence**.

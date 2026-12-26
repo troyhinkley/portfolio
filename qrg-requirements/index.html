@@ -125,6 +125,7 @@
       <a href="./" class="site-header-nav__link site-header-nav__link--active">QRG Requirements</a>
       <a href="../active-voice-rewrite/" class="site-header-nav__link">Active-Voice Rewrite</a>
       <a href="../gap-analysis/" class="site-header-nav__link">Gap Analysis</a>
+      <a href="../qpcr-qc-cli/" class="site-header-nav__link">qPCR QC CLI</a>
       <a href="../docs-as-code-architecture/" class="site-header-nav__link">Docs-as-Code</a>
     </nav>
   </div>
@@ -419,6 +420,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../qpcr-qc-cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    qPCR QC CLI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../docs-as-code-architecture/" class="md-nav__link">
         
   
@@ -513,8 +541,8 @@
 <h1 id="qrg-requirements">QRG Requirements</h1>
 <div class="admonition info">
 <p class="admonition-title">Regulatory Status of a Quick Reference Guide</p>
-<p>A benchtop Quick Reference Guide (QRG) is <strong>regulated accompanying labeling</strong> under FDA, ISO &amp; IEC. </br></br>
-Every volume, temperature, warning, and acceptance criterion on a QRG must match the controlled Instructions for Use (IFU) with <strong>zero contradictions</strong>.</p>
+<p>A benchtop Quick Reference Guide (QRG) is <strong>regulated accompanying labeling</strong> under FDA, ISO, and IEC standards.</p>
+<p>Every volume, temperature, warning, and acceptance criterion on a QRG must match the controlled Instructions for Use (IFU) with <strong>zero contradictions</strong>.</p>
 </div>
 <h2 id="1-governing-standards-scope">1. Governing Standards &amp; Scope</h2>
 <table>
@@ -570,7 +598,7 @@ Every volume, temperature, warning, and acceptance criterion on a QRG must match
 <h3 id="31-critical-safety-contamination-controls-top-of-page-1">3.1 Critical Safety &amp; Contamination Controls (Top of Page 1)</h3>
 <ul>
 <li><strong>Immediate Hazards:</strong> Chemical incompatibilities (for example, <em>Never mix guanidine lysis buffers with bleach</em>), biohazard/BSL requirements, and required PPE.</li>
-<li><strong>Contamination &amp; Cold-Chain Rules:</strong> Unidirectional workflow (Pre-PCR → Extraction → Positive Control), cold-block requirement (<code>2 °C to 8 °C</code>), and decontamination sequence (<code>10%</code> bleach → nuclease-free water rinse → <code>70%</code> ethanol → RNase decontamination, aligned with EHS and IFU controls).</li>
+<li><strong>Contamination &amp; Cold-Chain Rules:</strong> Unidirectional workflow (Pre-PCR → Extraction → Positive Control), cold-block requirement (<code>2 °C to 8 °C</code>), and surface decontamination aligned strictly with the cleared IFU and site EHS SOPs (never alter chemical decontamination sequences unilaterally on a QRG without formal IFU change control).</li>
 </ul>
 <h3 id="32-pre-run-prep-master-mix-recipe">3.2 Pre-Run Prep &amp; Master Mix Recipe</h3>
 <ul>
@@ -608,7 +636,7 @@ Every volume, temperature, warning, and acceptance criterion on a QRG must match
 <h2 id="5-usability-typography-physical-print-standards">5. Usability, Typography &amp; Physical Print Standards</h2>
 <p>Design for a gloved operator standing at a biosafety cabinet under fluorescent lab lighting:</p>
 <ul>
-<li><strong>Length &amp; Format:</strong> Strictly <strong>1 page (single-sided)</strong> or <strong>2 pages (front-and-back single laminated card)</strong> on US Letter (<code>8.5 × 11 in</code>) or A4. Never let a benchtop QRG spill onto an awkward Page 3.</li>
+<li><strong>Length &amp; Format:</strong> Strictly <strong>1 page (single-sided)</strong> or <strong>2 pages (front-and-back single laminated card)</strong> on US Letter (<code>8.5 × 11 in</code> portrait or <code>11 × 8.5 in</code> landscape) or A4. Never let a benchtop QRG spill onto an awkward Page 3.</li>
 <li><strong>Writing Style:</strong></li>
 <li>Use <strong>imperative, active voice</strong> (<em>"Pipette 20 µL master mix,"</em> rather than <em>"20 µL of master mix should be pipetted"</em>).</li>
 <li>Limit each numbered step to <strong>one action</strong> (or at most two closely coupled actions) and <strong>one instruction per sentence</strong>.</li>

@@ -90,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#ifu-edits" class="md-skip">
+        <a href="#portfolio-samples-by-discipline" class="md-skip">
           Skip to content
         </a>
       
@@ -123,6 +123,7 @@
       <a href="qrg-requirements/" class="site-header-nav__link">QRG Requirements</a>
       <a href="active-voice-rewrite/" class="site-header-nav__link">Active-Voice Rewrite</a>
       <a href="gap-analysis/" class="site-header-nav__link">Gap Analysis</a>
+      <a href="qpcr-qc-cli/" class="site-header-nav__link">qPCR QC CLI</a>
       <a href="docs-as-code-architecture/" class="site-header-nav__link">Docs-as-Code</a>
     </nav>
   </div>
@@ -227,10 +228,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#ifu-edits" class="md-nav__link">
+  <a href="#portfolio-samples-by-discipline" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Selected before-and-after edits (LB-122 Rev 06)
+        Portfolio samples by discipline
       
     </span>
   </a>
@@ -238,10 +239,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#portfolio-samples-by-discipline" class="md-nav__link">
+  <a href="#ifu-edits" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Portfolio samples by discipline
+        Selected before-and-after edits (LB-122 Rev 06)
       
     </span>
   </a>
@@ -404,6 +405,33 @@
   
   
     <li class="md-nav__item">
+      <a href="qpcr-qc-cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    qPCR QC CLI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="docs-as-code-architecture/" class="md-nav__link">
         
   
@@ -501,8 +529,9 @@
   <div>
     <h1 class="hero-pub__title">Troy Hinkley, PhD</h1>
     <p class="hero-pub__lead">
-      <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience encompassing RNA vaccines, novel phage diagnostics, and antibody discovery.
+      <strong>Molecular biologist and scientific technical writer</strong> with 10+ years of laboratory experience spanning RNA vaccines, phage diagnostics, and antibody discovery.
     </p>
+    <p class="qrg-source-note">Pennsylvania (100% US-Remote W-2) · IVD &amp; Life-Science Labeling · Biopharma SOPs &amp; RNA QC · Docs-as-Code &amp; LIMS</p>
     <div class="hero-pub__links">
       <a href="assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="hero-pub__cta">Resume</a>
       <a href="/publications/" class="hero-pub__cta">Publications</a>
@@ -524,12 +553,34 @@
       </a>
       <div class="hero-pub__tile hero-pub__tile--wide">
         <span class="hero-pub__num">Docs-as-code portfolio</span>
-        <span class="hero-pub__lbl">Material for MkDocs · Typst · Pandoc · Markdown · GitHub</span>
+        <span class="hero-pub__lbl">MkDocs Material · Typst · Vale · cspell · Python · GitHub</span>
       </div>
     </div>
   </aside>
 </section>
 
+<h2 id="portfolio-samples-by-discipline">Portfolio samples by discipline</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Discipline</th>
+<th style="text-align: left;">Featured sample</th>
+<th style="text-align: left;">Standards and toolchain demonstrated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>IVD &amp; Diagnostic Labeling</strong></td>
+<td style="text-align: left;"><a href="custom-qrg/">Custom QRG</a> · <a href="qrg-requirements/">QRG Requirements</a> · <a href="gap-analysis/">Gap Analysis</a> · <a href="active-voice-rewrite/">Active-Voice Rewrite</a></td>
+<td style="text-align: left;"><code>FDA 21 CFR 809.10</code>, <code>ISO 18113-1/-2:2022</code>, <code>ISO 20417:2026</code>, <code>IEC 62366-1</code>, <code>ISO 14971</code>, Typst layout</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Docs-as-Code, Python Tooling &amp; Assay Support</strong></td>
+<td style="text-align: left;"><a href="qpcr-qc-cli/">RT-qPCR Plate QC Validator</a> · <a href="docs-as-code-architecture/">Single-Source Publishing &amp; QA Architecture</a></td>
+<td style="text-align: left;">Diataxis quickstart/reference/troubleshooting, Python <code>stdlib</code> + <code>unittest</code>/<code>pytest</code>, <code>MkDocs Material</code>, <code>Vale</code>, <code>cspell</code>, GitHub Actions CI</td>
+</tr>
+</tbody>
+</table>
 <p class="qrg-source-note">Independent two-page distillation of the 78-page CDC Influenza SARS-CoV-2 Multiplex Assay IFU (<code>LB-122 Rev 06</code>, Eff. Aug. 6, 2024) · <a href="https://www.fda.gov/media/139743/download" target="_blank" rel="noopener">View source PDF ↗</a></p>
 
 <div class="qrg-spread">
@@ -546,16 +597,17 @@
 </div>
 
 <h2 id="ifu-edits">Selected before-and-after edits (<code>LB-122 Rev 06</code>)</h2>
-<p>I performed a full active-voice and readability audit of the 78-page CDC Influenza SARS-CoV-2 Multiplex Assay IFU (<code>LB-122 Rev 06</code>).</p>
-<p>Here are some excerpts:</p>
-<h4 id="specimen-referral-to-cdc-page-12">Specimen Referral to CDC (<code>Page 12</code>)</h4>
+<p>I performed a full active-voice and readability audit of the 78-page CDC Influenza SARS-CoV-2 Multiplex Assay IFU (<code>LB-122 Rev 06</code>), achieving an automated <strong>48% overall word-count reduction</strong> (<code>1,102 → 571</code> words) across eight excerpts.</p>
+<h4 id="2-specimen-referral-to-cdc-page-12">2. Specimen Referral to CDC (<code>Page 12</code>)</h4>
 <div class="rewrite-pair">
+<!-- vale off -->
 <div class="admonition quote">
-<p class="admonition-title">Original Verbatim: Passive Routing Instructions (127 words)</p>
+<p class="admonition-title">Original Verbatim: Passive Routing Instructions (120 words)</p>
 <p>"If necessary, and with advanced approval, specimens may be shipped to CDC if repeated testing results remain inconclusive or if other unusual results are obtained. Questions on submissions should be directed to CDCSARS2FluAB@cdc.gov. Please contact CDC at CDCSARS2FluAB@cdc.gov prior to submitting specimens to confirm. Additional information, including the specimen submission form and shipping address, can be found at Submitting Specimens to CDC. Fill out the CDC Specimen Submission Form 50.34. Include specimen type and Ct values detected by your laboratory, if available. Refer to the International Air Transport Association (IATA - www.iata.org) for requirements for shipment of human or potentially infectious biological specimens. Follow shipping regulations for UN 3373 Biological Substance, Category B when sending potential SARS-CoV-2 or influenza specimens."</p>
 </div>
+<!-- vale on -->
 <div class="admonition success">
-<p class="admonition-title">Active-Voice Rewrite (67 words, 47% reduction)</p>
+<p class="admonition-title">Active-Voice Rewrite (59 words, 51% reduction)</p>
 <p>If repeat testing yields inconclusive or unusual results, follow these steps to refer specimens to CDC:</p>
 <ol>
 <li><strong>Obtain prior approval:</strong> Email <code>CDCSARS2FluAB@cdc.gov</code> before shipping.</li>
@@ -564,14 +616,16 @@
 </ol>
 </div>
 </div>
-<h4 id="results-interpretation-rules-page-30">Results Interpretation Rules (<code>Page 30</code>)</h4>
+<h4 id="3-results-interpretation-rules-page-30">3. Results Interpretation Rules (<code>Page 30</code>)</h4>
 <div class="rewrite-pair">
+<!-- vale off -->
 <div class="admonition quote">
-<p class="admonition-title">Original Verbatim: Passive &amp; Dense (206 words)</p>
+<p class="admonition-title">Original Verbatim: Passive &amp; Dense (209 words)</p>
 <p>"[...] the result should be considered invalid for the specimen. Repeat testing of specimen nucleic acid and/or re-extract and repeat RT-PCR. If all targets are negative after retest, report the specimen as invalid. Collection of a new specimen and subsequent testing should be considered. <strong>Positive result</strong> When all controls exhibit the expected results and one or more of the viral targets (InfA, InfB, and/or SC2) DOES cross the threshold line BEFORE 40.00 Ct then the specimen is considered positive for those virus(es). Multiple viruses may be detected in a single specimen. <strong>Negative result</strong> When all controls exhibit the expected results, a specimen is considered negative if all viral targets’ cycle threshold curves (InfA, InfB and SC2) DO NOT cross the threshold line BEFORE 40.00 Ct (&lt; 40.00 cycles) AND the RP internal control DOES cross the threshold line at &lt;35.00 Ct. <strong>Invalid result</strong> When all controls exhibit the expected results, and no curves cross the threshold line BEFORE 40.00 Ct (&lt; 40.00 cycles) for InfA, InfB, SC2, and BEFORE 35.00 Ct (&lt;35.00 cycles) for RP, then the result is invalid. Repeat testing of specimen nucleic acid and/or re-extract and repeat RT-PCR. If the specimen remains invalid upon retest, collection of a new specimen and subsequent testing should be considered."</p>
 </div>
+<!-- vale on -->
 <div class="admonition success">
-<p class="admonition-title">Active-Voice Rewrite (109 words, 47% reduction)</p>
+<p class="admonition-title">Active-Voice Rewrite (108 words, 48% reduction)</p>
 <p>Interpret clinical specimens only after all run controls pass:</p>
 <ul>
 <li><strong>Positive:</strong> Report a specimen as <strong>Positive</strong> for each viral target (<code>InfA</code>, <code>InfB</code>, and/or <code>SC2</code>) that crosses the threshold at <strong><code>&lt; 40.00 Ct</code></strong>. The assay can detect co-infections in a single specimen.</li>
@@ -580,14 +634,16 @@
 </ul>
 </div>
 </div>
-<h4 id="clinical-evaluation-summary-page-46">Clinical Evaluation Summary (<code>Page 46</code>)</h4>
+<h4 id="8-clinical-evaluation-summary-page-46">8. Clinical Evaluation Summary (<code>Page 46</code>)</h4>
 <div class="rewrite-pair">
+<!-- vale off -->
 <div class="admonition quote">
-<p class="admonition-title">Original Verbatim: Passive Prose + Verified Data Defect (146 words)</p>
+<p class="admonition-title">Original Verbatim: Passive Prose + Verified Data Defect (126 words)</p>
 <p>"Clinical performance of the SARS-CoV-2 Influenza Multiples Assay [sic] was evaluated using a panel of upper and lower respiratory, residual human clinical specimens. A total of 104 positive specimens (33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive) and 11 negative specimens were extracted using the QIAGEN EZ1 Advanced XL with the QIAGEN EZ1 DSP Virus kit. Extracted samples were tested using the Flu SC2 Multiplex Assay with both the Applied Biosystems TaqPath™ Multiplex Master Mix (No ROX) and the Quantabio UltraPlex™ 1-Step ToughMix® (4X). SARS-CoV-2 positive specimens were confirmed using the FDA-authorized CDC 2019-nCoV-Real-Time RT-PCR Diagnostic Panel, and Influenza A and B virus positive specimens (NP/OP) were confirmed using the FDA-cleared CDC Human Influenza Virus Real-Time RT-PCR Diagnostic Panel Influenza A/B Typing Kit."</p>
 </div>
+<!-- vale on -->
 <div class="admonition success">
-<p class="admonition-title">Active-Voice Rewrite (proposed edit pending count confirmation)</p>
+<p class="admonition-title">Active-Voice Rewrite (95 words, 25% reduction; pending count confirmation)</p>
 <p>CDC evaluated clinical performance using residual upper and lower respiratory specimens: 33 SARS-CoV-2 positive, 30 influenza A positive, 30 influenza B positive, and 11 negative (<code>[SOURCE NEEDED: confirm whether 104 refers to total specimens or positive specimens]</code>). CDC confirmed SARS-CoV-2 specimens with the FDA-authorized CDC 2019-nCoV RT-qPCR Diagnostic Panel and influenza A/B specimens with the FDA-cleared CDC Human Influenza Virus RT-qPCR Typing Kit.</p>
 <p>CDC extracted all specimens on the <strong>QIAGEN EZ1 Advanced XL</strong> (EZ1 DSP Virus Kit) and tested them with both TaqPath™ 1-Step Multiplex Master Mix (No ROX) and Quantabio UltraPlex™ 1-Step ToughMix® (4X).</p>
 </div>
@@ -595,30 +651,9 @@
 <div class="cta-row">
 <p><a class="md-button md-button--primary" href="active-voice-rewrite/">View All 8 Rewrites →</a>
 <a class="md-button" href="gap-analysis/">Gap Analysis</a>
+<a class="md-button" href="qpcr-qc-cli/">qPCR QC Validator Docs</a>
 <a class="md-button" href="docs-as-code-architecture/">Docs-as-Code Architecture</a></p>
 </div>
-<h2 id="portfolio-samples-by-discipline">Portfolio samples by discipline</h2>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Discipline</th>
-<th style="text-align: left;">Featured sample</th>
-<th style="text-align: left;">Standards and toolchain demonstrated</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>IVD &amp; Diagnostic Labeling</strong></td>
-<td style="text-align: left;"><a href="custom-qrg/">Custom QRG</a> · <a href="qrg-requirements/">QRG Requirements</a> · <a href="gap-analysis/">Gap Analysis</a> · <a href="active-voice-rewrite/">Active-Voice Rewrite</a></td>
-<td style="text-align: left;"><code>FDA 21 CFR 809.10</code>, <code>ISO 18113-1/-2:2022</code>, <code>ISO 20417</code>, <code>IEC 62366-1</code>, <code>ISO 14971</code>, Typst layout</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Docs-as-Code &amp; QA Engineering</strong></td>
-<td style="text-align: left;"><a href="docs-as-code-architecture/">Single-Source Publishing &amp; Automated QA Architecture</a></td>
-<td style="text-align: left;"><code>Markdown</code>, <code>Git</code>, <code>MkDocs Material</code>, <code>Typst</code>, <code>Vale</code> (Google Style Guide), <code>cspell</code>, Python verification</td>
-</tr>
-</tbody>
-</table>
 <h2 id="selected-publications">Selected publications</h2>
 <div class="pub-list">
   <article class="pub-card">
@@ -788,11 +823,11 @@ document.addEventListener('click', function (e) {
 <h2 id="what-i-bring-to-a-writing-team">What I bring to a writing team</h2>
 <ul>
 <li><strong>LIMS and laboratory operations:</strong> As a Benchling administrator, I connected LIMS architecture directly to day-to-day bench workflows, designing structured naming schemas and label-printing systems to keep dozens of lab reagents accurately tracked and labeled.</li>
-<li><strong>Publishing systems:</strong> I use Markdown, Git, MkDocs, Pandoc, and Typst to maintain single-source-of-truth documents with automated checks, guardrails, and version control across web and print editions.</li>
+<li><strong>Publishing systems:</strong> I use Markdown, Git, MkDocs Material, Typst, Vale, cspell, and Python to maintain single-source-of-truth documents with automated checks, guardrails, and version control across web and print editions.</li>
 <li><strong>Cross-team collaboration:</strong> I partner with antigen design, formulation, in vivo, research associate, and external GMP teams to find shared solutions and turn SOPs, reagent labels, quick-start guides, and QC reports into clear, practical tools shaped by direct user feedback.</li>
 </ul>
 <h2 id="contact">Contact</h2>
-<p>I'm available for remote scientific and technical writing opportunities. Reach me at <a href="mailto:troy.hinkley@gmail.com">troy.hinkley@gmail.com</a>, connect on <a href="https://www.linkedin.com/in/troy-hinkley">LinkedIn</a>, or explore my code and publication record on <a href="https://github.com/troyhinkley">GitHub</a> and <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ">Google Scholar</a>.</p>
+<p>I am available for <strong>100% US-remote W-2</strong> scientific and technical writing roles (IVD labeling, biopharma SOP/QC documentation, and docs-as-code/LIMS platforms) as well as remote PhD scientific and technical support roles. Reach me at <a href="mailto:troy.hinkley@gmail.com">troy.hinkley@gmail.com</a>, connect on <a href="https://www.linkedin.com/in/troy-hinkley">LinkedIn</a>, or explore my code and publication record on <a href="https://github.com/troyhinkley">GitHub</a> and <a href="https://scholar.google.com/citations?user=6QzlYFQAAAAJ">Google Scholar</a>.</p>
 
 
 

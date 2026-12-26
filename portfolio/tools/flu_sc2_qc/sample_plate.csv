@@ -1,0 +1,11 @@
+well,sample_id,sample_type,InfA_Ct,InfB_Ct,SC2_Ct,RP_Ct
+A1,NTC-01,NTC,Undetermined,Undetermined,Undetermined,Undetermined
+B1,HSC-01,HSC,Undetermined,Undetermined,Undetermined,26.40
+C1,SPEC-001,SPECIMEN,24.15,Undetermined,Undetermined,27.10
+D1,SPEC-002,SPECIMEN,Undetermined,28.90,Undetermined,25.80
+E1,SPEC-003,SPECIMEN,29.40,Undetermined,31.20,26.05
+F1,SPEC-004,SPECIMEN,Undetermined,Undetermined,Undetermined,28.30
+G1,SPEC-005,SPECIMEN,Undetermined,Undetermined,Undetermined,36.85
+H1,SPEC-006,SPECIMEN,Undetermined,Undetermined,39.99,38.10
+A2,SPEC-007,SPECIMEN,40.00,Undetermined,Undetermined,34.99
+H12,PC-01,PC,25.10,26.30,24.80,27.00
