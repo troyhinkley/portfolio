@@ -1,0 +1,799 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Architecture and automated QA reference for troyhinkley.com: single-source Markdown, MkDocs Material, Typst print PDFs, Vale Google Style Guide linting, and Python verification gates.">
+      
+      
+        <meta name="author" content="Troy Hinkley, PhD">
+      
+      
+        <link rel="canonical" href="https://troyhinkley.com/docs-as-code-architecture/">
+      
+      
+        <link rel="prev" href="../cgmp-sop-sample/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/th.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Docs-as-Code Architecture - Troy Hinkley, PhD</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Plus Jakarta Sans";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/portfolio.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Docs-as-Code Architecture · Troy Hinkley, PhD">
+<meta property="og:description" content="Architecture and automated QA reference for troyhinkley.com: single-source Markdown, MkDocs Material, Typst print PDFs, Vale Google Style Guide linting, and Python verification gates.">
+<meta property="og:image" content="https://troyhinkley.com/assets/images/social.png">
+<meta property="og:image:alt" content="Troy Hinkley, PhD · Molecular biologist · Scientific technical writer">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://troyhinkley.com/docs-as-code-architecture/">
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#docs-as-code-architecture-automated-qa-pipeline" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Primary navigation">
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Open navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <a href=".." class="site-brand-link" aria-label="Troy Hinkley, PhD - Home">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>
+      <span class="site-brand-name">Troy Hinkley, PhD</span>
+    </a>
+    <div class="site-header-nav" aria-label="Main navigation">
+      <a href=".." class="site-header-nav__link">Home</a>
+      <a href="/publications/" class="site-header-nav__link">Publications</a>
+      <a href="../assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="site-header-nav__link">Resume</a>
+    </div>
+  </nav>
+  <div class="site-subbar">
+    <nav class="site-subbar__inner md-grid" aria-label="Technical writing portfolio samples">
+      <span class="site-subbar__label">Portfolio Samples</span>
+      <a href="../custom-qrg/" class="site-header-nav__link">Custom QRG</a>
+      <a href="../qrg-requirements/" class="site-header-nav__link">QRG Requirements</a>
+      <a href="../active-voice-rewrite/" class="site-header-nav__link">Active-Voice Rewrite</a>
+      <a href="../gap-analysis/" class="site-header-nav__link">Gap Analysis</a>
+      <a href="../cgmp-sop-sample/" class="site-header-nav__link">cGMP SOP Sample</a>
+      <a href="./" class="site-header-nav__link site-header-nav__link--active">Docs-as-Code</a>
+    </nav>
+  </div>
+</header>
+
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Troy Hinkley, PhD" class="md-nav__button md-logo" aria-label="Troy Hinkley, PhD" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Troy Hinkley, PhD
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../custom-qrg/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom QRG
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qrg-requirements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QRG Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../active-voice-rewrite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Active-Voice Rewrite
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gap-analysis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gap Analysis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cgmp-sop-sample/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cGMP SOP Sample
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Docs-as-Code Architecture
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Docs-as-Code Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-design-goals-diataxis-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Design Goals &amp; Diataxis Structure
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-repository-build-topology" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Repository &amp; Build Topology
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-deterministic-build-pipeline-buildsh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Deterministic Build Pipeline (build.sh)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-automated-quality-gates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Automated Quality Gates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-verification-command-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Verification Command Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/publications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="/assets/pdf/troy-hinkley-resume.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resume
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="docs-as-code-architecture-automated-qa-pipeline">Docs-as-Code Architecture &amp; Automated QA Pipeline</h1>
+<p>This reference documents the live single-source publishing architecture powering <strong>troyhinkley.com</strong> (<code>github.com/troyhinkley/portfolio</code>) and its companion print-PDF deliverables. Every toolchain component, automated check, and build invariant described here runs directly in production.</p>
+<h2 id="1-design-goals-diataxis-structure">1. Design Goals &amp; Diataxis Structure</h2>
+<p>Regulated and technical documentation breaks down when web pages, PDFs, tables, and headers drift apart across manual edits. In the <a href="../gap-analysis/">CDC Flu SC2 Gap Analysis</a>, manual authoring across revisions produced stale internal page cross-references (<code>Pages 15 and 49</code> instead of <code>12 and 52</code>) and mismatched revision headers (<code>LB-122 Rev 06</code> versus <code>LB-122 6,</code>).</p>
+<p>This repository eliminates manual drift through four engineering principles:</p>
+<ol>
+<li><strong>Single-source authoring:</strong> reusable passages, selected publications, and audit metrics live in modular Markdown snippets (<code>content/snippets/</code>) rather than duplicated copy.</li>
+<li><strong>Dual-channel publishing:</strong> web HTML (<code>MkDocs Material</code>) and print-ready vector PDFs (<code>Typst</code>) build deterministically from version-controlled plain text.</li>
+<li><strong>Automated style and domain gates:</strong> prose passes through <code>Vale</code> (Google Developer Documentation Style Guide) and <code>cspell</code> (custom molecular biology dictionary) before release.</li>
+<li><strong>Strict build and link invariants:</strong> any missing internal anchor, wrong canonical URL, broken asset path, or unexpected public PDF fails the build immediately.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Diataxis quadrant</th>
+<th style="text-align: left;">Portfolio implementation</th>
+<th style="text-align: left;">Target audience</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>How-to Guides</strong></td>
+<td style="text-align: left;"><a href="../custom-qrg/">Custom QRG</a> (<code>CDC-Flu-SC2-QRG-v5.pdf</code>) &amp; <a href="../cgmp-sop-sample/">cGMP SOP Sample</a></td>
+<td style="text-align: left;">Gloved bench analysts and QC operators executing critical tasks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Reference</strong></td>
+<td style="text-align: left;"><a href="../qrg-requirements/">QRG Requirements</a> &amp; this Architecture Reference</td>
+<td style="text-align: left;">Regulatory affairs, QMS reviewers, and documentation engineers</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Explanation</strong></td>
+<td style="text-align: left;"><a href="../gap-analysis/">Gap Analysis</a> &amp; <a href="../active-voice-rewrite/">Active-Voice Rewrite</a></td>
+<td style="text-align: left;">Hiring managers evaluating regulatory judgment and editorial rationale</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-repository-build-topology">2. Repository &amp; Build Topology</h2>
+<div class="highlight"><pre><span></span><code>portfolio/
+├── mkdocs.yml                  # Strict build config, nav, pymdownx.snippets
+├── .vale.ini                   # Google Developer Documentation Style Guide ruleset
+├── cspell.json                 # Custom molecular biology spell-check config
+├── dictionary.txt              # Domain vocabulary (saRNA, RT-qPCR, ALCOA+, CGE, etc.)
+├── build.sh                    # Deterministic end-to-end build + QA + deploy sync
+├── content/
+│   ├── snippets/               # Single-source Markdown inclusions (audit, publications)
+│   └── templates/              # Typst layout &amp; OpenGraph social card templates
+├── docs/
+│   ├── index.md                # Portfolio landing page
+│   ├── projects/               # Source pages routed cleanly to top-level URLs
+│   ├── assets/pdf/             # Verified public PDF inventory (QRG + Resume)
+│   └── stylesheets/            # Shared light-mode design tokens
+├── overrides/main.html         # Unified header, subbar, and desktop PDF viewer modal
+└── scripts/
+    ├── routes.py               # MkDocs hook flattening /projects/* -&gt; /* URLs
+    ├── check.py                # Offline HTML, canonical, anchor, sitemap &amp; PDF QA gate
+    └── check_external_links.py # Outbound DOI and FDA/regulator link checker
+</code></pre></div>
+<hr />
+<h2 id="3-deterministic-build-pipeline-buildsh">3. Deterministic Build Pipeline (<code>build.sh</code>)</h2>
+<p>Every site build executes five sequential stages under <code>set -euo pipefail</code>, halting on the first warning or defect:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Stage</th>
+<th style="text-align: left;">Command or module</th>
+<th style="text-align: left;">What it enforces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>1. Metric Generation</strong></td>
+<td style="text-align: left;">Inline Python snippet counter</td>
+<td style="text-align: left;">Computes exact word-count reductions directly from <code>content/snippets/edit.md</code> and writes <code>counts.md</code> so narrative claims never go stale.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>2. Print &amp; Social Assets</strong></td>
+<td style="text-align: left;"><code>typst compile content/templates/social.typ</code></td>
+<td style="text-align: left;">Compiles deterministic vector layouts and OpenGraph preview cards from Typst templates.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>3. Strict Static Build</strong></td>
+<td style="text-align: left;"><code>python3 -m mkdocs build --strict</code></td>
+<td style="text-align: left;">Rejects unresolved snippet paths (<code>check_paths: true</code>), broken relative links, and invalid Markdown extensions.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4. Sitemap Synchronization</strong></td>
+<td style="text-align: left;">Sitemap post-processor</td>
+<td style="text-align: left;">Injects the standalone <code>/publications/</code> bibliography app into <code>sitemap.xml</code> and refreshes <code>sitemap.xml.gz</code>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>5. Offline HTML &amp; Asset QA</strong></td>
+<td style="text-align: left;"><code>python3 scripts/check.py</code></td>
+<td style="text-align: left;">Parses every built HTML page to verify canonical URLs, internal anchors, <code>alt</code> text, sitemap parity, and exact public PDF allowlisting.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4-automated-quality-gates">4. Automated Quality Gates</h2>
+<h3 id="41-style-terminology-linting-vale-cspell">4.1 Style &amp; Terminology Linting (<code>Vale</code> + <code>cspell</code>)</h3>
+<p>Prose rules live directly in version control (<code>portfolio/.vale.ini</code> and <code>portfolio/styles/Google/</code>):</p>
+<div class="highlight"><pre><span></span><code><span class="na">StylesPath</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">styles</span>
+<span class="na">MinAlertLevel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">warning</span>
+<span class="na">Packages</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">Google</span>
+
+<span class="k">[*.md]</span>
+<span class="na">BasedOnStyles</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">Vale, Google</span>
+<span class="na">Vale.Spelling</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">NO</span>
+<span class="na">Google.Acronyms</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">NO</span>
+<span class="na">Google.Headings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">NO</span>
+</code></pre></div>
+<ul>
+<li><strong>Active voice and clarity:</strong> flags passive constructions, wordy phrasing, Latin abbreviations, and vague pronouns automatically during authoring.</li>
+<li><strong>Domain terminology control:</strong> <code>cspell.json</code> pairs standard English spell-checking with a custom <code>dictionary.txt</code> covering molecular biology, IVD standards, and analytical chemistry terms so scientific accuracy never produces alert fatigue.</li>
+</ul>
+<h3 id="42-offline-site-integrity-verification-scriptscheckpy">4.2 Offline Site Integrity Verification (<code>scripts/check.py</code>)</h3>
+<p>Before syncing output to the GitHub Pages deployment root, <code>scripts/check.py</code> parses every generated HTML document using Python's <code>HTMLParser</code> and enforces five hard invariants:</p>
+<ol>
+<li><strong>Canonical URL exactness:</strong> every <code>index.html</code> must declare <code>&lt;link rel="canonical"&gt;</code> matching its live <code>https://troyhinkley.com/...</code> URL.</li>
+<li><strong>Zero dead internal links or fragments:</strong> every internal <code>href</code>, <code>src</code>, and <code>#anchor</code> target must resolve to an existing built file and DOM <code>id</code>.</li>
+<li><strong>Accessibility compliance:</strong> every <code>&lt;img&gt;</code> tag must include an <code>alt</code> attribute.</li>
+<li><strong>Sitemap completeness:</strong> <code>sitemap.xml</code> must match the exact set of public HTML pages plus <code>/publications/</code>.</li>
+<li><strong>Public PDF allowlist:</strong> only explicitly approved PDFs (<code>CDC-Flu-SC2-QRG-v5.pdf</code> and <code>troy-hinkley-resume.pdf</code>) may exist in the public build tree. This rule prevents accidental exposure of draft or tailored resume files.</li>
+</ol>
+<h3 id="43-print-pdf-automated-verification-verify_pdfspy">4.3 Print-PDF Automated Verification (<code>verify_pdfs.py</code>)</h3>
+<p>Companion Typst deliverables (resumes, cover letters, and laminated benchtop guides) pass through a dedicated macOS PDFKit verification script before release:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">QA check</th>
+<th style="text-align: left;">Automated assertion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Page Budget</strong></td>
+<td style="text-align: left;">Strictly enforces <code>1 page</code> for cover letters, <code>2 pages</code> for resumes, and <code>2 pages</code> for laminated benchtop QRGs.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Character Integrity</strong></td>
+<td style="text-align: left;">Scans extracted selectable text for zero <code>U+FFFD</code> replacement glyphs and zero soft-hyphen (<code>U+00AD</code>) copy-paste corruption.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Clickable URI Annotations</strong></td>
+<td style="text-align: left;">Verifies every required <code>mailto:</code>, portfolio, LinkedIn, and GitHub link is embedded as a live PDF URI annotation.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Metadata Hygiene</strong></td>
+<td style="text-align: left;">Confirms non-empty PDF <code>Title</code> metadata matching the intended document without leftover template titles.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="5-verification-command-reference">5. Verification Command Reference</h2>
+<p>Run the complete local verification suite before pushing any change:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># 1. Lint Markdown sources against Google Developer Documentation Style Guide</span>
+vale<span class="w"> </span>portfolio/docs/
+
+<span class="c1"># 2. Run deterministic Typst + strict MkDocs build + offline check.py QA gate</span>
+bash<span class="w"> </span>portfolio/build.sh
+
+<span class="c1"># 3. Verify external DOI and regulatory source URLs on demand</span>
+python3<span class="w"> </span>portfolio/scripts/check_external_links.py
+</code></pre></div>
+<div class="cta-row">
+<p><a class="md-button md-button--primary" href="https://github.com/troyhinkley/portfolio" rel="noopener" target="_blank">View Source Repository on GitHub ↗</a>
+<a class="md-button" href="../cgmp-sop-sample/">cGMP SOP Sample</a>
+<a class="md-button" href="../gap-analysis/">Gap Analysis</a></p>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+<footer class="signature"><div class="md-grid">
+<strong>Troy Hinkley, PhD</strong>
+<small>Independent portfolio samples for editorial review only. These materials have no official regulatory or clinical status.</small>
+</div></footer>
+<div id="resume-modal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+  <div class="resume-modal__backdrop" data-resume-close></div>
+  <div class="resume-modal__panel">
+    <div class="resume-modal__bar">
+      <strong id="resume-modal-title">Resume &middot; Troy Hinkley, PhD</strong>
+      <div class="resume-modal__actions">
+        <a id="resume-modal-download" href="../assets/pdf/troy-hinkley-resume.pdf" download="Troy-Hinkley-PhD-Resume.pdf" class="resume-modal__link">Download PDF</a>
+        <a id="resume-modal-open" href="../assets/pdf/troy-hinkley-resume.pdf" target="_blank" rel="noopener" class="resume-modal__link">Open in new tab &nearr;</a>
+        <button type="button" class="resume-modal__close" data-resume-close aria-label="Close resume viewer">&times;</button>
+      </div>
+    </div>
+    <iframe id="resume-modal-frame" class="resume-modal__frame" title="Troy Hinkley, PhD Resume PDF"></iframe>
+  </div>
+</div>
+<script>
+(function () {
+  var modal = document.getElementById('resume-modal');
+  var frame = document.getElementById('resume-modal-frame');
+  var openLink = document.getElementById('resume-modal-open');
+  var dlLink = document.getElementById('resume-modal-download');
+  if (!modal || !frame) return;
+  function openModal(href) {
+    if (frame.getAttribute('src') !== href) frame.setAttribute('src', href);
+    if (openLink) openLink.setAttribute('href', href);
+    if (dlLink) dlLink.setAttribute('href', href);
+    modal.hidden = false;
+    document.body.classList.add('resume-modal-open');
+  }
+  function closeModal() {
+    modal.hidden = true;
+    document.body.classList.remove('resume-modal-open');
+  }
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href*="troy-hinkley-resume.pdf"]');
+    if (link && !link.closest('.resume-modal__bar')) {
+      if (window.matchMedia('(max-width: 54em)').matches) return;
+      e.preventDefault();
+      openModal(link.getAttribute('href'));
+      return;
+    }
+    if (e.target.closest('[data-resume-close]')) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+  });
+})();
+</script>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.footer", "toc.integrate", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -42,6 +42,8 @@ nav:
   - QRG Requirements: projects/qrg-requirements.md
   - Active-Voice Rewrite: projects/active-voice-rewrite.md
   - Gap Analysis: projects/gap-analysis.md
+  - cGMP SOP Sample: projects/cgmp-sop-sample.md
+  - Docs-as-Code Architecture: projects/docs-as-code-architecture.md
   - Publications: /publications/
   - Resume: /assets/pdf/troy-hinkley-resume.pdf
 markdown_extensions:
